@@ -1,0 +1,424 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Dimas Lukmana",
+        "evidence": {
+          "page": 1,
+          "quote": "Dimas Lukmana",
+          "charStart": 45,
+          "charEnd": 58
+        },
+        "confidence": "high"
+      },
+      "dateOfBirth": {
+        "value": "1996-09-21",
+        "evidence": {
+          "page": 1,
+          "quote": "21/09/1996",
+          "charStart": 91,
+          "charEnd": 101
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281030722933",
+        "evidence": {
+          "page": 1,
+          "quote": "081030722933",
+          "charStart": 166,
+          "charEnd": 178
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "lukmana83@example.net",
+        "evidence": {
+          "page": 1,
+          "quote": "lukmana83@example.net",
+          "charStart": 194,
+          "charEnd": 215
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Bandung",
+        "evidence": {
+          "page": 1,
+          "quote": "Il. Kenanga No. 80. RT O5/RW 04, Bandung",
+          "charStart": 111,
+          "charEnd": 151
+        },
+        "confidence": "high"
+      },
+      "languageOfDocument": "id",
+      "education": [
+        {
+          "institution": {
+            "value": "SMK Tirta Mandala",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Tirta Mandala",
+              "charStart": 241,
+              "charEnd": 258
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Tirta Mandala",
+              "charStart": 241,
+              "charEnd": 258
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2012,
+            "evidence": {
+              "page": 1,
+              "quote": "2012 - 2015",
+              "charStart": 227,
+              "charEnd": 238
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2015,
+            "evidence": {
+              "page": 1,
+              "quote": "2012 - 2015",
+              "charStart": 227,
+              "charEnd": 238
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMP Pelita Perkasa",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Pelita Perkasa",
+              "charStart": 306,
+              "charEnd": 324
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMP",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Pelita Perkasa",
+              "charStart": 306,
+              "charEnd": 324
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2009,
+            "evidence": {
+              "page": 1,
+              "quote": "2009 - 2012",
+              "charStart": 292,
+              "charEnd": 303
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2012,
+            "evidence": {
+              "page": 1,
+              "quote": "2009 - 2012",
+              "charStart": 292,
+              "charEnd": 303
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SD Cahaya Semesta",
+            "evidence": {
+              "page": 1,
+              "quote": "SD Cahaya Semesta",
+              "charStart": 339,
+              "charEnd": 356
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SD",
+            "evidence": {
+              "page": 1,
+              "quote": "SD Cahaya Semesta",
+              "charStart": 339,
+              "charEnd": 356
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2003,
+            "evidence": {
+              "page": 1,
+              "quote": "2003 - 2009",
+              "charStart": 325,
+              "charEnd": 336
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2009,
+            "evidence": {
+              "page": 1,
+              "quote": "2003 - 2009",
+              "charStart": 325,
+              "charEnd": 336
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Cahaya Wiguna Kuliner",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Cahaya Wiguna Kuliner",
+              "charStart": 392,
+              "charEnd": 416
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Kasir",
+            "evidence": {
+              "page": 1,
+              "quote": "Kasir",
+              "charStart": 425,
+              "charEnd": 430
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2015-12",
+            "evidence": {
+              "page": 1,
+              "quote": "12/2015",
+              "charStart": 374,
+              "charEnd": 381
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2018-02",
+            "evidence": {
+              "page": 1,
+              "quote": "02/2018",
+              "charStart": 384,
+              "charEnd": 391
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Sinar Bestari Ekspres",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Sinar Bestari Ekspres",
+              "charStart": 449,
+              "charEnd": 473
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Admin Gudang",
+            "evidence": {
+              "page": 1,
+              "quote": "Admin Gudang",
+              "charStart": 482,
+              "charEnd": 494
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2018-06",
+            "evidence": {
+              "page": 1,
+              "quote": "06/2018",
+              "charStart": 431,
+              "charEnd": 438
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2020-08",
+            "evidence": {
+              "page": 1,
+              "quote": "08/2020",
+              "charStart": 441,
+              "charEnd": 448
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Cahaya Makmur Kebersihan",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Cahaya Makmur Kebersihan",
+              "charStart": 513,
+              "charEnd": 540
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": null,
+            "evidence": null,
+            "confidence": "low"
+          },
+          "startDate": {
+            "value": "2020-09",
+            "evidence": {
+              "page": 1,
+              "quote": "09/2020",
+              "charStart": 495,
+              "charEnd": 502
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2023-09",
+            "evidence": {
+              "page": 1,
+              "quote": "09/2023",
+              "charStart": 505,
+              "charEnd": 512
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [
+        {
+          "value": "Sertifikat Pelayanan Pelanggan",
+          "evidence": {
+            "page": 1,
+            "quote": "Sertifikat Pelayanan Pelanggan",
+            "charStart": 568,
+            "charEnd": 598
+          },
+          "confidence": "medium"
+        }
+      ],
+      "warnings": []
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "CURRICULUM VITAE\nDATA PRIBADI\nNama Lengkap : Dimas Lukmana\nTempat, Tanggal Lahir: Bandung. 21/09/1996\nAlamat : Il. Kenanga No. 80. RT O5/RW 04, Bandung\nNo. HP / WA : 081030722933\nEmail ~ dimas. lukmana83@example.net\nPENDIDIKAN\n2012 - 2015 : SMK Tirta Mandala\nJurusan: Teknik Kendaraan Ringan\n2009 - 2012 : SMP Pelita Perkasa\n2003 - 2009 : SD Cahaya Semesta\nPENGALAMAN KERJA\n12/2015 - 02/2018\nPT Cahaya Wiguna Kuliner\nPosisi: Kasir\n06/2018 - 08/2020\nPT Sinar Bestari Ekspres\nPosisi: Admin Gudang\n09/2020 - 09/2023\nPT Cahaya Makmur Kebersihan\nSERTIFIKAT DAN PELATIHAN\n- Sertifikat Pelayanan Pelanggan\nKEAHLIAN\nDisiplin dan tepat waktu, Mampu bekerja dalam tim, Bersedia kerja shi"
+      }
+    ],
+    "meta": {
+      "file": "cv-25-degraded.jpg",
+      "origin": "ocr",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 2148,
+        "extract": 0,
+        "total": 2151
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-25",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 0,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.level": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.startYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.endYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.employer": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.role": {
+        "correct": 2,
+        "total": 3
+      },
+      "workHistory.startDate": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.endDate": {
+        "correct": 3,
+        "total": 3
+      }
+    },
+    "workEntries": {
+      "correct": 2,
+      "total": 3
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 1,
+      "predicted": 1,
+      "matched": 1
+    },
+    "evidence": {
+      "nonNull": 29,
+      "withEvidence": 29,
+      "quoteFound": 29,
+      "quoteSupportsValue": 29
+    },
+    "warnings": {
+      "expected": [],
+      "got": [],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

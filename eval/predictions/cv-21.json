@@ -1,0 +1,376 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Ayu Ramadhani",
+        "evidence": {
+          "page": 1,
+          "quote": "Ayu Ramadhani",
+          "charStart": 27,
+          "charEnd": 40
+        },
+        "confidence": "high"
+      },
+      "dateOfBirth": {
+        "value": "1999-06-05",
+        "evidence": {
+          "page": 1,
+          "quote": "5 Juni 1999",
+          "charStart": 73,
+          "charEnd": 84
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281024035642",
+        "evidence": {
+          "page": 1,
+          "quote": "0810 2403 5642",
+          "charStart": 189,
+          "charEnd": 203
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "ayu.ramadhani64@example.com",
+        "evidence": {
+          "page": 1,
+          "quote": "ayu.ramadhani64@example.com",
+          "charStart": 215,
+          "charEnd": 242
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Medan",
+        "evidence": {
+          "page": 1,
+          "quote": "Medan",
+          "charStart": 147,
+          "charEnd": 152
+        },
+        "confidence": "medium"
+      },
+      "languageOfDocument": "id",
+      "education": [
+        {
+          "institution": {
+            "value": "Politeknik Graha Mandala",
+            "evidence": {
+              "page": 1,
+              "quote": "Politeknik Graha Mandala",
+              "charStart": 257,
+              "charEnd": 281
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "D3",
+            "evidence": {
+              "page": 1,
+              "quote": "Politeknik Graha Mandala",
+              "charStart": 257,
+              "charEnd": 281
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2018,
+            "evidence": {
+              "page": 1,
+              "quote": "2018 s/d 2021",
+              "charStart": 283,
+              "charEnd": 296
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2021,
+            "evidence": {
+              "page": 1,
+              "quote": "2018 s/d 2021",
+              "charStart": 283,
+              "charEnd": 296
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMK Nusa Semesta",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Nusa Semesta",
+              "charStart": 301,
+              "charEnd": 317
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Nusa Semesta",
+              "charStart": 301,
+              "charEnd": 317
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2015,
+            "evidence": {
+              "page": 1,
+              "quote": "2015 s/d 2018",
+              "charStart": 319,
+              "charEnd": 332
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2018,
+            "evidence": {
+              "page": 1,
+              "quote": "2015 s/d 2018",
+              "charStart": 319,
+              "charEnd": 332
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Duta Makmur Ekspres",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Duta Makmur Ekspres",
+              "charStart": 369,
+              "charEnd": 391
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Helper Produksi",
+            "evidence": {
+              "page": 1,
+              "quote": "Helper Produksi",
+              "charStart": 350,
+              "charEnd": 365
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2021-09",
+            "evidence": {
+              "page": 1,
+              "quote": "September 2021",
+              "charStart": 393,
+              "charEnd": 407
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2024-01",
+            "evidence": {
+              "page": 1,
+              "quote": "Januari 2024",
+              "charStart": 412,
+              "charEnd": 424
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Tirta Lestari Kuliner",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Tirta Lestari Kuliner",
+              "charStart": 451,
+              "charEnd": 475
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Petugas Kebersihan",
+            "evidence": {
+              "page": 1,
+              "quote": "Petugas Kebersihan",
+              "charStart": 429,
+              "charEnd": 447
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2024-02",
+            "evidence": {
+              "page": 1,
+              "quote": "Februari 2024",
+              "charStart": 477,
+              "charEnd": 490
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2025-10",
+            "evidence": {
+              "page": 1,
+              "quote": "Oktober 2025",
+              "charStart": 495,
+              "charEnd": 507
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Sinar Lumintu Keamanan",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Sinar Lumintu Keamanan",
+              "charStart": 528,
+              "charEnd": 553
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Admin Gudang",
+            "evidence": {
+              "page": 1,
+              "quote": "Admin Gudang",
+              "charStart": 512,
+              "charEnd": 524
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2026-01",
+            "evidence": {
+              "page": 1,
+              "quote": "Januari 2026",
+              "charStart": 555,
+              "charEnd": 567
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "present",
+            "evidence": {
+              "page": 1,
+              "quote": "Sekarang",
+              "charStart": 572,
+              "charEnd": 580
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [],
+      "warnings": []
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "CURRICULUM VITAE\nNama saya Ayu Ramadhani, lahir di Sidoarjo pada tanggal 5 Juni 1999. Saat ini saya berdomisili di Jl.\nMelati No. 69, RT 07/RW 03, Medan. Saya dapat dihubungi melalui nomor 0810 2403 5642 atau email\nayu.ramadhani64@example.com.\nEducation\n1. Politeknik Graha Mandala (2018 s/d 2021)\n2. SMK Nusa Semesta (2015 s/d 2018)\nWork History\n1. Helper Produksi di PT Duta Makmur Ekspres (September 2021 s/d Januari 2024)\n2. Petugas Kebersihan di PT Tirta Lestari Kuliner (Februari 2024 s/d Oktober 2025)\n3. Admin Gudang di PT Sinar Lumintu Keamanan (Januari 2026 s/d Sekarang)\nDemikian daftar riwayat hidup ini saya buat dengan sebenar-benarnya.\nMedan, 2 November 2026\nAyu Ramadhani"
+      }
+    ],
+    "meta": {
+      "file": "cv-21-mixed.pdf",
+      "origin": "pdf-text",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 6,
+        "extract": 0,
+        "total": 10
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-21",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 2,
+        "total": 2
+      },
+      "education.level": {
+        "correct": 2,
+        "total": 2
+      },
+      "education.startYear": {
+        "correct": 2,
+        "total": 2
+      },
+      "education.endYear": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.employer": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.role": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.startDate": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.endDate": {
+        "correct": 3,
+        "total": 3
+      }
+    },
+    "workEntries": {
+      "correct": 3,
+      "total": 3
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 0,
+      "predicted": 0,
+      "matched": 0
+    },
+    "evidence": {
+      "nonNull": 25,
+      "withEvidence": 25,
+      "quoteFound": 25,
+      "quoteSupportsValue": 25
+    },
+    "warnings": {
+      "expected": [],
+      "got": [],
+      "unverified": 0
+    },
+    "languageCorrect": false
+  }
+}

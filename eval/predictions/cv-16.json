@@ -1,0 +1,385 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Wahyu Hartanto",
+        "evidence": {
+          "page": 1,
+          "quote": "Wahyu Hartanto",
+          "charStart": 13,
+          "charEnd": 27
+        },
+        "confidence": "high"
+      },
+      "dateOfBirth": {
+        "value": "2003-06-05",
+        "evidence": {
+          "page": 1,
+          "quote": "05/06/2003",
+          "charStart": 43,
+          "charEnd": 53
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281090778050",
+        "evidence": {
+          "page": 1,
+          "quote": "+62 810-9077-8050",
+          "charStart": 114,
+          "charEnd": 131
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "wahyu.hartanto37@example.com",
+        "evidence": {
+          "page": 1,
+          "quote": "wahyu.hartanto37@example.com",
+          "charStart": 139,
+          "charEnd": 167
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Semarang",
+        "evidence": {
+          "page": 1,
+          "quote": "Jl. Kemuning No. 26, RT 04/RW 05, Semarang",
+          "charStart": 63,
+          "charEnd": 105
+        },
+        "confidence": "high"
+      },
+      "languageOfDocument": "en",
+      "education": [
+        {
+          "institution": {
+            "value": "Politeknik Duta Wiguna",
+            "evidence": {
+              "page": 1,
+              "quote": "Politeknik Duta Wiguna",
+              "charStart": 331,
+              "charEnd": 353
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "D3",
+            "evidence": {
+              "page": 1,
+              "quote": "Politeknik Duta Wiguna",
+              "charStart": 331,
+              "charEnd": 353
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2021,
+            "evidence": {
+              "page": 1,
+              "quote": "2021 - 2024",
+              "charStart": 318,
+              "charEnd": 329
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2024,
+            "evidence": {
+              "page": 1,
+              "quote": "2021 - 2024",
+              "charStart": 318,
+              "charEnd": 329
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMA Sinar Abadi",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Sinar Abadi",
+              "charStart": 387,
+              "charEnd": 402
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Sinar Abadi",
+              "charStart": 387,
+              "charEnd": 402
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2018,
+            "evidence": {
+              "page": 1,
+              "quote": "2018 - 2021",
+              "charStart": 374,
+              "charEnd": 385
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2021,
+            "evidence": {
+              "page": 1,
+              "quote": "2018 - 2021",
+              "charStart": 374,
+              "charEnd": 385
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMP Cahaya Sejahtera",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Cahaya Sejahtera",
+              "charStart": 421,
+              "charEnd": 441
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMP",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Cahaya Sejahtera",
+              "charStart": 421,
+              "charEnd": 441
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2015,
+            "evidence": {
+              "page": 1,
+              "quote": "2015 - 2018",
+              "charStart": 408,
+              "charEnd": 419
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2018,
+            "evidence": {
+              "page": 1,
+              "quote": "2015 - 2018",
+              "charStart": 408,
+              "charEnd": 419
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Bumi Perkasa Pangan",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Bumi Perkasa Pangan",
+              "charStart": 221,
+              "charEnd": 243
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Security Guard",
+            "evidence": {
+              "page": 1,
+              "quote": "Security Guard",
+              "charStart": 205,
+              "charEnd": 219
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2026-04",
+            "evidence": {
+              "page": 1,
+              "quote": "Apr 2026",
+              "charStart": 184,
+              "charEnd": 192
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2027-12",
+            "evidence": {
+              "page": 1,
+              "quote": "Dec 2027",
+              "charStart": 195,
+              "charEnd": 203
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Tirta Prakarsa Niaga",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Tirta Prakarsa Niaga",
+              "charStart": 284,
+              "charEnd": 307
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Forklift Operator",
+            "evidence": {
+              "page": 1,
+              "quote": "Forklift Operator",
+              "charStart": 265,
+              "charEnd": 282
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2024-12",
+            "evidence": {
+              "page": 1,
+              "quote": "Dec 2024",
+              "charStart": 244,
+              "charEnd": 252
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2025-12",
+            "evidence": {
+              "page": 1,
+              "quote": "Dec 2025",
+              "charStart": 255,
+              "charEnd": 263
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [],
+      "warnings": [
+        {
+          "code": "IMPLAUSIBLE_DATE",
+          "message": "PT Bumi Perkasa Pangan ends in the future (2027-12)"
+        }
+      ]
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "RESUME\nName: Wahyu Hartanto\nDate of Birth: 05/06/2003\nAddress: Jl. Kemuning No. 26, RT 04/RW 05, Semarang\nMobile: +62 810-9077-8050\nEmail: wahyu.hartanto37@example.com\nWork Experience\nApr 2026 - Dec 2027: Security Guard, PT Bumi Perkasa Pangan\nDec 2024 - Dec 2025: Forklift Operator, PT Tirta Prakarsa Niaga\nEducation\n2021 - 2024: Politeknik Duta Wiguna, Manajemen Logistik\n2018 - 2021: SMA Sinar Abadi, IPS\n2015 - 2018: SMP Cahaya Sejahtera"
+      }
+    ],
+    "meta": {
+      "file": "cv-16-en.pdf",
+      "origin": "pdf-text",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 12,
+        "extract": 0,
+        "total": 13
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-16",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.level": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.startYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.endYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.employer": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.role": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.startDate": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.endDate": {
+        "correct": 2,
+        "total": 2
+      }
+    },
+    "workEntries": {
+      "correct": 2,
+      "total": 2
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 0,
+      "predicted": 0,
+      "matched": 0
+    },
+    "evidence": {
+      "nonNull": 25,
+      "withEvidence": 25,
+      "quoteFound": 25,
+      "quoteSupportsValue": 25
+    },
+    "warnings": {
+      "expected": [
+        "IMPLAUSIBLE_DATE"
+      ],
+      "got": [
+        "IMPLAUSIBLE_DATE"
+      ],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

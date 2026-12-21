@@ -1,0 +1,65 @@
+{
+  "id": "cv-20",
+  "file": "cv-20-mixed.pdf",
+  "kind": "mixed",
+  "scanned": false,
+  "template": "sidebar",
+  "planted": [
+    "overlap"
+  ],
+  "expectedWarnings": [
+    "TIMELINE_OVERLAP"
+  ],
+  "truth": {
+    "fullName": "Dani Darmawan",
+    "dateOfBirth": "2002-07-04",
+    "phone": "+6281012689848",
+    "email": "dani.darmawan61@example.org",
+    "city": "Tangerang",
+    "languageOfDocument": "mixed",
+    "education": [
+      {
+        "institution": "SMA Mitra Perkasa",
+        "level": "SMA/SMK",
+        "startYear": 2018,
+        "endYear": 2021
+      },
+      {
+        "institution": "SMP Karya Lumintu",
+        "level": "SMP",
+        "startYear": 2015,
+        "endYear": 2018
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Lembayung Gemilang Keamanan",
+        "role": "Cook",
+        "startDate": "2021-11",
+        "endDate": "2023-04"
+      },
+      {
+        "employer": "PT Nusa Gemilang Gudang",
+        "role": "Production Helper",
+        "startDate": "2022-09",
+        "endDate": "2023-06"
+      },
+      {
+        "employer": "PT Sentosa Lumintu Retail",
+        "role": "Cook",
+        "startDate": "2023-08",
+        "endDate": "2024-06"
+      },
+      {
+        "employer": "PT Cahaya Bestari Ekspres",
+        "role": "Production Helper",
+        "startDate": "2024-10",
+        "endDate": "2025-08"
+      }
+    ],
+    "certifications": [
+      "Customer Service Certificate",
+      "General Occupational Safety (K3) Certificate"
+    ]
+  }
+}

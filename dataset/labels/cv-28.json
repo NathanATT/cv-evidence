@@ -1,0 +1,55 @@
+{
+  "id": "cv-28",
+  "file": "cv-28-degraded.pdf",
+  "kind": "degraded",
+  "scanned": true,
+  "template": "classic",
+  "planted": [],
+  "expectedWarnings": [],
+  "truth": {
+    "fullName": "Ayu Cahyani",
+    "dateOfBirth": "1990-11-24",
+    "phone": "+6281021180356",
+    "email": "ayu.cahyani36@example.net",
+    "city": "Cikarang",
+    "languageOfDocument": "id",
+    "education": [
+      {
+        "institution": "SMK Karya Jayaraya",
+        "level": "SMA/SMK",
+        "startYear": 2005,
+        "endYear": 2008
+      },
+      {
+        "institution": "SMP Graha Lumintu",
+        "level": "SMP",
+        "startYear": 2002,
+        "endYear": 2005
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Pelita Persada Kebersihan",
+        "role": "Petugas Kebersihan",
+        "startDate": "2008-07",
+        "endDate": "2011-05"
+      },
+      {
+        "employer": "PT Duta Persada Kuliner",
+        "role": "Helper Produksi",
+        "startDate": "2011-06",
+        "endDate": "2012-09"
+      },
+      {
+        "employer": "PT Cahaya Utama Pangan",
+        "role": "Staf Gudang",
+        "startDate": "2012-12",
+        "endDate": "present"
+      }
+    ],
+    "certifications": [
+      "Sertifikat K3 Umum",
+      "Pelatihan Pertolongan Pertama"
+    ]
+  }
+}

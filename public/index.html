@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cv-evidence: every field linked to its source</title>
+<style>
+  :root { --bg:#f7f7f5; --panel:#fff; --text:#1d1d1f; --muted:#6b6b70; --line:#e4e4e0; --accent:#2457c5; --hl:#ffe58a; --warn:#a35200; --bad:#b3261e; --ok:#1e7a3c; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#151517; --panel:#1e1e21; --text:#ececee; --muted:#9a9aa1; --line:#333338; --accent:#8fb0ff; --hl:#6b5a12; --warn:#f0a35a; --bad:#ff8a80; --ok:#7fd39a; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--text); }
+  header { padding: 20px 24px 8px; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  header p { margin: 0; color: var(--muted); }
+  .bar { display:flex; flex-wrap:wrap; gap:12px; align-items:center; padding: 12px 24px; }
+  .bar label.button, .bar button, .bar select { font: inherit; padding: 7px 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--text); cursor: pointer; }
+  .bar label.button { background: var(--accent); color: #fff; border-color: transparent; }
+  .note { color: var(--muted); font-size: 13px; }
+  main { display:grid; grid-template-columns: minmax(320px, 1fr) minmax(320px, 1.2fr); gap: 16px; padding: 8px 24px 24px; }
+  @media (max-width: 860px) { main { grid-template-columns: 1fr; } }
+  section { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; min-height: 200px; overflow: auto; max-height: calc(100vh - 170px); }
+  h2 { font-size: 14px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 4px 0 10px; }
+  h3 { font-size: 13px; color: var(--muted); margin: 14px 0 6px; }
+  .field { display:grid; grid-template-columns: 9.5em 1fr auto; gap: 8px; padding: 6px 8px; border-radius: 8px; cursor: pointer; align-items: baseline; }
+  .field:hover, .field.active { background: color-mix(in srgb, var(--accent) 10%, transparent); }
+  .field .k { color: var(--muted); font-size: 13px; }
+  .field .v { word-break: break-word; }
+  .field.null { cursor: default; opacity: .55; }
+  .badge { font-size: 11px; padding: 1px 7px; border-radius: 99px; border: 1px solid currentColor; }
+  .high { color: var(--ok); } .medium { color: var(--warn); } .low { color: var(--bad); }
+  .warnings div { padding: 6px 8px; border-left: 3px solid var(--warn); margin: 6px 0; background: color-mix(in srgb, var(--warn) 8%, transparent); font-size: 14px; }
+  .warnings code { font-weight: 600; }
+  .page { margin-bottom: 18px; }
+  .page pre { white-space: pre-wrap; font: 13px/1.55 ui-monospace, SFMono-Regular, Menlo, monospace; margin: 0; padding: 10px; border: 1px solid var(--line); border-radius: 8px; }
+  mark { background: var(--hl); color: inherit; border-radius: 3px; padding: 0 1px; }
+  .meta { font-size: 13px; color: var(--muted); margin-bottom: 8px; }
+  .error { color: var(--bad); }
+  footer { padding: 0 24px 24px; color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>cv-evidence</h1>
+  <p>Turns a CV into structured data. Click any field to see the exact text it came from.</p>
+</header>
+<div class="bar">
+  <label class="button">Upload a CV<input id="file" type="file" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png" hidden></label>
+  <span>or try a synthetic sample</span>
+  <select id="sample"><option value="">Choose…</option></select>
+  <span class="note">PDF, JPG or PNG up to 10 MB. Files are processed in memory and never stored. Limited to 10 extractions per hour.</span>
+</div>
+<main>
+  <section id="fields"><h2>Extracted fields</h2><p class="note">Results appear here.</p></section>
+  <section id="source"><h2>Source text</h2><p class="note">The text read from the file appears here.</p></section>
+</main>
+<footer>Sample CVs are fully synthetic: invented names, numbers on an unassigned prefix, example.com addresses and fictional employers.</footer>
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+let current = null;
+
+fetch("samples").then((r) => r.ok ? r.json() : []).then((list) => {
+  for (const s of list) $("#sample").insertAdjacentHTML("beforeend", `<option value="${esc(s.file)}">${esc(s.id)} · ${esc(s.kind)}</option>`);
+}).catch(() => {});
+
+$("#file").addEventListener("change", (e) => { const f = e.target.files[0]; if (f) send(f); });
+$("#sample").addEventListener("change", async (e) => {
+  if (!e.target.value) return;
+  const res = await fetch(`samples/${encodeURIComponent(e.target.value)}`);
+  send(new File([await res.blob()], e.target.value));
+});
+
+async function send(file) {
+  $("#fields").innerHTML = `<h2>Extracted fields</h2><p class="note">Reading ${esc(file.name)}… scanned files take longer.</p>`;
+  $("#source").innerHTML = `<h2>Source text</h2>`;
+  const form = new FormData();
+  form.append("file", file);
+  try {
+    const res = await fetch("extract", { method: "POST", body: form });
+    const body = await res.json();
+    if (!res.ok) throw new Error(body.error || `Request failed (${res.status})`);
+    current = body;
+    render(body);
+  } catch (err) {
+    $("#fields").innerHTML = `<h2>Extracted fields</h2><p class="error">${esc(err.message)}</p>`;
+  }
+}
+
+function rows(cv) {
+  const out = [];
+  const push = (group, label, field) => out.push({ group, label, field });
+  for (const [k, label] of [["fullName","Name"],["dateOfBirth","Date of birth"],["phone","Phone"],["email","Email"],["city","City"]]) push("Identity", label, cv[k]);
+  cv.workHistory.forEach((j, i) => { for (const [k, l] of [["employer","Employer"],["role","Role"],["startDate","Start"],["endDate","End"]]) push(`Job ${i + 1}`, l, j[k]); });
+  cv.education.forEach((e, i) => { for (const [k, l] of [["institution","School"],["level","Level"],["startYear","Start"],["endYear","End"]]) push(`Education ${i + 1}`, l, e[k]); });
+  cv.certifications.forEach((c, i) => { push("Certifications", `#${i + 1}`, c); });
+  return out;
+}
+
+function render({ cv, pages, meta }) {
+  let html = `<h2>Extracted fields</h2><div class="meta">${esc(meta.extractor)} · ${esc(meta.origin === "ocr" ? "OCR" : "PDF text")} · ${(meta.latencyMs.total / 1000).toFixed(1)} s · language: ${esc(cv.languageOfDocument)}</div>`;
+  if (cv.warnings.length) html += `<div class="warnings">${cv.warnings.map((w) => `<div><code>${esc(w.code)}</code> ${esc(w.message)}</div>`).join("")}</div>`;
+  let group = "";
+  rows(cv).forEach((r, i) => {
+    if (r.group !== group) { group = r.group; html += `<h3>${esc(group)}</h3>`; }
+    const f = r.field;
+    const isNull = f.value === null;
+    html += `<div class="field${isNull ? " null" : ""}" data-i="${i}"><span class="k">${esc(r.label)}</span><span class="v">${isNull ? "not found" : esc(f.value)}</span>${isNull ? "<span></span>" : `<span class="badge ${esc(f.confidence)}">${esc(f.confidence)}</span>`}</div>`;
+  });
+  $("#fields").innerHTML = html;
+  const all = rows(cv);
+  for (const el of $("#fields").querySelectorAll(".field:not(.null)")) {
+    el.addEventListener("click", () => {
+      for (const x of $("#fields").querySelectorAll(".field.active")) x.classList.remove("active");
+      el.classList.add("active");
+      highlight(all[+el.dataset.i].field.evidence);
+    });
+  }
+  renderSource(pages, null);
+}
+
+function renderSource(pages, ev) {
+  let html = `<h2>Source text</h2>`;
+  for (const p of pages) {
+    let text = esc(p.text);
+    if (ev && ev.page === p.page && Number.isInteger(ev.charStart)) {
+      text = `${esc(p.text.slice(0, ev.charStart))}<mark id="hit">${esc(p.text.slice(ev.charStart, ev.charEnd))}</mark>${esc(p.text.slice(ev.charEnd))}`;
+    }
+    html += `<div class="page"><h3>Page ${p.page}</h3><pre>${text}</pre></div>`;
+  }
+  if (ev && !Number.isInteger(ev.charStart)) html = `<h2>Source text</h2><p class="error">This quote could not be found in the source: “${esc(ev.quote)}”</p>` + html.replace("<h2>Source text</h2>", "");
+  $("#source").innerHTML = html;
+  $("#hit")?.scrollIntoView({ block: "center", behavior: "smooth" });
+}
+
+function highlight(ev) { if (current) renderSource(current.pages, ev); }
+</script>
+</body>
+</html>

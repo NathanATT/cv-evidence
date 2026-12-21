@@ -1,0 +1,334 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Zahra Kusnadi Siregar",
+        "evidence": {
+          "page": 1,
+          "quote": "Zahra Kusnadi Siregar",
+          "charStart": 46,
+          "charEnd": 67
+        },
+        "confidence": "high"
+      },
+      "dateOfBirth": {
+        "value": "1995-09-21",
+        "evidence": {
+          "page": 1,
+          "quote": "September 21, 1995",
+          "charStart": 100,
+          "charEnd": 118
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281089159241",
+        "evidence": {
+          "page": 1,
+          "quote": "+62 810-8915-9241",
+          "charStart": 182,
+          "charEnd": 199
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "zahra.siregar34@example.org",
+        "evidence": {
+          "page": 1,
+          "quote": "zahra.siregar34@example.org",
+          "charStart": 208,
+          "charEnd": 235
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Bandung",
+        "evidence": {
+          "page": 1,
+          "quote": "Jl. Bougenville No. 15, RT 03/RW 01, Bandung",
+          "charStart": 129,
+          "charEnd": 173
+        },
+        "confidence": "high"
+      },
+      "languageOfDocument": "en",
+      "education": [
+        {
+          "institution": {
+            "value": "SMK Nusa Perkasa",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Nusa Perkasa",
+              "charStart": 261,
+              "charEnd": 277
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Nusa Perkasa",
+              "charStart": 261,
+              "charEnd": 277
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2011,
+            "evidence": {
+              "page": 1,
+              "quote": "2011 to 2014",
+              "charStart": 246,
+              "charEnd": 258
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2014,
+            "evidence": {
+              "page": 1,
+              "quote": "2011 to 2014",
+              "charStart": 246,
+              "charEnd": 258
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Cahaya Dirgantara Keamanan",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Cahaya Dirgantara Keamanan",
+              "charStart": 337,
+              "charEnd": 366
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Production Helper",
+            "evidence": {
+              "page": 1,
+              "quote": "Production Helper",
+              "charStart": 377,
+              "charEnd": 394
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2014-07",
+            "evidence": {
+              "page": 1,
+              "quote": "July 2014",
+              "charStart": 311,
+              "charEnd": 320
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2015-10",
+            "evidence": {
+              "page": 1,
+              "quote": "October 2015",
+              "charStart": 324,
+              "charEnd": 336
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Puncak Dirgantara Retail",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Puncak Dirgantara Retail",
+              "charStart": 421,
+              "charEnd": 448
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Warehouse Staff",
+            "evidence": {
+              "page": 1,
+              "quote": "Warehouse Staff",
+              "charStart": 459,
+              "charEnd": 474
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2016-02",
+            "evidence": {
+              "page": 1,
+              "quote": "February 2016",
+              "charStart": 395,
+              "charEnd": 408
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2017-05",
+            "evidence": {
+              "page": 1,
+              "quote": "May 2017",
+              "charStart": 412,
+              "charEnd": 420
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Bumi Bestari Kebersihan",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Bumi Bestari Kebersihan",
+              "charStart": 503,
+              "charEnd": 529
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Cook",
+            "evidence": {
+              "page": 1,
+              "quote": "Cook",
+              "charStart": 540,
+              "charEnd": 544
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2017-08",
+            "evidence": {
+              "page": 1,
+              "quote": "August 2017",
+              "charStart": 475,
+              "charEnd": 486
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2020-01",
+            "evidence": {
+              "page": 1,
+              "quote": "January 2020",
+              "charStart": 490,
+              "charEnd": 502
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [],
+      "warnings": []
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "CURRICULUM VITAE\nPERSONAL DETAILS\nFull Name : Zahra Kusnadi Siregar\nPlace, Date of Birth : Bandung, September 21, 1995\nAddress : Jl. Bougenville No. 15, RT 03/RW 01, Bandung\nPhone : +62 810-8915-9241\nEmail : zahra.siregar34@example.org\nEDUCATION\n2011 to 2014 : SMK Nusa Perkasa\nMajor: Tata Boga\nWORK EXPERIENCE\nJuly 2014 to October 2015\nPT Cahaya Dirgantara Keamanan\nPosition: Production Helper\nFebruary 2016 to May 2017\nPT Puncak Dirgantara Retail\nPosition: Warehouse Staff\nAugust 2017 to January 2020\nPT Bumi Bestari Kebersihan\nPosition: Cook\nSKILLS\nDisciplined and punctual, Works well in a team, Willing to work shifts"
+      }
+    ],
+    "meta": {
+      "file": "cv-17-en.pdf",
+      "origin": "pdf-text",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 7,
+        "extract": 0,
+        "total": 10
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-17",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.level": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.startYear": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.endYear": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.employer": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.role": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.startDate": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.endDate": {
+        "correct": 3,
+        "total": 3
+      }
+    },
+    "workEntries": {
+      "correct": 3,
+      "total": 3
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 0,
+      "predicted": 0,
+      "matched": 0
+    },
+    "evidence": {
+      "nonNull": 21,
+      "withEvidence": 21,
+      "quoteFound": 21,
+      "quoteSupportsValue": 21
+    },
+    "warnings": {
+      "expected": [],
+      "got": [],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

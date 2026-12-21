@@ -1,0 +1,387 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Yoga Sembiring",
+        "evidence": {
+          "page": 1,
+          "quote": "Yoga Sembiring",
+          "charStart": 46,
+          "charEnd": 60
+        },
+        "confidence": "high"
+      },
+      "dateOfBirth": {
+        "value": "1998-10-21",
+        "evidence": {
+          "page": 1,
+          "quote": "21/10/1998",
+          "charStart": 94,
+          "charEnd": 104
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281039534121",
+        "evidence": {
+          "page": 1,
+          "quote": "0810-3953-4121",
+          "charStart": 164,
+          "charEnd": 178
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "yoga.sembiring45@example.com",
+        "evidence": {
+          "page": 1,
+          "quote": "yoga.sembiring45@example.com",
+          "charStart": 187,
+          "charEnd": 215
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Makassar",
+        "evidence": {
+          "page": 1,
+          "quote": "Jl. Seroja No. 35, RT 04/RW 04, Makassar",
+          "charStart": 115,
+          "charEnd": 155
+        },
+        "confidence": "high"
+      },
+      "languageOfDocument": "mixed",
+      "education": [
+        {
+          "institution": {
+            "value": "SMA Sinar Makmur",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Sinar Makmur",
+              "charStart": 240,
+              "charEnd": 256
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Sinar Makmur",
+              "charStart": 240,
+              "charEnd": 256
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2013,
+            "evidence": {
+              "page": 1,
+              "quote": "2013 - 2016",
+              "charStart": 226,
+              "charEnd": 237
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2016,
+            "evidence": {
+              "page": 1,
+              "quote": "2013 - 2016",
+              "charStart": 226,
+              "charEnd": 237
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMP Tirta Prakarsa",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Tirta Prakarsa",
+              "charStart": 282,
+              "charEnd": 300
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMP",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Tirta Prakarsa",
+              "charStart": 282,
+              "charEnd": 300
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2010,
+            "evidence": {
+              "page": 1,
+              "quote": "2010 - 2013",
+              "charStart": 268,
+              "charEnd": 279
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2013,
+            "evidence": {
+              "page": 1,
+              "quote": "2010 - 2013",
+              "charStart": 268,
+              "charEnd": 279
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SD Kencana Wiguna",
+            "evidence": {
+              "page": 1,
+              "quote": "SD Kencana Wiguna",
+              "charStart": 315,
+              "charEnd": 332
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SD",
+            "evidence": {
+              "page": 1,
+              "quote": "SD Kencana Wiguna",
+              "charStart": 315,
+              "charEnd": 332
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2004,
+            "evidence": {
+              "page": 1,
+              "quote": "2004 - 2010",
+              "charStart": 301,
+              "charEnd": 312
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2010,
+            "evidence": {
+              "page": 1,
+              "quote": "2004 - 2010",
+              "charStart": 301,
+              "charEnd": 312
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Bumi Perkasa Retail",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Bumi Perkasa Retail",
+              "charStart": 378,
+              "charEnd": 400
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Helper Produksi",
+            "evidence": {
+              "page": 1,
+              "quote": "Helper Produksi",
+              "charStart": 411,
+              "charEnd": 426
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2016-12",
+            "evidence": {
+              "page": 1,
+              "quote": "Desember 2016",
+              "charStart": 349,
+              "charEnd": 362
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2019-10",
+            "evidence": {
+              "page": 1,
+              "quote": "Oktober 2019",
+              "charStart": 365,
+              "charEnd": 377
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Nusa Dirgantara Retail",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Nusa Dirgantara Retail",
+              "charStart": 451,
+              "charEnd": 476
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Admin Gudang",
+            "evidence": {
+              "page": 1,
+              "quote": "Admin Gudang",
+              "charStart": 487,
+              "charEnd": 499
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2020-01",
+            "evidence": {
+              "page": 1,
+              "quote": "Januari 2020",
+              "charStart": 427,
+              "charEnd": 439
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "present",
+            "evidence": {
+              "page": 1,
+              "quote": "Sekarang",
+              "charStart": 442,
+              "charEnd": 450
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [
+        {
+          "value": "Sertifikat Pelayanan Pelanggan",
+          "evidence": {
+            "page": 1,
+            "quote": "Sertifikat Pelayanan Pelanggan",
+            "charStart": 517,
+            "charEnd": 547
+          },
+          "confidence": "medium"
+        }
+      ],
+      "warnings": []
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "CURRICULUM VITAE\nPERSONAL DETAILS\nFull Name : Yoga Sembiring\nPlace, Date of Birth : Makassar, 21/10/1998\nAddress : Jl. Seroja No. 35, RT 04/RW 04, Makassar\nPhone : 0810-3953-4121\nEmail : yoga.sembiring45@example.com\nEDUCATION\n2013 - 2016 : SMA Sinar Makmur\nMajor: IPA\n2010 - 2013 : SMP Tirta Prakarsa\n2004 - 2010 : SD Kencana Wiguna\nWORK EXPERIENCE\nDesember 2016 - Oktober 2019\nPT Bumi Perkasa Retail\nPosition: Helper Produksi\nJanuari 2020 - Sekarang\nPT Nusa Dirgantara Retail\nPosition: Admin Gudang\nCERTIFICATIONS\n- Sertifikat Pelayanan Pelanggan\nSKILLS\nDisiplin dan tepat waktu, Mampu bekerja dalam tim, Bersedia kerja shift"
+      }
+    ],
+    "meta": {
+      "file": "cv-19-mixed.pdf",
+      "origin": "pdf-text",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 9,
+        "extract": 0,
+        "total": 11
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-19",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.level": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.startYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.endYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.employer": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.role": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.startDate": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.endDate": {
+        "correct": 2,
+        "total": 2
+      }
+    },
+    "workEntries": {
+      "correct": 2,
+      "total": 2
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 1,
+      "predicted": 1,
+      "matched": 1
+    },
+    "evidence": {
+      "nonNull": 26,
+      "withEvidence": 26,
+      "quoteFound": 26,
+      "quoteSupportsValue": 26
+    },
+    "warnings": {
+      "expected": [],
+      "got": [],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

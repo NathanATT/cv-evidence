@@ -1,0 +1,271 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Customer Service Certificate",
+        "evidence": {
+          "page": 1,
+          "quote": "Customer Service Certificate",
+          "charStart": 116,
+          "charEnd": 144
+        },
+        "confidence": "medium"
+      },
+      "dateOfBirth": {
+        "value": "1992-02-09",
+        "evidence": {
+          "page": 1,
+          "quote": "February 9, 1992",
+          "charStart": 84,
+          "charEnd": 100
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281074968529",
+        "evidence": {
+          "page": 1,
+          "quote": "0810-7496-8529",
+          "charStart": 8,
+          "charEnd": 22
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "oki.wijayanti25@example.com",
+        "evidence": {
+          "page": 1,
+          "quote": "oki.wijayanti25@example.com",
+          "charStart": 23,
+          "charEnd": 50
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Bandung",
+        "evidence": {
+          "page": 1,
+          "quote": "Bandung, Indonesia",
+          "charStart": 51,
+          "charEnd": 69
+        },
+        "confidence": "medium"
+      },
+      "languageOfDocument": "en",
+      "education": [
+        {
+          "institution": {
+            "value": "SMA Sentosa Perkasa",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Sentosa Perkasa",
+              "charStart": 459,
+              "charEnd": 478
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Sentosa Perkasa",
+              "charStart": 459,
+              "charEnd": 478
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2007,
+            "evidence": {
+              "page": 1,
+              "quote": "2007 to 2010",
+              "charStart": 499,
+              "charEnd": 511
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2010,
+            "evidence": {
+              "page": 1,
+              "quote": "2007 to 2010",
+              "charStart": 499,
+              "charEnd": 511
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Bumi Sejahtera Ekspres",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Bumi Sejahtera Ekspres",
+              "charStart": 390,
+              "charEnd": 415
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Waiter",
+            "evidence": {
+              "page": 1,
+              "quote": "Waiter",
+              "charStart": 254,
+              "charEnd": 260
+            },
+            "confidence": "medium"
+          },
+          "startDate": {
+            "value": "2010-11",
+            "evidence": {
+              "page": 1,
+              "quote": "November 2010",
+              "charStart": 418,
+              "charEnd": 431
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2012-11",
+            "evidence": {
+              "page": 1,
+              "quote": "November 2012",
+              "charStart": 435,
+              "charEnd": 448
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [
+        {
+          "value": "Customer Service Certificate",
+          "evidence": {
+            "page": 1,
+            "quote": "Customer Service Certificate",
+            "charStart": 116,
+            "charEnd": 144
+          },
+          "confidence": "medium"
+        },
+        {
+          "value": "First Aid Training",
+          "evidence": {
+            "page": 1,
+            "quote": "First Aid Training",
+            "charStart": 145,
+            "charEnd": 163
+          },
+          "confidence": "medium"
+        }
+      ],
+      "warnings": []
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "CONTACT\n0810-7496-8529\noki.wijayanti25@example.com\nBandung, Indonesia\nDATE OF BIRTH\nFebruary 9, 1992\nCERTIFICATIONS\nCustomer Service Certificate\nFirst Aid Training\nSKILLS\nDisciplined and punctual\nWorks well in a team\nWilling to work shifts\nOki Wijayanti\nWaiter\nPROFILE\nHard-working worker with hands-on operations experience. Comfortable with targets\nand shift work.\nWORK EXPERIENCE\nWaiter\nPT Bumi Sejahtera Ekspres | November 2010 to November 2012\nEDUCATION\nSMA Sentosa Perkasa\nSenior High School, 2007 to 2010"
+      }
+    ],
+    "meta": {
+      "file": "cv-18-en.pdf",
+      "origin": "pdf-text",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 7,
+        "extract": 0,
+        "total": 8
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-18",
+    "fields": {
+      "fullName": {
+        "correct": 0,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.level": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.startYear": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.endYear": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.employer": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.role": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.startDate": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.endDate": {
+        "correct": 1,
+        "total": 1
+      }
+    },
+    "workEntries": {
+      "correct": 1,
+      "total": 1
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 2,
+      "predicted": 2,
+      "matched": 2
+    },
+    "evidence": {
+      "nonNull": 15,
+      "withEvidence": 15,
+      "quoteFound": 15,
+      "quoteSupportsValue": 15
+    },
+    "warnings": {
+      "expected": [],
+      "got": [],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

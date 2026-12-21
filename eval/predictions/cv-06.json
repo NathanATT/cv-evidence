@@ -1,0 +1,354 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Dewi Gunawan",
+        "evidence": {
+          "page": 1,
+          "quote": "Dewi Gunawan",
+          "charStart": 31,
+          "charEnd": 43
+        },
+        "confidence": "high"
+      },
+      "dateOfBirth": {
+        "value": "1992-06-14",
+        "evidence": {
+          "page": 1,
+          "quote": "14/06/1992",
+          "charStart": 76,
+          "charEnd": 86
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281029781476",
+        "evidence": {
+          "page": 1,
+          "quote": "+62 810-2978-1476",
+          "charStart": 193,
+          "charEnd": 210
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "dewi.gunawan97@example.org",
+        "evidence": {
+          "page": 1,
+          "quote": "dewi.gunawan97@example.org",
+          "charStart": 222,
+          "charEnd": 248
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Bogor",
+        "evidence": {
+          "page": 1,
+          "quote": "Bogor",
+          "charStart": 151,
+          "charEnd": 156
+        },
+        "confidence": "medium"
+      },
+      "languageOfDocument": "id",
+      "education": [
+        {
+          "institution": {
+            "value": "SMA Duta Sejahtera",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Duta Sejahtera",
+              "charStart": 272,
+              "charEnd": 290
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Duta Sejahtera",
+              "charStart": 272,
+              "charEnd": 290
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2001,
+            "evidence": {
+              "page": 1,
+              "quote": "2001 - 2004",
+              "charStart": 292,
+              "charEnd": 303
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2004,
+            "evidence": {
+              "page": 1,
+              "quote": "2001 - 2004",
+              "charStart": 292,
+              "charEnd": 303
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Pelita Perkasa Retail",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Pelita Perkasa Retail",
+              "charStart": 342,
+              "charEnd": 366
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Admin Gudang",
+            "evidence": {
+              "page": 1,
+              "quote": "Admin Gudang",
+              "charStart": 326,
+              "charEnd": 338
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2010-10",
+            "evidence": {
+              "page": 1,
+              "quote": "Oktober 2010",
+              "charStart": 368,
+              "charEnd": 380
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2011-10",
+            "evidence": {
+              "page": 1,
+              "quote": "Oktober 2011",
+              "charStart": 383,
+              "charEnd": 395
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Sinar Gemilang Ekspres",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Sinar Gemilang Ekspres",
+              "charStart": 411,
+              "charEnd": 436
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Barista",
+            "evidence": {
+              "page": 1,
+              "quote": "Barista",
+              "charStart": 400,
+              "charEnd": 407
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2012-02",
+            "evidence": {
+              "page": 1,
+              "quote": "Februari 2012",
+              "charStart": 438,
+              "charEnd": 451
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2013-10",
+            "evidence": {
+              "page": 1,
+              "quote": "Oktober 2013",
+              "charStart": 454,
+              "charEnd": 466
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Mitra Lestari Keamanan",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Mitra Lestari Keamanan",
+              "charStart": 486,
+              "charEnd": 511
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Staf Gudang",
+            "evidence": {
+              "page": 1,
+              "quote": "Staf Gudang",
+              "charStart": 471,
+              "charEnd": 482
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2014-01",
+            "evidence": {
+              "page": 1,
+              "quote": "Januari 2014",
+              "charStart": 513,
+              "charEnd": 525
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2016-03",
+            "evidence": {
+              "page": 1,
+              "quote": "Maret 2016",
+              "charStart": 528,
+              "charEnd": 538
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [
+        {
+          "value": "Pelatihan Higiene Sanitasi Pangan",
+          "evidence": {
+            "page": 1,
+            "quote": "Pelatihan Higiene Sanitasi Pangan",
+            "charStart": 553,
+            "charEnd": 586
+          },
+          "confidence": "medium"
+        }
+      ],
+      "warnings": [
+        {
+          "code": "IMPLAUSIBLE_DATE",
+          "message": "SMA Duta Sejahtera starts at age 9"
+        }
+      ]
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "DAFTAR RIWAYAT HIDUP\nNama saya Dewi Gunawan, lahir di Semarang pada tanggal 14/06/1992. Saat ini saya berdomisili di Jl.\nKemuning No. 39, RT 04/RW 01, Bogor. Saya dapat dihubungi melalui nomor +62 810-2978-1476 atau\nemail dewi.gunawan97@example.org.\nRiwayat Pendidikan\n1. SMA Duta Sejahtera (2001 - 2004)\nRiwayat Pekerjaan\n1. Admin Gudang di PT Pelita Perkasa Retail (Oktober 2010 - Oktober 2011)\n2. Barista di PT Sinar Gemilang Ekspres (Februari 2012 - Oktober 2013)\n3. Staf Gudang di PT Mitra Lestari Keamanan (Januari 2014 - Maret 2016)\nSertifikat\n- Pelatihan Higiene Sanitasi Pangan\nDemikian daftar riwayat hidup ini saya buat dengan sebenar-benarnya.\nBogor, 2 November 2026\nDewi Gunawan"
+      }
+    ],
+    "meta": {
+      "file": "cv-06-clean-id.pdf",
+      "origin": "pdf-text",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 8,
+        "extract": 0,
+        "total": 12
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-06",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.level": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.startYear": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.endYear": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.employer": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.role": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.startDate": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.endDate": {
+        "correct": 3,
+        "total": 3
+      }
+    },
+    "workEntries": {
+      "correct": 3,
+      "total": 3
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 1,
+      "predicted": 1,
+      "matched": 1
+    },
+    "evidence": {
+      "nonNull": 22,
+      "withEvidence": 22,
+      "quoteFound": 22,
+      "quoteSupportsValue": 22
+    },
+    "warnings": {
+      "expected": [
+        "IMPLAUSIBLE_DATE"
+      ],
+      "got": [
+        "IMPLAUSIBLE_DATE"
+      ],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

@@ -1,0 +1,440 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Gilang Sembiring Triyono",
+        "evidence": {
+          "page": 1,
+          "quote": "Gilang Sembiring Triyono",
+          "charStart": 31,
+          "charEnd": 55
+        },
+        "confidence": "high"
+      },
+      "dateOfBirth": {
+        "value": "1990-03-16",
+        "evidence": {
+          "page": 1,
+          "quote": "16 Maret 1990",
+          "charStart": 88,
+          "charEnd": 101
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": null,
+        "evidence": null,
+        "confidence": "low"
+      },
+      "email": {
+        "value": "triyonol9@example.net",
+        "evidence": {
+          "page": 1,
+          "quote": "triyonol9@example.net",
+          "charStart": 243,
+          "charEnd": 264
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Makassar",
+        "evidence": {
+          "page": 1,
+          "quote": "Makassar",
+          "charStart": 66,
+          "charEnd": 74
+        },
+        "confidence": "medium"
+      },
+      "languageOfDocument": "id",
+      "education": [
+        {
+          "institution": {
+            "value": "SMA Graha Bestari",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Graha Bestari",
+              "charStart": 288,
+              "charEnd": 305
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Graha Bestari",
+              "charStart": 288,
+              "charEnd": 305
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2006,
+            "evidence": {
+              "page": 1,
+              "quote": "2006 - 2009",
+              "charStart": 307,
+              "charEnd": 318
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2009,
+            "evidence": {
+              "page": 1,
+              "quote": "2006 - 2009",
+              "charStart": 307,
+              "charEnd": 318
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMP Rimba Abadi",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Rimba Abadi",
+              "charStart": 323,
+              "charEnd": 338
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMP",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Rimba Abadi",
+              "charStart": 323,
+              "charEnd": 338
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2003,
+            "evidence": {
+              "page": 1,
+              "quote": "2003 - 2006",
+              "charStart": 340,
+              "charEnd": 351
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2006,
+            "evidence": {
+              "page": 1,
+              "quote": "2003 - 2006",
+              "charStart": 340,
+              "charEnd": 351
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SD Nusa Semesta",
+            "evidence": {
+              "page": 1,
+              "quote": "SD Nusa Semesta",
+              "charStart": 356,
+              "charEnd": 371
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SD",
+            "evidence": {
+              "page": 1,
+              "quote": "SD Nusa Semesta",
+              "charStart": 356,
+              "charEnd": 371
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 1997,
+            "evidence": {
+              "page": 1,
+              "quote": "1997 - 2003",
+              "charStart": 373,
+              "charEnd": 384
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2003,
+            "evidence": {
+              "page": 1,
+              "quote": "1997 - 2003",
+              "charStart": 373,
+              "charEnd": 384
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Rimba Dirgantara Kebersihan",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Rimba Dirgantara Kebersihan",
+              "charStart": 429,
+              "charEnd": 459
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Petugas Kebersihan",
+            "evidence": {
+              "page": 1,
+              "quote": "Petugas Kebersihan",
+              "charStart": 407,
+              "charEnd": 425
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2009-07",
+            "evidence": {
+              "page": 1,
+              "quote": "Juli 2009",
+              "charStart": 461,
+              "charEnd": 470
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2011-03",
+            "evidence": {
+              "page": 1,
+              "quote": "Maret 2011",
+              "charStart": 473,
+              "charEnd": 483
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Bumi Mandala Servis Yuni",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Bumi Mandala Servis Yuni",
+              "charStart": 501,
+              "charEnd": 528
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Pramusaji",
+            "evidence": {
+              "page": 1,
+              "quote": "Pramusaji",
+              "charStart": 488,
+              "charEnd": 497
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2011",
+            "evidence": {
+              "page": 1,
+              "quote": "Yuni 2011",
+              "charStart": 524,
+              "charEnd": 533
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2014-03",
+            "evidence": {
+              "page": 1,
+              "quote": "Maret 2014",
+              "charStart": 536,
+              "charEnd": 546
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Bumi Mandala Gudang",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Bumi Mandala Gudang",
+              "charStart": 562,
+              "charEnd": 584
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Barista",
+            "evidence": {
+              "page": 1,
+              "quote": "Barista",
+              "charStart": 551,
+              "charEnd": 558
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2014",
+            "evidence": {
+              "page": 1,
+              "quote": "ull 2014",
+              "charStart": 586,
+              "charEnd": 594
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "present",
+            "evidence": {
+              "page": 1,
+              "quote": "Sekarang",
+              "charStart": 597,
+              "charEnd": 605
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [
+        {
+          "value": ". Sertifikat Barista Dasar",
+          "evidence": {
+            "page": 1,
+            "quote": ". Sertifikat Barista Dasar",
+            "charStart": 618,
+            "charEnd": 644
+          },
+          "confidence": "medium"
+        }
+      ],
+      "warnings": [
+        {
+          "code": "MISSING_REQUIRED",
+          "message": "Missing required: phone"
+        },
+        {
+          "code": "TIMELINE_OVERLAP",
+          "message": "PT Bumi Mandala Servis Yuni overlaps PT Rimba Dirgantara Kebersihan by 3 months"
+        },
+        {
+          "code": "TIMELINE_OVERLAP",
+          "message": "PT Bumi Mandala Gudang overlaps PT Bumi Mandala Servis Yuni by 3 months"
+        }
+      ]
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "DAFTAR RIWAYAT HIDUP\nNama saya Gilang Sembiring Triyono. lahir di Makassar pada tanggal 16 Maret 1990. Saat ini saya\nberdomisili di Jl. Kenanga No. 84, RT O1/RW 02, Makassar. Saya dapat dihubungi melalui nomor 0810 6671\n7557 atau email gilang triyonol9@example.net.\nRiwayat Pendidikan\n1. SMA Graha Bestari (2006 - 2009)\n2. SMP Rimba Abadi (2003 - 2006)\n3. SD Nusa Semesta (1997 - 2003)\nRiwayat Pekerjaan\n1. Petugas Kebersihan di PT Rimba Dirgantara Kebersihan (Juli 2009 - Maret 2011)\n2. Pramusaji di PT Bumi Mandala Servis Yuni 2011 - Maret 2014)\n3. Barista di PT Bumi Mandala Gudang (ull 2014 - Sekarang)\nSertifikat\n. Sertifikat Barista Dasar\nDemikian daftar riwayat hidup ini saya buat dengan sebenar-benarnya.\nMakassar, 2 November 2026\nGilang Sembiring Triyono"
+      }
+    ],
+    "meta": {
+      "file": "cv-26-degraded.jpg",
+      "origin": "ocr",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 1483,
+        "extract": 0,
+        "total": 1487
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-26",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 0,
+        "total": 1
+      },
+      "email": {
+        "correct": 0,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.level": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.startYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.endYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.employer": {
+        "correct": 2,
+        "total": 3
+      },
+      "workHistory.role": {
+        "correct": 2,
+        "total": 3
+      },
+      "workHistory.startDate": {
+        "correct": 1,
+        "total": 3
+      },
+      "workHistory.endDate": {
+        "correct": 2,
+        "total": 3
+      }
+    },
+    "workEntries": {
+      "correct": 1,
+      "total": 3
+    },
+    "extraWorkEntries": 1,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 1,
+      "predicted": 1,
+      "matched": 1
+    },
+    "evidence": {
+      "nonNull": 29,
+      "withEvidence": 29,
+      "quoteFound": 29,
+      "quoteSupportsValue": 29
+    },
+    "warnings": {
+      "expected": [],
+      "got": [
+        "MISSING_REQUIRED",
+        "TIMELINE_OVERLAP"
+      ],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

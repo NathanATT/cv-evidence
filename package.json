@@ -1,0 +1,53 @@
+{
+  "name": "cv-evidence",
+  "version": "0.1.0",
+  "description": "Turn messy CVs into schema-validated JSON where every field links back to the exact source text.",
+  "author": "Nathan Andrew Tionardi",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "cv-evidence": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "test": "vitest run",
+    "generate": "tsx scripts/generate-dataset.ts",
+    "eval": "tsx eval/run.ts",
+    "dev": "tsx src/server.ts",
+    "cv-evidence": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0",
+    "@hono/node-server": "^2.1.13",
+    "@napi-rs/canvas": "^1.2.1",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "@tesseract.js-data/ind": "^1.0.0",
+    "hono": "^5.0.3",
+    "pdfjs-dist": "^6.5.438",
+    "sharp": "^0.35.6",
+    "tesseract.js": "^7.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "@types/node": "^26.6.12",
+    "pdf-lib": "^1.17.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "sharp",
+      "@napi-rs/canvas"
+    ]
+  },
+  "packageManager": "pnpm@10.28.0"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "cv-12",
+  "file": "cv-12-en.pdf",
+  "kind": "en",
+  "scanned": false,
+  "template": "simple",
+  "planted": [],
+  "expectedWarnings": [],
+  "truth": {
+    "fullName": "Gilang Ramadhani",
+    "dateOfBirth": "2001-08-19",
+    "phone": "+6281077709235",
+    "email": "gilang.ramadhani28@example.com",
+    "city": "Jakarta Utara",
+    "languageOfDocument": "en",
+    "education": [
+      {
+        "institution": "Politeknik Cahaya Prakarsa",
+        "level": "D3",
+        "startYear": 2020,
+        "endYear": 2023
+      },
+      {
+        "institution": "SMK Duta Perkasa",
+        "level": "SMA/SMK",
+        "startYear": 2017,
+        "endYear": 2020
+      },
+      {
+        "institution": "SMP Cahaya Utama",
+        "level": "SMP",
+        "startYear": 2014,
+        "endYear": 2017
+      },
+      {
+        "institution": "SD Samudra Mandala",
+        "level": "SD",
+        "startYear": 2008,
+        "endYear": 2014
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Nusa Semesta Logistik",
+        "role": "Waiter",
+        "startDate": "2023-08",
+        "endDate": "2024-04"
+      }
+    ],
+    "certifications": []
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "cv-21",
+  "file": "cv-21-mixed.pdf",
+  "kind": "mixed",
+  "scanned": false,
+  "template": "narrative",
+  "planted": [],
+  "expectedWarnings": [],
+  "truth": {
+    "fullName": "Ayu Ramadhani",
+    "dateOfBirth": "1999-06-05",
+    "phone": "+6281024035642",
+    "email": "ayu.ramadhani64@example.com",
+    "city": "Medan",
+    "languageOfDocument": "mixed",
+    "education": [
+      {
+        "institution": "Politeknik Graha Mandala",
+        "level": "D3",
+        "startYear": 2018,
+        "endYear": 2021
+      },
+      {
+        "institution": "SMK Nusa Semesta",
+        "level": "SMA/SMK",
+        "startYear": 2015,
+        "endYear": 2018
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Duta Makmur Ekspres",
+        "role": "Helper Produksi",
+        "startDate": "2021-09",
+        "endDate": "2024-01"
+      },
+      {
+        "employer": "PT Tirta Lestari Kuliner",
+        "role": "Petugas Kebersihan",
+        "startDate": "2024-02",
+        "endDate": "2025-10"
+      },
+      {
+        "employer": "PT Sinar Lumintu Keamanan",
+        "role": "Admin Gudang",
+        "startDate": "2026-01",
+        "endDate": "present"
+      }
+    ],
+    "certifications": []
+  }
+}

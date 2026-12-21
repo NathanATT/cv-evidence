@@ -1,0 +1,427 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Taufik Gunawan",
+        "evidence": {
+          "page": 1,
+          "quote": "Taufik Gunawan",
+          "charStart": 45,
+          "charEnd": 59
+        },
+        "confidence": "high"
+      },
+      "dateOfBirth": {
+        "value": "1994-06-22",
+        "evidence": {
+          "page": 1,
+          "quote": "22-06-1994",
+          "charStart": 91,
+          "charEnd": 101
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281096426314",
+        "evidence": {
+          "page": 1,
+          "quote": "0810-9642-6314",
+          "charStart": 163,
+          "charEnd": 177
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "taufik.gunawan36@example.org",
+        "evidence": {
+          "page": 1,
+          "quote": "taufik.gunawan36@example.org",
+          "charStart": 186,
+          "charEnd": 214
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Depok",
+        "evidence": {
+          "page": 1,
+          "quote": "Jl. Dahlia No. 15, RT 08/RW 01, Depok",
+          "charStart": 111,
+          "charEnd": 148
+        },
+        "confidence": "high"
+      },
+      "languageOfDocument": "id",
+      "education": [
+        {
+          "institution": {
+            "value": "SMK Puncak Abadi",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Puncak Abadi",
+              "charStart": 240,
+              "charEnd": 256
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Puncak Abadi",
+              "charStart": 240,
+              "charEnd": 256
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2010,
+            "evidence": {
+              "page": 1,
+              "quote": "2010 - 2013",
+              "charStart": 226,
+              "charEnd": 237
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2013,
+            "evidence": {
+              "page": 1,
+              "quote": "2010 - 2013",
+              "charStart": 226,
+              "charEnd": 237
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMP Tirta Makmur",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Tirta Makmur",
+              "charStart": 293,
+              "charEnd": 309
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMP",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Tirta Makmur",
+              "charStart": 293,
+              "charEnd": 309
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2007,
+            "evidence": {
+              "page": 1,
+              "quote": "2007 - 2010",
+              "charStart": 279,
+              "charEnd": 290
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2010,
+            "evidence": {
+              "page": 1,
+              "quote": "2007 - 2010",
+              "charStart": 279,
+              "charEnd": 290
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Nusa Semesta Pangan",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Nusa Semesta Pangan",
+              "charStart": 345,
+              "charEnd": 367
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Barista",
+            "evidence": {
+              "page": 1,
+              "quote": "Barista",
+              "charStart": 376,
+              "charEnd": 383
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2013-07",
+            "evidence": {
+              "page": 1,
+              "quote": "07/2013",
+              "charStart": 327,
+              "charEnd": 334
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2015-05",
+            "evidence": {
+              "page": 1,
+              "quote": "05/2015",
+              "charStart": 337,
+              "charEnd": 344
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Lembayung Dirgantara Ekspres",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Lembayung Dirgantara Ekspres",
+              "charStart": 402,
+              "charEnd": 433
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Petugas Kebersihan",
+            "evidence": {
+              "page": 1,
+              "quote": "Petugas Kebersihan",
+              "charStart": 442,
+              "charEnd": 460
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2017-03",
+            "evidence": {
+              "page": 1,
+              "quote": "03/2017",
+              "charStart": 384,
+              "charEnd": 391
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2018-08",
+            "evidence": {
+              "page": 1,
+              "quote": "08/2018",
+              "charStart": 394,
+              "charEnd": 401
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Sinar Jayaraya Gudang",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Sinar Jayaraya Gudang",
+              "charStart": 479,
+              "charEnd": 503
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Satpam",
+            "evidence": {
+              "page": 1,
+              "quote": "Satpam",
+              "charStart": 512,
+              "charEnd": 518
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2018-10",
+            "evidence": {
+              "page": 1,
+              "quote": "10/2018",
+              "charStart": 461,
+              "charEnd": 468
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2020-09",
+            "evidence": {
+              "page": 1,
+              "quote": "09/2020",
+              "charStart": 471,
+              "charEnd": 478
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Lembayung Gemilang Servis",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Lembayung Gemilang Servis",
+              "charStart": 538,
+              "charEnd": 566
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Kurir",
+            "evidence": {
+              "page": 1,
+              "quote": "Kurir",
+              "charStart": 575,
+              "charEnd": 580
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2021-01",
+            "evidence": {
+              "page": 1,
+              "quote": "01/2021",
+              "charStart": 519,
+              "charEnd": 526
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "present",
+            "evidence": {
+              "page": 1,
+              "quote": "Sekarang",
+              "charStart": 529,
+              "charEnd": 537
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [],
+      "warnings": [
+        {
+          "code": "TIMELINE_GAP",
+          "message": "21 months between PT Nusa Semesta Pangan and PT Lembayung Dirgantara Ekspres"
+        }
+      ]
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "CURRICULUM VITAE\nDATA PRIBADI\nNama Lengkap : Taufik Gunawan\nTempat, Tanggal Lahir : Depok, 22-06-1994\nAlamat : Jl. Dahlia No. 15, RT 08/RW 01, Depok\nNo. HP / WA : 0810-9642-6314\nEmail : taufik.gunawan36@example.org\nPENDIDIKAN\n2010 - 2013 : SMK Puncak Abadi\nJurusan: Teknik Mesin\n2007 - 2010 : SMP Tirta Makmur\nPENGALAMAN KERJA\n07/2013 - 05/2015\nPT Nusa Semesta Pangan\nPosisi: Barista\n03/2017 - 08/2018\nPT Lembayung Dirgantara Ekspres\nPosisi: Petugas Kebersihan\n10/2018 - 09/2020\nPT Sinar Jayaraya Gudang\nPosisi: Satpam\n01/2021 - Sekarang\nPT Lembayung Gemilang Servis\nPosisi: Kurir\nKEAHLIAN\nDisiplin dan tepat waktu, Mampu bekerja dalam tim, Bersedia kerja shift"
+      }
+    ],
+    "meta": {
+      "file": "cv-03-clean-id.pdf",
+      "origin": "pdf-text",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 13,
+        "extract": 0,
+        "total": 16
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-03",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 2,
+        "total": 2
+      },
+      "education.level": {
+        "correct": 2,
+        "total": 2
+      },
+      "education.startYear": {
+        "correct": 2,
+        "total": 2
+      },
+      "education.endYear": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.employer": {
+        "correct": 4,
+        "total": 4
+      },
+      "workHistory.role": {
+        "correct": 4,
+        "total": 4
+      },
+      "workHistory.startDate": {
+        "correct": 4,
+        "total": 4
+      },
+      "workHistory.endDate": {
+        "correct": 4,
+        "total": 4
+      }
+    },
+    "workEntries": {
+      "correct": 4,
+      "total": 4
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 0,
+      "predicted": 0,
+      "matched": 0
+    },
+    "evidence": {
+      "nonNull": 29,
+      "withEvidence": 29,
+      "quoteFound": 29,
+      "quoteSupportsValue": 29
+    },
+    "warnings": {
+      "expected": [
+        "TIMELINE_GAP"
+      ],
+      "got": [
+        "TIMELINE_GAP"
+      ],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

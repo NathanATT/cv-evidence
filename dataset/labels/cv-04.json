@@ -1,0 +1,56 @@
+{
+  "id": "cv-04",
+  "file": "cv-04-clean-id.pdf",
+  "kind": "clean-id",
+  "scanned": false,
+  "template": "sidebar",
+  "planted": [],
+  "expectedWarnings": [],
+  "truth": {
+    "fullName": "Maya Irawati",
+    "dateOfBirth": "2001-07-13",
+    "phone": "+6281057073806",
+    "email": "maya.irawati28@example.com",
+    "city": "Jakarta Utara",
+    "languageOfDocument": "id",
+    "education": [
+      {
+        "institution": "SMK Cahaya Semesta",
+        "level": "SMA/SMK",
+        "startYear": 2016,
+        "endYear": 2019
+      },
+      {
+        "institution": "SMP Bumi Lestari",
+        "level": "SMP",
+        "startYear": 2013,
+        "endYear": 2016
+      },
+      {
+        "institution": "SD Pelita Abadi",
+        "level": "SD",
+        "startYear": 2007,
+        "endYear": 2013
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Rimba Lumintu Kebersihan",
+        "role": "Pengemudi",
+        "startDate": "2019-10",
+        "endDate": "2021-09"
+      },
+      {
+        "employer": "PT Pelita Utama Gudang",
+        "role": "Operator Forklift",
+        "startDate": "2021-10",
+        "endDate": "present"
+      }
+    ],
+    "certifications": [
+      "Sertifikat Gada Pratama",
+      "Pelatihan Pertolongan Pertama",
+      "Sertifikat Barista Dasar"
+    ]
+  }
+}

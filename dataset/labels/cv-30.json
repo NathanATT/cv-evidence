@@ -1,0 +1,48 @@
+{
+  "id": "cv-30",
+  "file": "cv-30-degraded.pdf",
+  "kind": "degraded",
+  "scanned": true,
+  "template": "classic",
+  "planted": [],
+  "expectedWarnings": [],
+  "truth": {
+    "fullName": "Ayu Utami",
+    "dateOfBirth": "2000-11-20",
+    "phone": "+6281079354747",
+    "email": "ayu.utami20@example.net",
+    "city": "Sidoarjo",
+    "languageOfDocument": "id",
+    "education": [
+      {
+        "institution": "SMA Kencana Dirgantara",
+        "level": "SMA/SMK",
+        "startYear": 2015,
+        "endYear": 2018
+      },
+      {
+        "institution": "SMP Karya Perkasa",
+        "level": "SMP",
+        "startYear": 2012,
+        "endYear": 2015
+      },
+      {
+        "institution": "SD Mitra Prakarsa",
+        "level": "SD",
+        "startYear": 2006,
+        "endYear": 2012
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Kencana Persada Pangan",
+        "role": "Satpam",
+        "startDate": "2018-06",
+        "endDate": "2020-03"
+      }
+    ],
+    "certifications": [
+      "Sertifikat Pelayanan Pelanggan"
+    ]
+  }
+}

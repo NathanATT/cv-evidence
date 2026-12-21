@@ -1,0 +1,389 @@
+{
+  "run": {
+    "extractor": "heuristic",
+    "model": "rules",
+    "date": "2026-12-21",
+    "subset": "full set",
+    "referenceDate": "2026-12-01"
+  },
+  "groups": {
+    "All": {
+      "files": 30,
+      "failed": 0,
+      "coreIdentity": {
+        "correct": 138,
+        "total": 150
+      },
+      "workEntries": {
+        "correct": 66,
+        "total": 71
+      },
+      "educationFields": {
+        "correct": 272,
+        "total": 272
+      },
+      "language": {
+        "correct": 29,
+        "total": 30
+      },
+      "perField": {
+        "fullName": {
+          "correct": 26,
+          "total": 30
+        },
+        "dateOfBirth": {
+          "correct": 28,
+          "total": 30
+        },
+        "phone": {
+          "correct": 29,
+          "total": 30
+        },
+        "email": {
+          "correct": 26,
+          "total": 30
+        },
+        "city": {
+          "correct": 29,
+          "total": 30
+        },
+        "education.institution": {
+          "correct": 68,
+          "total": 68
+        },
+        "education.level": {
+          "correct": 68,
+          "total": 68
+        },
+        "education.startYear": {
+          "correct": 68,
+          "total": 68
+        },
+        "education.endYear": {
+          "correct": 68,
+          "total": 68
+        },
+        "workHistory.employer": {
+          "correct": 70,
+          "total": 71
+        },
+        "workHistory.role": {
+          "correct": 67,
+          "total": 71
+        },
+        "workHistory.startDate": {
+          "correct": 69,
+          "total": 71
+        },
+        "workHistory.endDate": {
+          "correct": 70,
+          "total": 71
+        }
+      },
+      "evidence": {
+        "nonNull": 738,
+        "withEvidence": 738,
+        "quoteFound": 738,
+        "quoteSupportsValue": 738
+      },
+      "certifications": {
+        "truth": 43,
+        "predicted": 39,
+        "matched": 35
+      },
+      "extraWorkEntries": 1,
+      "warnings": {
+        "perCode": {
+          "MISSING_REQUIRED": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 0
+          },
+          "TIMELINE_GAP": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          },
+          "TIMELINE_OVERLAP": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 0
+          },
+          "IMPLAUSIBLE_DATE": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        "tp": 8,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.8,
+        "recall": 1
+      },
+      "unverifiedEvidenceWarnings": 0,
+      "latencyMs": {
+        "mean": 419.23333333333335,
+        "p50": 12,
+        "p50TextPdf": 10.5,
+        "p50Ocr": 2165
+      },
+      "costUsd": {
+        "meanPerCv": 0,
+        "total": 0
+      }
+    },
+    "Text PDFs": {
+      "files": 24,
+      "failed": 0,
+      "coreIdentity": {
+        "correct": 116,
+        "total": 120
+      },
+      "workEntries": {
+        "correct": 55,
+        "total": 55
+      },
+      "educationFields": {
+        "correct": 216,
+        "total": 216
+      },
+      "language": {
+        "correct": 23,
+        "total": 24
+      },
+      "perField": {
+        "fullName": {
+          "correct": 20,
+          "total": 24
+        },
+        "dateOfBirth": {
+          "correct": 24,
+          "total": 24
+        },
+        "phone": {
+          "correct": 24,
+          "total": 24
+        },
+        "email": {
+          "correct": 24,
+          "total": 24
+        },
+        "city": {
+          "correct": 24,
+          "total": 24
+        },
+        "education.institution": {
+          "correct": 54,
+          "total": 54
+        },
+        "education.level": {
+          "correct": 54,
+          "total": 54
+        },
+        "education.startYear": {
+          "correct": 54,
+          "total": 54
+        },
+        "education.endYear": {
+          "correct": 54,
+          "total": 54
+        },
+        "workHistory.employer": {
+          "correct": 55,
+          "total": 55
+        },
+        "workHistory.role": {
+          "correct": 55,
+          "total": 55
+        },
+        "workHistory.startDate": {
+          "correct": 55,
+          "total": 55
+        },
+        "workHistory.endDate": {
+          "correct": 55,
+          "total": 55
+        }
+      },
+      "evidence": {
+        "nonNull": 585,
+        "withEvidence": 585,
+        "quoteFound": 585,
+        "quoteSupportsValue": 585
+      },
+      "certifications": {
+        "truth": 34,
+        "predicted": 30,
+        "matched": 29
+      },
+      "extraWorkEntries": 0,
+      "warnings": {
+        "perCode": {
+          "MISSING_REQUIRED": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          },
+          "TIMELINE_GAP": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0
+          },
+          "TIMELINE_OVERLAP": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          },
+          "IMPLAUSIBLE_DATE": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1
+      },
+      "unverifiedEvidenceWarnings": 0,
+      "latencyMs": {
+        "mean": 37.291666666666664,
+        "p50": 10.5,
+        "p50TextPdf": 10.5,
+        "p50Ocr": null
+      },
+      "costUsd": {
+        "meanPerCv": 0,
+        "total": 0
+      }
+    },
+    "Scans": {
+      "files": 6,
+      "failed": 0,
+      "coreIdentity": {
+        "correct": 22,
+        "total": 30
+      },
+      "workEntries": {
+        "correct": 11,
+        "total": 16
+      },
+      "educationFields": {
+        "correct": 56,
+        "total": 56
+      },
+      "language": {
+        "correct": 6,
+        "total": 6
+      },
+      "perField": {
+        "fullName": {
+          "correct": 6,
+          "total": 6
+        },
+        "dateOfBirth": {
+          "correct": 4,
+          "total": 6
+        },
+        "phone": {
+          "correct": 5,
+          "total": 6
+        },
+        "email": {
+          "correct": 2,
+          "total": 6
+        },
+        "city": {
+          "correct": 5,
+          "total": 6
+        },
+        "education.institution": {
+          "correct": 14,
+          "total": 14
+        },
+        "education.level": {
+          "correct": 14,
+          "total": 14
+        },
+        "education.startYear": {
+          "correct": 14,
+          "total": 14
+        },
+        "education.endYear": {
+          "correct": 14,
+          "total": 14
+        },
+        "workHistory.employer": {
+          "correct": 15,
+          "total": 16
+        },
+        "workHistory.role": {
+          "correct": 12,
+          "total": 16
+        },
+        "workHistory.startDate": {
+          "correct": 14,
+          "total": 16
+        },
+        "workHistory.endDate": {
+          "correct": 15,
+          "total": 16
+        }
+      },
+      "evidence": {
+        "nonNull": 153,
+        "withEvidence": 153,
+        "quoteFound": 153,
+        "quoteSupportsValue": 153
+      },
+      "certifications": {
+        "truth": 9,
+        "predicted": 9,
+        "matched": 6
+      },
+      "extraWorkEntries": 1,
+      "warnings": {
+        "perCode": {
+          "MISSING_REQUIRED": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0
+          },
+          "TIMELINE_GAP": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0
+          },
+          "TIMELINE_OVERLAP": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0
+          },
+          "IMPLAUSIBLE_DATE": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.3333333333333333,
+        "recall": 1
+      },
+      "unverifiedEvidenceWarnings": 0,
+      "latencyMs": {
+        "mean": 1947,
+        "p50": 2165,
+        "p50TextPdf": null,
+        "p50Ocr": 2165
+      },
+      "costUsd": {
+        "meanPerCv": 0,
+        "total": 0
+      }
+    }
+  }
+}

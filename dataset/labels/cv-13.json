@@ -1,0 +1,52 @@
+{
+  "id": "cv-13",
+  "file": "cv-13-en.pdf",
+  "kind": "en",
+  "scanned": false,
+  "template": "classic",
+  "planted": [
+    "overlap"
+  ],
+  "expectedWarnings": [
+    "TIMELINE_OVERLAP"
+  ],
+  "truth": {
+    "fullName": "Wulan Nugraha Yulianto",
+    "dateOfBirth": "1993-11-24",
+    "phone": "+6281069029769",
+    "email": "wulan.yulianto83@example.net",
+    "city": "Depok",
+    "languageOfDocument": "en",
+    "education": [
+      {
+        "institution": "SMK Graha Lumintu",
+        "level": "SMA/SMK",
+        "startYear": 2009,
+        "endYear": 2012
+      },
+      {
+        "institution": "SMP Cahaya Jayaraya",
+        "level": "SMP",
+        "startYear": 2006,
+        "endYear": 2009
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Pelita Makmur Kuliner",
+        "role": "Security Guard",
+        "startDate": "2012-11",
+        "endDate": "2015-09"
+      },
+      {
+        "employer": "PT Puncak Wiguna Kuliner",
+        "role": "Barista",
+        "startDate": "2015-02",
+        "endDate": "present"
+      }
+    ],
+    "certifications": [
+      "General Occupational Safety (K3) Certificate"
+    ]
+  }
+}

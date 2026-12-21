@@ -1,0 +1,56 @@
+{
+  "id": "cv-02",
+  "file": "cv-02-clean-id.pdf",
+  "kind": "clean-id",
+  "scanned": false,
+  "template": "narrative",
+  "planted": [],
+  "expectedWarnings": [],
+  "truth": {
+    "fullName": "Wahyu Setiadi",
+    "dateOfBirth": "1992-10-08",
+    "phone": "+6281070666731",
+    "email": "wahyu.setiadi92@example.org",
+    "city": "Bandung",
+    "languageOfDocument": "id",
+    "education": [
+      {
+        "institution": "SMA Duta Abadi",
+        "level": "SMA/SMK",
+        "startYear": 2007,
+        "endYear": 2010
+      },
+      {
+        "institution": "SMP Mitra Abadi",
+        "level": "SMP",
+        "startYear": 2004,
+        "endYear": 2007
+      },
+      {
+        "institution": "SD Karya Perkasa",
+        "level": "SD",
+        "startYear": 1998,
+        "endYear": 2004
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Rimba Persada Servis",
+        "role": "Kurir",
+        "startDate": "2010-08",
+        "endDate": "2011-04"
+      },
+      {
+        "employer": "PT Duta Bestari Niaga",
+        "role": "Petugas Kebersihan",
+        "startDate": "2011-08",
+        "endDate": "2013-03"
+      }
+    ],
+    "certifications": [
+      "Sertifikat Barista Dasar",
+      "Pelatihan Higiene Sanitasi Pangan",
+      "Pelatihan Pertolongan Pertama"
+    ]
+  }
+}

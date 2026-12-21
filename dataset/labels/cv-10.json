@@ -1,0 +1,56 @@
+{
+  "id": "cv-10",
+  "file": "cv-10-clean-id.pdf",
+  "kind": "clean-id",
+  "scanned": false,
+  "template": "narrative",
+  "planted": [],
+  "expectedWarnings": [],
+  "truth": {
+    "fullName": "Lestari Cahyani",
+    "dateOfBirth": "2002-05-04",
+    "phone": "+6281066887162",
+    "email": "lestari.cahyani96@example.net",
+    "city": "Depok",
+    "languageOfDocument": "id",
+    "education": [
+      {
+        "institution": "SMA Kencana Lumintu",
+        "level": "SMA/SMK",
+        "startYear": 2017,
+        "endYear": 2020
+      },
+      {
+        "institution": "SMP Tirta Dirgantara",
+        "level": "SMP",
+        "startYear": 2014,
+        "endYear": 2017
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Bumi Lestari Kebersihan",
+        "role": "Pengemudi",
+        "startDate": "2020-12",
+        "endDate": "2023-09"
+      },
+      {
+        "employer": "PT Bumi Mandala Ekspres",
+        "role": "Barista",
+        "startDate": "2024-01",
+        "endDate": "2024-09"
+      },
+      {
+        "employer": "PT Nusa Utama Pangan",
+        "role": "Kurir",
+        "startDate": "2024-10",
+        "endDate": "present"
+      }
+    ],
+    "certifications": [
+      "Sertifikat Pelayanan Pelanggan",
+      "SIO Forklift Kelas II",
+      "Pelatihan Higiene Sanitasi Pangan"
+    ]
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Basic Barista Certificate",
+        "evidence": {
+          "page": 1,
+          "quote": "Basic Barista Certificate",
+          "charStart": 111,
+          "charEnd": 136
+        },
+        "confidence": "medium"
+      },
+      "dateOfBirth": {
+        "value": "1998-05-10",
+        "evidence": {
+          "page": 1,
+          "quote": "May 10, 1998",
+          "charStart": 83,
+          "charEnd": 95
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281040080706",
+        "evidence": {
+          "page": 1,
+          "quote": "0810-4008-0706",
+          "charStart": 8,
+          "charEnd": 22
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "fajar.suryani76@example.com",
+        "evidence": {
+          "page": 1,
+          "quote": "fajar.suryani76@example.com",
+          "charStart": 23,
+          "charEnd": 50
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Bekasi",
+        "evidence": {
+          "page": 1,
+          "quote": "Bekasi, Indonesia",
+          "charStart": 51,
+          "charEnd": 68
+        },
+        "confidence": "medium"
+      },
+      "languageOfDocument": "en",
+      "education": [
+        {
+          "institution": {
+            "value": "SMK Bumi Dirgantara",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Bumi Dirgantara",
+              "charStart": 449,
+              "charEnd": 468
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Bumi Dirgantara",
+              "charStart": 449,
+              "charEnd": 468
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2013,
+            "evidence": {
+              "page": 1,
+              "quote": "2013 - 2016",
+              "charStart": 493,
+              "charEnd": 504
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2016,
+            "evidence": {
+              "page": 1,
+              "quote": "2013 - 2016",
+              "charStart": 493,
+              "charEnd": 504
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMP Kencana Bestari",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Kencana Bestari",
+              "charStart": 505,
+              "charEnd": 524
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMP",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Kencana Bestari",
+              "charStart": 505,
+              "charEnd": 524
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2010,
+            "evidence": {
+              "page": 1,
+              "quote": "2010 - 2013",
+              "charStart": 545,
+              "charEnd": 556
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2013,
+            "evidence": {
+              "page": 1,
+              "quote": "2010 - 2013",
+              "charStart": 545,
+              "charEnd": 556
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SD Nusa Sejahtera",
+            "evidence": {
+              "page": 1,
+              "quote": "SD Nusa Sejahtera",
+              "charStart": 557,
+              "charEnd": 574
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SD",
+            "evidence": {
+              "page": 1,
+              "quote": "SD Nusa Sejahtera",
+              "charStart": 557,
+              "charEnd": 574
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2004,
+            "evidence": {
+              "page": 1,
+              "quote": "2004 - 2010",
+              "charStart": 594,
+              "charEnd": 605
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2010,
+            "evidence": {
+              "page": 1,
+              "quote": "2004 - 2010",
+              "charStart": 594,
+              "charEnd": 605
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Cahaya Persada Retail",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Cahaya Persada Retail",
+              "charStart": 394,
+              "charEnd": 418
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Cleaning Staff",
+            "evidence": {
+              "page": 1,
+              "quote": "Cleaning Staff",
+              "charStart": 246,
+              "charEnd": 260
+            },
+            "confidence": "medium"
+          },
+          "startDate": {
+            "value": "2016-06",
+            "evidence": {
+              "page": 1,
+              "quote": "06/2016",
+              "charStart": 421,
+              "charEnd": 428
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2017-07",
+            "evidence": {
+              "page": 1,
+              "quote": "07/2017",
+              "charStart": 431,
+              "charEnd": 438
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [
+        {
+          "value": "Basic Barista Certificate",
+          "evidence": {
+            "page": 1,
+            "quote": "Basic Barista Certificate",
+            "charStart": 111,
+            "charEnd": 136
+          },
+          "confidence": "medium"
+        },
+        {
+          "value": "First Aid Training",
+          "evidence": {
+            "page": 1,
+            "quote": "First Aid Training",
+            "charStart": 137,
+            "charEnd": 155
+          },
+          "confidence": "medium"
+        }
+      ],
+      "warnings": []
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "CONTACT\n0810-4008-0706\nfajar.suryani76@example.com\nBekasi, Indonesia\nDATE OF BIRTH\nMay 10, 1998\nCERTIFICATIONS\nBasic Barista Certificate\nFirst Aid Training\nSKILLS\nDisciplined and punctual\nWorks well in a team\nWilling to work shifts\nFajar Suryani\nCleaning Staff\nPROFILE\nReliable worker with hands-on operations experience. Comfortable with targets and\nshift work.\nWORK EXPERIENCE\nCleaning Staff\nPT Cahaya Persada Retail | 06/2016 - 07/2017\nEDUCATION\nSMK Bumi Dirgantara\nVocational High School, 2013 - 2016\nSMP Kencana Bestari\nJunior High School, 2010 - 2013\nSD Nusa Sejahtera\nElementary School, 2004 - 2010"
+      }
+    ],
+    "meta": {
+      "file": "cv-11-en.pdf",
+      "origin": "pdf-text",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 8,
+        "extract": 1,
+        "total": 10
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-11",
+    "fields": {
+      "fullName": {
+        "correct": 0,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.level": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.startYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.endYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.employer": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.role": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.startDate": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.endDate": {
+        "correct": 1,
+        "total": 1
+      }
+    },
+    "workEntries": {
+      "correct": 1,
+      "total": 1
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 2,
+      "predicted": 2,
+      "matched": 2
+    },
+    "evidence": {
+      "nonNull": 23,
+      "withEvidence": 23,
+      "quoteFound": 23,
+      "quoteSupportsValue": 23
+    },
+    "warnings": {
+      "expected": [],
+      "got": [],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

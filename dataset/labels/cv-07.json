@@ -1,0 +1,49 @@
+{
+  "id": "cv-07",
+  "file": "cv-07-clean-id.pdf",
+  "kind": "clean-id",
+  "scanned": false,
+  "template": "classic",
+  "planted": [],
+  "expectedWarnings": [],
+  "truth": {
+    "fullName": "Yusuf Yulianto",
+    "dateOfBirth": "1994-11-21",
+    "phone": "+6281017482123",
+    "email": "yusuf.yulianto84@example.net",
+    "city": "Surabaya",
+    "languageOfDocument": "id",
+    "education": [
+      {
+        "institution": "SMK Kencana Wiguna",
+        "level": "SMA/SMK",
+        "startYear": 2009,
+        "endYear": 2012
+      },
+      {
+        "institution": "SMP Cahaya Utama",
+        "level": "SMP",
+        "startYear": 2006,
+        "endYear": 2009
+      },
+      {
+        "institution": "SD Sinar Jayaraya",
+        "level": "SD",
+        "startYear": 2000,
+        "endYear": 2006
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Samudra Mandala Servis",
+        "role": "Helper Produksi",
+        "startDate": "2012-07",
+        "endDate": "present"
+      }
+    ],
+    "certifications": [
+      "Sertifikat Gada Pratama",
+      "SIO Forklift Kelas II"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "cv-09",
+  "file": "cv-09-clean-id.pdf",
+  "kind": "clean-id",
+  "scanned": false,
+  "template": "simple",
+  "planted": [
+    "missing-phone"
+  ],
+  "expectedWarnings": [
+    "MISSING_REQUIRED"
+  ],
+  "truth": {
+    "fullName": "Ayu Ramadhani Zulkarnain",
+    "dateOfBirth": "1999-09-05",
+    "phone": null,
+    "email": "ayu.zulkarnain15@example.org",
+    "city": "Medan",
+    "languageOfDocument": "id",
+    "education": [
+      {
+        "institution": "SMA Puncak Lestari",
+        "level": "SMA/SMK",
+        "startYear": 2015,
+        "endYear": 2018
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Sinar Gemilang Retail",
+        "role": "Pengemudi",
+        "startDate": "2018-11",
+        "endDate": "2021-09"
+      }
+    ],
+    "certifications": [
+      "Sertifikat Pelayanan Pelanggan"
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "cv-26",
+  "file": "cv-26-degraded.jpg",
+  "kind": "degraded",
+  "scanned": true,
+  "template": "narrative",
+  "planted": [],
+  "expectedWarnings": [],
+  "truth": {
+    "fullName": "Gilang Sembiring Triyono",
+    "dateOfBirth": "1990-03-16",
+    "phone": "+6281066717557",
+    "email": "gilang.triyono19@example.net",
+    "city": "Makassar",
+    "languageOfDocument": "id",
+    "education": [
+      {
+        "institution": "SMA Graha Bestari",
+        "level": "SMA/SMK",
+        "startYear": 2006,
+        "endYear": 2009
+      },
+      {
+        "institution": "SMP Rimba Abadi",
+        "level": "SMP",
+        "startYear": 2003,
+        "endYear": 2006
+      },
+      {
+        "institution": "SD Nusa Semesta",
+        "level": "SD",
+        "startYear": 1997,
+        "endYear": 2003
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Rimba Dirgantara Kebersihan",
+        "role": "Petugas Kebersihan",
+        "startDate": "2009-07",
+        "endDate": "2011-03"
+      },
+      {
+        "employer": "PT Bumi Mandala Servis",
+        "role": "Pramusaji",
+        "startDate": "2011-06",
+        "endDate": "2014-03"
+      },
+      {
+        "employer": "PT Bumi Mandala Gudang",
+        "role": "Barista",
+        "startDate": "2014-07",
+        "endDate": "present"
+      }
+    ],
+    "certifications": [
+      "Sertifikat Barista Dasar"
+    ]
+  }
+}

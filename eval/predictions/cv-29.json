@@ -1,0 +1,308 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Bunga Sembiring",
+        "evidence": {
+          "page": 1,
+          "quote": "Bunga Sembiring",
+          "charStart": 0,
+          "charEnd": 15
+        },
+        "confidence": "medium"
+      },
+      "dateOfBirth": {
+        "value": null,
+        "evidence": null,
+        "confidence": "low"
+      },
+      "phone": {
+        "value": "+6281001293125",
+        "evidence": {
+          "page": 1,
+          "quote": "0810-0129-3125",
+          "charStart": 24,
+          "charEnd": 38
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": null,
+        "evidence": null,
+        "confidence": "low"
+      },
+      "city": {
+        "value": null,
+        "evidence": null,
+        "confidence": "low"
+      },
+      "languageOfDocument": "en",
+      "education": [
+        {
+          "institution": {
+            "value": "SMK Kencana Lestari",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Kencana Lestari",
+              "charStart": 510,
+              "charEnd": 529
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Kencana Lestari",
+              "charStart": 510,
+              "charEnd": 529
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2019,
+            "evidence": {
+              "page": 1,
+              "quote": "2019 - 2022",
+              "charStart": 575,
+              "charEnd": 586
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2022,
+            "evidence": {
+              "page": 1,
+              "quote": "2019 - 2022",
+              "charStart": 575,
+              "charEnd": 586
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Lembayung Gemilang Gudang",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Lembayung Gemilang Gudang",
+              "charStart": 305,
+              "charEnd": 333
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Gada Pratama Security Training",
+            "evidence": {
+              "page": 1,
+              "quote": "Gada Pratama Security Training",
+              "charStart": 274,
+              "charEnd": 304
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2025-02",
+            "evidence": {
+              "page": 1,
+              "quote": "Feb 2025",
+              "charStart": 336,
+              "charEnd": 344
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "present",
+            "evidence": {
+              "page": 1,
+              "quote": "Present",
+              "charStart": 347,
+              "charEnd": 354
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Lembayung Persada Retail",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Lembayung Persada Retail",
+              "charStart": 418,
+              "charEnd": 445
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Customer Service Certificate",
+            "evidence": {
+              "page": 1,
+              "quote": "Customer Service Certificate",
+              "charStart": 389,
+              "charEnd": 417
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2022-08",
+            "evidence": {
+              "page": 1,
+              "quote": "Aug 2022",
+              "charStart": 448,
+              "charEnd": 456
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2024-11",
+            "evidence": {
+              "page": 1,
+              "quote": "Nov 2024",
+              "charStart": 459,
+              "charEnd": 467
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [
+        {
+          "value": "Gada Pratama Security Training PT Lembayung Gemilang Gudang | Feb 2025 - Present",
+          "evidence": {
+            "page": 1,
+            "quote": "Gada Pratama Security Training PT Lembayung Gemilang Gudang | Feb 2025 - Present",
+            "charStart": 274,
+            "charEnd": 354
+          },
+          "confidence": "medium"
+        },
+        {
+          "value": "com rime od Safety (K3) aslng av?",
+          "evidence": {
+            "page": 1,
+            "quote": "com rime od Safety (K3) aslng av?",
+            "charStart": 355,
+            "charEnd": 388
+          },
+          "confidence": "medium"
+        },
+        {
+          "value": "Customer Service Certificate PT Lembayung Persada Retail | Aug 2022 - Nov 2024",
+          "evidence": {
+            "page": 1,
+            "quote": "Customer Service Certificate PT Lembayung Persada Retail | Aug 2022 - Nov 2024",
+            "charStart": 389,
+            "charEnd": 467
+          },
+          "confidence": "medium"
+        }
+      ],
+      "warnings": []
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "Bunga Sembiring\nCONTACT\n0810-0129-3125 Forklift Operator\nbunga sembiring$ 7@exampie-or9\nMedan, Indonesia PROFILE\nDATE OF BIRTH Reliable worker with hands-on operations experience. Comfortable with targets and\nshift work.\n8/200.\nAen WORK EXPERIENCE\nCERTIFICATIONS Forklift O\nGada Pratama Security Training PT Lembayung Gemilang Gudang | Feb 2025 - Present\ncom rime od Safety (K3) aslng av?\nCustomer Service Certificate PT Lembayung Persada Retail | Aug 2022 - Nov 2024\nSKILLS EDUCATION\nDisciplined and punctual SMK Kencana Lestari\nWorks well in a team Vocational High School, 2019 - 2022\nWilling to work shifts"
+      }
+    ],
+    "meta": {
+      "file": "cv-29-degraded.pdf",
+      "origin": "ocr",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 2222,
+        "extract": 0,
+        "total": 2225
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-29",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 0,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 0,
+        "total": 1
+      },
+      "city": {
+        "correct": 0,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.level": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.startYear": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.endYear": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.employer": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.role": {
+        "correct": 0,
+        "total": 2
+      },
+      "workHistory.startDate": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.endDate": {
+        "correct": 2,
+        "total": 2
+      }
+    },
+    "workEntries": {
+      "correct": 0,
+      "total": 2
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 3,
+      "predicted": 3,
+      "matched": 0
+    },
+    "evidence": {
+      "nonNull": 17,
+      "withEvidence": 17,
+      "quoteFound": 17,
+      "quoteSupportsValue": 17
+    },
+    "warnings": {
+      "expected": [],
+      "got": [],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

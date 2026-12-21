@@ -1,0 +1,44 @@
+{
+  "id": "cv-29",
+  "file": "cv-29-degraded.pdf",
+  "kind": "degraded",
+  "scanned": true,
+  "template": "sidebar",
+  "planted": [],
+  "expectedWarnings": [],
+  "truth": {
+    "fullName": "Bunga Sembiring",
+    "dateOfBirth": "2003-08-24",
+    "phone": "+6281001293125",
+    "email": "bunga.sembiring57@example.org",
+    "city": "Medan",
+    "languageOfDocument": "en",
+    "education": [
+      {
+        "institution": "SMK Kencana Lestari",
+        "level": "SMA/SMK",
+        "startYear": 2019,
+        "endYear": 2022
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Lembayung Persada Retail",
+        "role": "Cleaning Staff",
+        "startDate": "2022-08",
+        "endDate": "2024-11"
+      },
+      {
+        "employer": "PT Lembayung Gemilang Gudang",
+        "role": "Forklift Operator",
+        "startDate": "2025-02",
+        "endDate": "present"
+      }
+    ],
+    "certifications": [
+      "Gada Pratama Security Training",
+      "General Occupational Safety (K3) Certificate",
+      "Customer Service Certificate"
+    ]
+  }
+}

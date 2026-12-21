@@ -1,0 +1,68 @@
+{
+  "id": "cv-22",
+  "file": "cv-22-cover-letter.pdf",
+  "kind": "cover-letter",
+  "scanned": false,
+  "template": "classic+cover-id",
+  "planted": [],
+  "expectedWarnings": [],
+  "truth": {
+    "fullName": "Yusuf Saputra",
+    "dateOfBirth": "1994-05-23",
+    "phone": "+6281005917882",
+    "email": "yusuf.saputra37@example.com",
+    "city": "Cirebon",
+    "languageOfDocument": "id",
+    "education": [
+      {
+        "institution": "SMA Kencana Lestari",
+        "level": "SMA/SMK",
+        "startYear": 2010,
+        "endYear": 2013
+      },
+      {
+        "institution": "SMP Bumi Semesta",
+        "level": "SMP",
+        "startYear": 2007,
+        "endYear": 2010
+      },
+      {
+        "institution": "SD Sentosa Abadi",
+        "level": "SD",
+        "startYear": 2001,
+        "endYear": 2007
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Tirta Persada Gudang",
+        "role": "Barista",
+        "startDate": "2013-08",
+        "endDate": "2014-04"
+      },
+      {
+        "employer": "PT Duta Sejahtera Gudang",
+        "role": "Helper Produksi",
+        "startDate": "2014-05",
+        "endDate": "2016-09"
+      },
+      {
+        "employer": "PT Bumi Sejahtera Ekspres",
+        "role": "Kasir",
+        "startDate": "2017-01",
+        "endDate": "2019-07"
+      },
+      {
+        "employer": "PT Pelita Semesta Servis",
+        "role": "Kasir",
+        "startDate": "2019-10",
+        "endDate": "present"
+      }
+    ],
+    "certifications": [
+      "Sertifikat Pelayanan Pelanggan",
+      "Sertifikat K3 Umum",
+      "Sertifikat Gada Pratama"
+    ]
+  }
+}

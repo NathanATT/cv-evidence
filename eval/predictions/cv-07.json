@@ -1,0 +1,355 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Yusuf Yulianto",
+        "evidence": {
+          "page": 1,
+          "quote": "Yusuf Yulianto",
+          "charStart": 45,
+          "charEnd": 59
+        },
+        "confidence": "high"
+      },
+      "dateOfBirth": {
+        "value": "1994-11-21",
+        "evidence": {
+          "page": 1,
+          "quote": "21 November 1994",
+          "charStart": 91,
+          "charEnd": 107
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281017482123",
+        "evidence": {
+          "page": 1,
+          "quote": "0810 1748 2123",
+          "charStart": 173,
+          "charEnd": 187
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "yusuf.yulianto84@example.net",
+        "evidence": {
+          "page": 1,
+          "quote": "yusuf.yulianto84@example.net",
+          "charStart": 196,
+          "charEnd": 224
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Surabaya",
+        "evidence": {
+          "page": 1,
+          "quote": "Jl. Kenanga No. 39, RT 03/RW 06, Surabaya",
+          "charStart": 117,
+          "charEnd": 158
+        },
+        "confidence": "high"
+      },
+      "languageOfDocument": "id",
+      "education": [
+        {
+          "institution": {
+            "value": "SMK Kencana Wiguna",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Kencana Wiguna",
+              "charStart": 250,
+              "charEnd": 268
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Kencana Wiguna",
+              "charStart": 250,
+              "charEnd": 268
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2009,
+            "evidence": {
+              "page": 1,
+              "quote": "2009 - 2012",
+              "charStart": 236,
+              "charEnd": 247
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2012,
+            "evidence": {
+              "page": 1,
+              "quote": "2009 - 2012",
+              "charStart": 236,
+              "charEnd": 247
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMP Cahaya Utama",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Cahaya Utama",
+              "charStart": 305,
+              "charEnd": 321
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMP",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Cahaya Utama",
+              "charStart": 305,
+              "charEnd": 321
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2006,
+            "evidence": {
+              "page": 1,
+              "quote": "2006 - 2009",
+              "charStart": 291,
+              "charEnd": 302
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2009,
+            "evidence": {
+              "page": 1,
+              "quote": "2006 - 2009",
+              "charStart": 291,
+              "charEnd": 302
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SD Sinar Jayaraya",
+            "evidence": {
+              "page": 1,
+              "quote": "SD Sinar Jayaraya",
+              "charStart": 336,
+              "charEnd": 353
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SD",
+            "evidence": {
+              "page": 1,
+              "quote": "SD Sinar Jayaraya",
+              "charStart": 336,
+              "charEnd": 353
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2000,
+            "evidence": {
+              "page": 1,
+              "quote": "2000 - 2006",
+              "charStart": 322,
+              "charEnd": 333
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2006,
+            "evidence": {
+              "page": 1,
+              "quote": "2000 - 2006",
+              "charStart": 322,
+              "charEnd": 333
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Samudra Mandala Servis",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Samudra Mandala Servis",
+              "charStart": 391,
+              "charEnd": 416
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Helper Produksi",
+            "evidence": {
+              "page": 1,
+              "quote": "Helper Produksi",
+              "charStart": 425,
+              "charEnd": 440
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2012-07",
+            "evidence": {
+              "page": 1,
+              "quote": "Jul 2012",
+              "charStart": 371,
+              "charEnd": 379
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "present",
+            "evidence": {
+              "page": 1,
+              "quote": "Sekarang",
+              "charStart": 382,
+              "charEnd": 390
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [
+        {
+          "value": "Sertifikat Gada Pratama",
+          "evidence": {
+            "page": 1,
+            "quote": "Sertifikat Gada Pratama",
+            "charStart": 468,
+            "charEnd": 491
+          },
+          "confidence": "medium"
+        },
+        {
+          "value": "SIO Forklift Kelas II",
+          "evidence": {
+            "page": 1,
+            "quote": "SIO Forklift Kelas II",
+            "charStart": 494,
+            "charEnd": 515
+          },
+          "confidence": "medium"
+        }
+      ],
+      "warnings": []
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "CURRICULUM VITAE\nDATA PRIBADI\nNama Lengkap : Yusuf Yulianto\nTempat, Tanggal Lahir : Medan, 21 November 1994\nAlamat : Jl. Kenanga No. 39, RT 03/RW 06, Surabaya\nNo. HP / WA : 0810 1748 2123\nEmail : yusuf.yulianto84@example.net\nPENDIDIKAN\n2009 - 2012 : SMK Kencana Wiguna\nJurusan: Teknik Mesin\n2006 - 2009 : SMP Cahaya Utama\n2000 - 2006 : SD Sinar Jayaraya\nPENGALAMAN KERJA\nJul 2012 - Sekarang\nPT Samudra Mandala Servis\nPosisi: Helper Produksi\nSERTIFIKAT DAN PELATIHAN\n- Sertifikat Gada Pratama\n- SIO Forklift Kelas II\nKEAHLIAN\nDisiplin dan tepat waktu, Mampu bekerja dalam tim, Bersedia kerja shift"
+      }
+    ],
+    "meta": {
+      "file": "cv-07-clean-id.pdf",
+      "origin": "pdf-text",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 8,
+        "extract": 0,
+        "total": 10
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-07",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.level": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.startYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.endYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.employer": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.role": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.startDate": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.endDate": {
+        "correct": 1,
+        "total": 1
+      }
+    },
+    "workEntries": {
+      "correct": 1,
+      "total": 1
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 2,
+      "predicted": 2,
+      "matched": 2
+    },
+    "evidence": {
+      "nonNull": 23,
+      "withEvidence": 23,
+      "quoteFound": 23,
+      "quoteSupportsValue": 23
+    },
+    "warnings": {
+      "expected": [],
+      "got": [],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cv-17",
+  "file": "cv-17-en.pdf",
+  "kind": "en",
+  "scanned": false,
+  "template": "classic",
+  "planted": [],
+  "expectedWarnings": [],
+  "truth": {
+    "fullName": "Zahra Kusnadi Siregar",
+    "dateOfBirth": "1995-09-21",
+    "phone": "+6281089159241",
+    "email": "zahra.siregar34@example.org",
+    "city": "Bandung",
+    "languageOfDocument": "en",
+    "education": [
+      {
+        "institution": "SMK Nusa Perkasa",
+        "level": "SMA/SMK",
+        "startYear": 2011,
+        "endYear": 2014
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Cahaya Dirgantara Keamanan",
+        "role": "Production Helper",
+        "startDate": "2014-07",
+        "endDate": "2015-10"
+      },
+      {
+        "employer": "PT Puncak Dirgantara Retail",
+        "role": "Warehouse Staff",
+        "startDate": "2016-02",
+        "endDate": "2017-05"
+      },
+      {
+        "employer": "PT Bumi Bestari Kebersihan",
+        "role": "Cook",
+        "startDate": "2017-08",
+        "endDate": "2020-01"
+      }
+    ],
+    "certifications": []
+  }
+}

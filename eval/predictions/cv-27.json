@@ -1,0 +1,438 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Yoga Gunawan",
+        "evidence": {
+          "page": 1,
+          "quote": "Yoga Gunawan",
+          "charStart": 13,
+          "charEnd": 25
+        },
+        "confidence": "high"
+      },
+      "dateOfBirth": {
+        "value": "1998-10-26",
+        "evidence": {
+          "page": 1,
+          "quote": "26 October 1998",
+          "charStart": 41,
+          "charEnd": 56
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281041095630",
+        "evidence": {
+          "page": 1,
+          "quote": "(+62) 810 4109 5630",
+          "charStart": 115,
+          "charEnd": 134
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "yoga.gunawan26@example.org",
+        "evidence": {
+          "page": 1,
+          "quote": "yoga.gunawan26@example.org",
+          "charStart": 142,
+          "charEnd": 168
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Cikarang",
+        "evidence": {
+          "page": 1,
+          "quote": "Jl. Dahlia No. 32, RT 03/RW 09, Cikarang",
+          "charStart": 66,
+          "charEnd": 106
+        },
+        "confidence": "high"
+      },
+      "languageOfDocument": "en",
+      "education": [
+        {
+          "institution": {
+            "value": "SMK Karya Bestari",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Karya Bestari",
+              "charStart": 442,
+              "charEnd": 459
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Karya Bestari",
+              "charStart": 442,
+              "charEnd": 459
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2014,
+            "evidence": {
+              "page": 1,
+              "quote": "2014 to 2017",
+              "charStart": 428,
+              "charEnd": 440
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2017,
+            "evidence": {
+              "page": 1,
+              "quote": "2014 to 2017",
+              "charStart": 428,
+              "charEnd": 440
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMP Nusa Abadi",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Nusa Abadi",
+              "charStart": 486,
+              "charEnd": 500
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMP",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Nusa Abadi",
+              "charStart": 486,
+              "charEnd": 500
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2011,
+            "evidence": {
+              "page": 1,
+              "quote": "2011 to 2014",
+              "charStart": 472,
+              "charEnd": 484
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2014,
+            "evidence": {
+              "page": 1,
+              "quote": "2011 to 2014",
+              "charStart": 472,
+              "charEnd": 484
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Sentosa Persada Retail",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Sentosa Persada Retail",
+              "charStart": 222,
+              "charEnd": 247
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Warehouse Admin",
+            "evidence": {
+              "page": 1,
+              "quote": "Warehouse Admin",
+              "charStart": 205,
+              "charEnd": 220
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2026-05",
+            "evidence": {
+              "page": 1,
+              "quote": "05/2026",
+              "charStart": 185,
+              "charEnd": 192
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "present",
+            "evidence": {
+              "page": 1,
+              "quote": "Present",
+              "charStart": 196,
+              "charEnd": 203
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Kencana Utama Ekspres",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Kencana Utama Ekspres",
+              "charStart": 287,
+              "charEnd": 311
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Forklift Operator",
+            "evidence": {
+              "page": 1,
+              "quote": "Forklift Operator",
+              "charStart": 268,
+              "charEnd": 285
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2023-04",
+            "evidence": {
+              "page": 1,
+              "quote": "04/2023",
+              "charStart": 248,
+              "charEnd": 255
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2026-04",
+            "evidence": {
+              "page": 1,
+              "quote": "04/2026",
+              "charStart": 259,
+              "charEnd": 266
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Sinar Mandala Pangan",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Sinar Mandala Pangan",
+              "charStart": 340,
+              "charEnd": 363
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Driver",
+            "evidence": {
+              "page": 1,
+              "quote": "Driver",
+              "charStart": 332,
+              "charEnd": 338
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2021-01",
+            "evidence": {
+              "page": 1,
+              "quote": "01/2021",
+              "charStart": 312,
+              "charEnd": 319
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2023-02",
+            "evidence": {
+              "page": 1,
+              "quote": "02/2023",
+              "charStart": 323,
+              "charEnd": 330
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Nusa Sejahtera Kuliner",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Nusa Sejahtera Kuliner",
+              "charStart": 392,
+              "charEnd": 417
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Waiter",
+            "evidence": {
+              "page": 1,
+              "quote": "Waiter",
+              "charStart": 384,
+              "charEnd": 390
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2017-11",
+            "evidence": {
+              "page": 1,
+              "quote": "11/2017",
+              "charStart": 364,
+              "charEnd": 371
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2019-04",
+            "evidence": {
+              "page": 1,
+              "quote": "04/2019",
+              "charStart": 375,
+              "charEnd": 382
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [
+        {
+          "value": "First Aid Training",
+          "evidence": {
+            "page": 1,
+            "quote": "First Aid Training",
+            "charStart": 516,
+            "charEnd": 534
+          },
+          "confidence": "medium"
+        }
+      ],
+      "warnings": [
+        {
+          "code": "TIMELINE_GAP",
+          "message": "20 months between PT Nusa Sejahtera Kuliner and PT Sinar Mandala Pangan"
+        }
+      ]
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "RESUME\nName: Yoga Gunawan\nDate of Birth: 26 October 1998\nAddress: Jl. Dahlia No. 32, RT 03/RW 09, Cikarang\nMobile: (+62) 810 4109 5630\nEmail: yoga.gunawan26@example.org\nWork Experience\n05/2026 to Present: Warehouse Admin, PT Sentosa Persada Retail\n04/2023 to 04/2026: Forklift Operator, PT Kencana Utama Ekspres\n01/2021 to 02/2023: Driver, PT Sinar Mandala Pangan\n11/2017 to 04/2019: Waiter, PT Nusa Sejahtera Kuliner\nEducation\n2014 to 2017: SMK Karya Bestari, Perhotelan\n2011 to 2014: SMP Nusa Abadi\nCertificates\n- First Aid Training"
+      }
+    ],
+    "meta": {
+      "file": "cv-27-degraded.jpg",
+      "origin": "ocr",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 1294,
+        "extract": 0,
+        "total": 1296
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-27",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 2,
+        "total": 2
+      },
+      "education.level": {
+        "correct": 2,
+        "total": 2
+      },
+      "education.startYear": {
+        "correct": 2,
+        "total": 2
+      },
+      "education.endYear": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.employer": {
+        "correct": 4,
+        "total": 4
+      },
+      "workHistory.role": {
+        "correct": 4,
+        "total": 4
+      },
+      "workHistory.startDate": {
+        "correct": 4,
+        "total": 4
+      },
+      "workHistory.endDate": {
+        "correct": 4,
+        "total": 4
+      }
+    },
+    "workEntries": {
+      "correct": 4,
+      "total": 4
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 1,
+      "predicted": 1,
+      "matched": 1
+    },
+    "evidence": {
+      "nonNull": 30,
+      "withEvidence": 30,
+      "quoteFound": 30,
+      "quoteSupportsValue": 30
+    },
+    "warnings": {
+      "expected": [
+        "TIMELINE_GAP"
+      ],
+      "got": [
+        "TIMELINE_GAP"
+      ],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

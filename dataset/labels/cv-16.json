@@ -1,0 +1,56 @@
+{
+  "id": "cv-16",
+  "file": "cv-16-en.pdf",
+  "kind": "en",
+  "scanned": false,
+  "template": "simple",
+  "planted": [
+    "future-end"
+  ],
+  "expectedWarnings": [
+    "IMPLAUSIBLE_DATE"
+  ],
+  "truth": {
+    "fullName": "Wahyu Hartanto",
+    "dateOfBirth": "2003-06-05",
+    "phone": "+6281090778050",
+    "email": "wahyu.hartanto37@example.com",
+    "city": "Semarang",
+    "languageOfDocument": "en",
+    "education": [
+      {
+        "institution": "Politeknik Duta Wiguna",
+        "level": "D3",
+        "startYear": 2021,
+        "endYear": 2024
+      },
+      {
+        "institution": "SMA Sinar Abadi",
+        "level": "SMA/SMK",
+        "startYear": 2018,
+        "endYear": 2021
+      },
+      {
+        "institution": "SMP Cahaya Sejahtera",
+        "level": "SMP",
+        "startYear": 2015,
+        "endYear": 2018
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Tirta Prakarsa Niaga",
+        "role": "Forklift Operator",
+        "startDate": "2024-12",
+        "endDate": "2025-12"
+      },
+      {
+        "employer": "PT Bumi Perkasa Pangan",
+        "role": "Security Guard",
+        "startDate": "2026-04",
+        "endDate": "2027-12"
+      }
+    ],
+    "certifications": []
+  }
+}

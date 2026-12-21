@@ -1,0 +1,407 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Lestari Cahyani",
+        "evidence": {
+          "page": 1,
+          "quote": "Lestari Cahyani",
+          "charStart": 31,
+          "charEnd": 46
+        },
+        "confidence": "high"
+      },
+      "dateOfBirth": {
+        "value": "2002-05-04",
+        "evidence": {
+          "page": 1,
+          "quote": "04/05/2002",
+          "charStart": 78,
+          "charEnd": 88
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281066887162",
+        "evidence": {
+          "page": 1,
+          "quote": "(+62) 810 6688 7162",
+          "charStart": 193,
+          "charEnd": 212
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "lestari.cahyani96@example.net",
+        "evidence": {
+          "page": 1,
+          "quote": "lestari.cahyani96@example.net",
+          "charStart": 224,
+          "charEnd": 253
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Depok",
+        "evidence": {
+          "page": 1,
+          "quote": "Depok",
+          "charStart": 151,
+          "charEnd": 156
+        },
+        "confidence": "medium"
+      },
+      "languageOfDocument": "id",
+      "education": [
+        {
+          "institution": {
+            "value": "SMA Kencana Lumintu",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Kencana Lumintu",
+              "charStart": 277,
+              "charEnd": 296
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Kencana Lumintu",
+              "charStart": 277,
+              "charEnd": 296
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2017,
+            "evidence": {
+              "page": 1,
+              "quote": "2017 - 2020",
+              "charStart": 298,
+              "charEnd": 309
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2020,
+            "evidence": {
+              "page": 1,
+              "quote": "2017 - 2020",
+              "charStart": 298,
+              "charEnd": 309
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMP Tirta Dirgantara",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Tirta Dirgantara",
+              "charStart": 314,
+              "charEnd": 334
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMP",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Tirta Dirgantara",
+              "charStart": 314,
+              "charEnd": 334
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2014,
+            "evidence": {
+              "page": 1,
+              "quote": "2014 - 2017",
+              "charStart": 336,
+              "charEnd": 347
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2017,
+            "evidence": {
+              "page": 1,
+              "quote": "2014 - 2017",
+              "charStart": 336,
+              "charEnd": 347
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Bumi Lestari Kebersihan",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Bumi Lestari Kebersihan",
+              "charStart": 383,
+              "charEnd": 409
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Pengemudi",
+            "evidence": {
+              "page": 1,
+              "quote": "Pengemudi",
+              "charStart": 370,
+              "charEnd": 379
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2020-12",
+            "evidence": {
+              "page": 1,
+              "quote": "Des 2020",
+              "charStart": 411,
+              "charEnd": 419
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2023-09",
+            "evidence": {
+              "page": 1,
+              "quote": "Sep 2023",
+              "charStart": 422,
+              "charEnd": 430
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Bumi Mandala Ekspres",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Bumi Mandala Ekspres",
+              "charStart": 446,
+              "charEnd": 469
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Barista",
+            "evidence": {
+              "page": 1,
+              "quote": "Barista",
+              "charStart": 435,
+              "charEnd": 442
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2024-01",
+            "evidence": {
+              "page": 1,
+              "quote": "Jan 2024",
+              "charStart": 471,
+              "charEnd": 479
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2024-09",
+            "evidence": {
+              "page": 1,
+              "quote": "Sep 2024",
+              "charStart": 482,
+              "charEnd": 490
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Nusa Utama Pangan",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Nusa Utama Pangan",
+              "charStart": 504,
+              "charEnd": 524
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Kurir",
+            "evidence": {
+              "page": 1,
+              "quote": "Kurir",
+              "charStart": 495,
+              "charEnd": 500
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2024-10",
+            "evidence": {
+              "page": 1,
+              "quote": "Okt 2024",
+              "charStart": 526,
+              "charEnd": 534
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "present",
+            "evidence": {
+              "page": 1,
+              "quote": "Sekarang",
+              "charStart": 537,
+              "charEnd": 545
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [
+        {
+          "value": "Sertifikat Pelayanan Pelanggan",
+          "evidence": {
+            "page": 1,
+            "quote": "Sertifikat Pelayanan Pelanggan",
+            "charStart": 560,
+            "charEnd": 590
+          },
+          "confidence": "medium"
+        },
+        {
+          "value": "SIO Forklift Kelas II",
+          "evidence": {
+            "page": 1,
+            "quote": "SIO Forklift Kelas II",
+            "charStart": 593,
+            "charEnd": 614
+          },
+          "confidence": "medium"
+        },
+        {
+          "value": "Pelatihan Higiene Sanitasi Pangan",
+          "evidence": {
+            "page": 1,
+            "quote": "Pelatihan Higiene Sanitasi Pangan",
+            "charStart": 617,
+            "charEnd": 650
+          },
+          "confidence": "medium"
+        }
+      ],
+      "warnings": []
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "DAFTAR RIWAYAT HIDUP\nNama saya Lestari Cahyani, lahir di Cirebon pada tanggal 04/05/2002. Saat ini saya berdomisili di Jl. Dahlia\nNo. 97, RT 05/RW 05, Depok. Saya dapat dihubungi melalui nomor (+62) 810 6688 7162 atau email\nlestari.cahyani96@example.net.\nRiwayat Pendidikan\n1. SMA Kencana Lumintu (2017 - 2020)\n2. SMP Tirta Dirgantara (2014 - 2017)\nRiwayat Pekerjaan\n1. Pengemudi di PT Bumi Lestari Kebersihan (Des 2020 - Sep 2023)\n2. Barista di PT Bumi Mandala Ekspres (Jan 2024 - Sep 2024)\n3. Kurir di PT Nusa Utama Pangan (Okt 2024 - Sekarang)\nSertifikat\n- Sertifikat Pelayanan Pelanggan\n- SIO Forklift Kelas II\n- Pelatihan Higiene Sanitasi Pangan\nDemikian daftar riwayat hidup ini saya buat dengan sebenar-benarnya.\nDepok, 2 November 2026\nLestari Cahyani"
+      }
+    ],
+    "meta": {
+      "file": "cv-10-clean-id.pdf",
+      "origin": "pdf-text",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 8,
+        "extract": 0,
+        "total": 12
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-10",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 2,
+        "total": 2
+      },
+      "education.level": {
+        "correct": 2,
+        "total": 2
+      },
+      "education.startYear": {
+        "correct": 2,
+        "total": 2
+      },
+      "education.endYear": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.employer": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.role": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.startDate": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.endDate": {
+        "correct": 3,
+        "total": 3
+      }
+    },
+    "workEntries": {
+      "correct": 3,
+      "total": 3
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 3,
+      "predicted": 3,
+      "matched": 3
+    },
+    "evidence": {
+      "nonNull": 28,
+      "withEvidence": 28,
+      "quoteFound": 28,
+      "quoteSupportsValue": 28
+    },
+    "warnings": {
+      "expected": [],
+      "got": [],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

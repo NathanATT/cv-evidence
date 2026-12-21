@@ -1,0 +1,55 @@
+{
+  "id": "cv-14",
+  "file": "cv-14-en.pdf",
+  "kind": "en",
+  "scanned": false,
+  "template": "narrative",
+  "planted": [],
+  "expectedWarnings": [],
+  "truth": {
+    "fullName": "Hendra Rahayu",
+    "dateOfBirth": "1998-12-17",
+    "phone": "+6281008536171",
+    "email": "hendra.rahayu98@example.net",
+    "city": "Karawang",
+    "languageOfDocument": "en",
+    "education": [
+      {
+        "institution": "SMK Duta Utama",
+        "level": "SMA/SMK",
+        "startYear": 2014,
+        "endYear": 2017
+      },
+      {
+        "institution": "SMP Cahaya Persada",
+        "level": "SMP",
+        "startYear": 2011,
+        "endYear": 2014
+      },
+      {
+        "institution": "SD Sinar Makmur",
+        "level": "SD",
+        "startYear": 2005,
+        "endYear": 2011
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Rimba Jayaraya Retail",
+        "role": "Driver",
+        "startDate": "2017-10",
+        "endDate": "2018-09"
+      },
+      {
+        "employer": "PT Sinar Semesta Gudang",
+        "role": "Driver",
+        "startDate": "2018-11",
+        "endDate": "2020-07"
+      }
+    ],
+    "certifications": [
+      "Forklift Operator Licence Class II",
+      "Food Hygiene and Sanitation Training"
+    ]
+  }
+}

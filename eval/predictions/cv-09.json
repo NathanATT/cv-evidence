@@ -1,0 +1,265 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Ayu Ramadhani Zulkarnain",
+        "evidence": {
+          "page": 1,
+          "quote": "Ayu Ramadhani Zulkarnain",
+          "charStart": 20,
+          "charEnd": 44
+        },
+        "confidence": "high"
+      },
+      "dateOfBirth": {
+        "value": "1999-09-05",
+        "evidence": {
+          "page": 1,
+          "quote": "05/09/1999",
+          "charStart": 60,
+          "charEnd": 70
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": null,
+        "evidence": null,
+        "confidence": "low"
+      },
+      "email": {
+        "value": "ayu.zulkarnain15@example.org",
+        "evidence": {
+          "page": 1,
+          "quote": "ayu.zulkarnain15@example.org",
+          "charStart": 125,
+          "charEnd": 153
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Medan",
+        "evidence": {
+          "page": 1,
+          "quote": "Jl. Anggrek No. 50, RT 05/RW 01, Medan",
+          "charStart": 79,
+          "charEnd": 117
+        },
+        "confidence": "high"
+      },
+      "languageOfDocument": "id",
+      "education": [
+        {
+          "institution": {
+            "value": "SMA Puncak Lestari",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Puncak Lestari",
+              "charStart": 254,
+              "charEnd": 272
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Puncak Lestari",
+              "charStart": 254,
+              "charEnd": 272
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2015,
+            "evidence": {
+              "page": 1,
+              "quote": "2015 s/d 2018",
+              "charStart": 239,
+              "charEnd": 252
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2018,
+            "evidence": {
+              "page": 1,
+              "quote": "2015 s/d 2018",
+              "charStart": 239,
+              "charEnd": 252
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Sinar Gemilang Retail",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Sinar Gemilang Retail",
+              "charStart": 203,
+              "charEnd": 227
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Pengemudi",
+            "evidence": {
+              "page": 1,
+              "quote": "Pengemudi",
+              "charStart": 192,
+              "charEnd": 201
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2018-11",
+            "evidence": {
+              "page": 1,
+              "quote": "11/2018",
+              "charStart": 171,
+              "charEnd": 178
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2021-09",
+            "evidence": {
+              "page": 1,
+              "quote": "09/2021",
+              "charStart": 183,
+              "charEnd": 190
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [
+        {
+          "value": "Sertifikat Pelayanan Pelanggan",
+          "evidence": {
+            "page": 1,
+            "quote": "Sertifikat Pelayanan Pelanggan",
+            "charStart": 291,
+            "charEnd": 321
+          },
+          "confidence": "medium"
+        }
+      ],
+      "warnings": [
+        {
+          "code": "MISSING_REQUIRED",
+          "message": "Missing required: phone"
+        }
+      ]
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "RIWAYAT HIDUP\nNama: Ayu Ramadhani Zulkarnain\nTanggal Lahir: 05/09/1999\nAlamat: Jl. Anggrek No. 50, RT 05/RW 01, Medan\nEmail: ayu.zulkarnain15@example.org\nPengalaman Kerja\n11/2018 s/d 09/2021: Pengemudi, PT Sinar Gemilang Retail\nPendidikan\n2015 s/d 2018: SMA Puncak Lestari, IPA\nSertifikat\n- Sertifikat Pelayanan Pelanggan"
+      }
+    ],
+    "meta": {
+      "file": "cv-09-clean-id.pdf",
+      "origin": "pdf-text",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 9,
+        "extract": 0,
+        "total": 10
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-09",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.level": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.startYear": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.endYear": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.employer": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.role": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.startDate": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.endDate": {
+        "correct": 1,
+        "total": 1
+      }
+    },
+    "workEntries": {
+      "correct": 1,
+      "total": 1
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 1,
+      "predicted": 1,
+      "matched": 1
+    },
+    "evidence": {
+      "nonNull": 13,
+      "withEvidence": 13,
+      "quoteFound": 13,
+      "quoteSupportsValue": 13
+    },
+    "warnings": {
+      "expected": [
+        "MISSING_REQUIRED"
+      ],
+      "got": [
+        "MISSING_REQUIRED"
+      ],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

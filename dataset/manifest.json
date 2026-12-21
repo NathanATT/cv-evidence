@@ -1,0 +1,239 @@
+{
+  "seed": 20261221,
+  "referenceDate": "2026-12-01",
+  "ciSubset": [
+    "cv-03",
+    "cv-11",
+    "cv-20",
+    "cv-22",
+    "cv-25"
+  ],
+  "files": [
+    {
+      "id": "cv-01",
+      "file": "cv-01-clean-id.pdf",
+      "kind": "clean-id",
+      "scanned": false,
+      "planted": []
+    },
+    {
+      "id": "cv-02",
+      "file": "cv-02-clean-id.pdf",
+      "kind": "clean-id",
+      "scanned": false,
+      "planted": []
+    },
+    {
+      "id": "cv-03",
+      "file": "cv-03-clean-id.pdf",
+      "kind": "clean-id",
+      "scanned": false,
+      "planted": [
+        "gap"
+      ]
+    },
+    {
+      "id": "cv-04",
+      "file": "cv-04-clean-id.pdf",
+      "kind": "clean-id",
+      "scanned": false,
+      "planted": []
+    },
+    {
+      "id": "cv-05",
+      "file": "cv-05-clean-id.pdf",
+      "kind": "clean-id",
+      "scanned": false,
+      "planted": []
+    },
+    {
+      "id": "cv-06",
+      "file": "cv-06-clean-id.pdf",
+      "kind": "clean-id",
+      "scanned": false,
+      "planted": [
+        "implausible-education"
+      ]
+    },
+    {
+      "id": "cv-07",
+      "file": "cv-07-clean-id.pdf",
+      "kind": "clean-id",
+      "scanned": false,
+      "planted": []
+    },
+    {
+      "id": "cv-08",
+      "file": "cv-08-clean-id.pdf",
+      "kind": "clean-id",
+      "scanned": false,
+      "planted": []
+    },
+    {
+      "id": "cv-09",
+      "file": "cv-09-clean-id.pdf",
+      "kind": "clean-id",
+      "scanned": false,
+      "planted": [
+        "missing-phone"
+      ]
+    },
+    {
+      "id": "cv-10",
+      "file": "cv-10-clean-id.pdf",
+      "kind": "clean-id",
+      "scanned": false,
+      "planted": []
+    },
+    {
+      "id": "cv-11",
+      "file": "cv-11-en.pdf",
+      "kind": "en",
+      "scanned": false,
+      "planted": []
+    },
+    {
+      "id": "cv-12",
+      "file": "cv-12-en.pdf",
+      "kind": "en",
+      "scanned": false,
+      "planted": []
+    },
+    {
+      "id": "cv-13",
+      "file": "cv-13-en.pdf",
+      "kind": "en",
+      "scanned": false,
+      "planted": [
+        "overlap"
+      ]
+    },
+    {
+      "id": "cv-14",
+      "file": "cv-14-en.pdf",
+      "kind": "en",
+      "scanned": false,
+      "planted": []
+    },
+    {
+      "id": "cv-15",
+      "file": "cv-15-en.pdf",
+      "kind": "en",
+      "scanned": false,
+      "planted": []
+    },
+    {
+      "id": "cv-16",
+      "file": "cv-16-en.pdf",
+      "kind": "en",
+      "scanned": false,
+      "planted": [
+        "future-end"
+      ]
+    },
+    {
+      "id": "cv-17",
+      "file": "cv-17-en.pdf",
+      "kind": "en",
+      "scanned": false,
+      "planted": []
+    },
+    {
+      "id": "cv-18",
+      "file": "cv-18-en.pdf",
+      "kind": "en",
+      "scanned": false,
+      "planted": []
+    },
+    {
+      "id": "cv-19",
+      "file": "cv-19-mixed.pdf",
+      "kind": "mixed",
+      "scanned": false,
+      "planted": []
+    },
+    {
+      "id": "cv-20",
+      "file": "cv-20-mixed.pdf",
+      "kind": "mixed",
+      "scanned": false,
+      "planted": [
+        "overlap"
+      ]
+    },
+    {
+      "id": "cv-21",
+      "file": "cv-21-mixed.pdf",
+      "kind": "mixed",
+      "scanned": false,
+      "planted": []
+    },
+    {
+      "id": "cv-22",
+      "file": "cv-22-cover-letter.pdf",
+      "kind": "cover-letter",
+      "scanned": false,
+      "planted": []
+    },
+    {
+      "id": "cv-23",
+      "file": "cv-23-cover-letter.pdf",
+      "kind": "cover-letter",
+      "scanned": false,
+      "planted": [
+        "missing-education"
+      ]
+    },
+    {
+      "id": "cv-24",
+      "file": "cv-24-cover-letter.pdf",
+      "kind": "cover-letter",
+      "scanned": false,
+      "planted": []
+    },
+    {
+      "id": "cv-25",
+      "file": "cv-25-degraded.jpg",
+      "kind": "degraded",
+      "scanned": true,
+      "planted": []
+    },
+    {
+      "id": "cv-26",
+      "file": "cv-26-degraded.jpg",
+      "kind": "degraded",
+      "scanned": true,
+      "planted": []
+    },
+    {
+      "id": "cv-27",
+      "file": "cv-27-degraded.jpg",
+      "kind": "degraded",
+      "scanned": true,
+      "planted": [
+        "gap"
+      ]
+    },
+    {
+      "id": "cv-28",
+      "file": "cv-28-degraded.pdf",
+      "kind": "degraded",
+      "scanned": true,
+      "planted": []
+    },
+    {
+      "id": "cv-29",
+      "file": "cv-29-degraded.pdf",
+      "kind": "degraded",
+      "scanned": true,
+      "planted": []
+    },
+    {
+      "id": "cv-30",
+      "file": "cv-30-degraded.pdf",
+      "kind": "degraded",
+      "scanned": true,
+      "planted": []
+    }
+  ]
+}

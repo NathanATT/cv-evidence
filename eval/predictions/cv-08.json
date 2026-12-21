@@ -1,0 +1,418 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Rahmat Setiadi",
+        "evidence": {
+          "page": 1,
+          "quote": "Rahmat Setiadi",
+          "charStart": 175,
+          "charEnd": 189
+        },
+        "confidence": "medium"
+      },
+      "dateOfBirth": {
+        "value": "1992-12-16",
+        "evidence": {
+          "page": 1,
+          "quote": "16/12/1992",
+          "charStart": 85,
+          "charEnd": 95
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281027636763",
+        "evidence": {
+          "page": 1,
+          "quote": "0810 2763 6763",
+          "charStart": 7,
+          "charEnd": 21
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "rahmat.setiadi88@example.org",
+        "evidence": {
+          "page": 1,
+          "quote": "rahmat.setiadi88@example.org",
+          "charStart": 22,
+          "charEnd": 50
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Sidoarjo",
+        "evidence": {
+          "page": 1,
+          "quote": "Sidoarjo, Indonesia",
+          "charStart": 51,
+          "charEnd": 70
+        },
+        "confidence": "medium"
+      },
+      "languageOfDocument": "id",
+      "education": [
+        {
+          "institution": {
+            "value": "SMA Graha Abadi",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Graha Abadi",
+              "charStart": 608,
+              "charEnd": 623
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Graha Abadi",
+              "charStart": 608,
+              "charEnd": 623
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2007,
+            "evidence": {
+              "page": 1,
+              "quote": "2007 - 2010",
+              "charStart": 647,
+              "charEnd": 658
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2010,
+            "evidence": {
+              "page": 1,
+              "quote": "2007 - 2010",
+              "charStart": 647,
+              "charEnd": 658
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMP Puncak Dirgantara",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Puncak Dirgantara",
+              "charStart": 659,
+              "charEnd": 680
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMP",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Puncak Dirgantara",
+              "charStart": 659,
+              "charEnd": 680
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2004,
+            "evidence": {
+              "page": 1,
+              "quote": "2004 - 2007",
+              "charStart": 707,
+              "charEnd": 718
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2007,
+            "evidence": {
+              "page": 1,
+              "quote": "2004 - 2007",
+              "charStart": 707,
+              "charEnd": 718
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Cahaya Mandala Retail",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Cahaya Mandala Retail",
+              "charStart": 344,
+              "charEnd": 368
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Juru Masak",
+            "evidence": {
+              "page": 1,
+              "quote": "Juru Masak",
+              "charStart": 190,
+              "charEnd": 200
+            },
+            "confidence": "medium"
+          },
+          "startDate": {
+            "value": "2018-01",
+            "evidence": {
+              "page": 1,
+              "quote": "Januari 2018",
+              "charStart": 371,
+              "charEnd": 383
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2019-10",
+            "evidence": {
+              "page": 1,
+              "quote": "Oktober 2019",
+              "charStart": 386,
+              "charEnd": 398
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Rimba Abadi Logistik",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Rimba Abadi Logistik",
+              "charStart": 405,
+              "charEnd": 428
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Kurir",
+            "evidence": {
+              "page": 1,
+              "quote": "Kurir",
+              "charStart": 399,
+              "charEnd": 404
+            },
+            "confidence": "medium"
+          },
+          "startDate": {
+            "value": "2016-08",
+            "evidence": {
+              "page": 1,
+              "quote": "Agustus 2016",
+              "charStart": 431,
+              "charEnd": 443
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2017-11",
+            "evidence": {
+              "page": 1,
+              "quote": "November 2017",
+              "charStart": 446,
+              "charEnd": 459
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Rimba Wiguna Logistik",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Rimba Wiguna Logistik",
+              "charStart": 473,
+              "charEnd": 497
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Admin Gudang",
+            "evidence": {
+              "page": 1,
+              "quote": "Admin Gudang",
+              "charStart": 460,
+              "charEnd": 472
+            },
+            "confidence": "medium"
+          },
+          "startDate": {
+            "value": "2013-10",
+            "evidence": {
+              "page": 1,
+              "quote": "Oktober 2013",
+              "charStart": 500,
+              "charEnd": 512
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2016-06",
+            "evidence": {
+              "page": 1,
+              "quote": "Juni 2016",
+              "charStart": 515,
+              "charEnd": 524
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Sentosa Perkasa Gudang",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Sentosa Perkasa Gudang",
+              "charStart": 538,
+              "charEnd": 563
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Admin Gudang",
+            "evidence": {
+              "page": 1,
+              "quote": "Admin Gudang",
+              "charStart": 460,
+              "charEnd": 472
+            },
+            "confidence": "medium"
+          },
+          "startDate": {
+            "value": "2010-12",
+            "evidence": {
+              "page": 1,
+              "quote": "Desember 2010",
+              "charStart": 566,
+              "charEnd": 579
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2013-09",
+            "evidence": {
+              "page": 1,
+              "quote": "September 2013",
+              "charStart": 582,
+              "charEnd": 596
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [],
+      "warnings": []
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "KONTAK\n0810 2763 6763\nrahmat.setiadi88@example.org\nSidoarjo, Indonesia\nTANGGAL LAHIR\n16/12/1992\nKEAHLIAN\nDisiplin dan tepat waktu\nMampu bekerja dalam tim\nBersedia kerja shift\nRahmat Setiadi\nJuru Masak\nPROFIL\nPekerja yang disiplin dengan pengalaman di bidang operasional. Siap bekerja\ndengan target dan sistem shift.\nPENGALAMAN KERJA\nJuru Masak\nPT Cahaya Mandala Retail | Januari 2018 - Oktober 2019\nKurir\nPT Rimba Abadi Logistik | Agustus 2016 - November 2017\nAdmin Gudang\nPT Rimba Wiguna Logistik | Oktober 2013 - Juni 2016\nAdmin Gudang\nPT Sentosa Perkasa Gudang | Desember 2010 - September 2013\nPENDIDIKAN\nSMA Graha Abadi\nSekolah Menengah Atas, 2007 - 2010\nSMP Puncak Dirgantara\nSekolah Menengah Pertama, 2004 - 2007"
+      }
+    ],
+    "meta": {
+      "file": "cv-08-clean-id.pdf",
+      "origin": "pdf-text",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 8,
+        "extract": 0,
+        "total": 11
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-08",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 2,
+        "total": 2
+      },
+      "education.level": {
+        "correct": 2,
+        "total": 2
+      },
+      "education.startYear": {
+        "correct": 2,
+        "total": 2
+      },
+      "education.endYear": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.employer": {
+        "correct": 4,
+        "total": 4
+      },
+      "workHistory.role": {
+        "correct": 4,
+        "total": 4
+      },
+      "workHistory.startDate": {
+        "correct": 4,
+        "total": 4
+      },
+      "workHistory.endDate": {
+        "correct": 4,
+        "total": 4
+      }
+    },
+    "workEntries": {
+      "correct": 4,
+      "total": 4
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 0,
+      "predicted": 0,
+      "matched": 0
+    },
+    "evidence": {
+      "nonNull": 29,
+      "withEvidence": 29,
+      "quoteFound": 29,
+      "quoteSupportsValue": 29
+    },
+    "warnings": {
+      "expected": [],
+      "got": [],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

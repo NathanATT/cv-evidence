@@ -1,0 +1,257 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Wulan Cahyani Triyono",
+        "evidence": {
+          "page": 2,
+          "quote": "Wulan Cahyani Triyono",
+          "charStart": 248,
+          "charEnd": 269
+        },
+        "confidence": "medium"
+      },
+      "dateOfBirth": {
+        "value": "1995-10-26",
+        "evidence": {
+          "page": 2,
+          "quote": "26-10-1995",
+          "charStart": 81,
+          "charEnd": 91
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281026604461",
+        "evidence": {
+          "page": 2,
+          "quote": "081026604461",
+          "charStart": 7,
+          "charEnd": 19
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "wulan.triyono29@example.com",
+        "evidence": {
+          "page": 2,
+          "quote": "wulan.triyono29@example.com",
+          "charStart": 20,
+          "charEnd": 47
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Bandung",
+        "evidence": {
+          "page": 2,
+          "quote": "Bandung, Indonesia",
+          "charStart": 48,
+          "charEnd": 66
+        },
+        "confidence": "medium"
+      },
+      "languageOfDocument": "id",
+      "education": [],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Sinar Abadi Pangan",
+            "evidence": {
+              "page": 2,
+              "quote": "PT Sinar Abadi Pangan",
+              "charStart": 435,
+              "charEnd": 456
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Operator Forklift",
+            "evidence": {
+              "page": 2,
+              "quote": "Operator Forklift",
+              "charStart": 270,
+              "charEnd": 287
+            },
+            "confidence": "medium"
+          },
+          "startDate": {
+            "value": "2015-08",
+            "evidence": {
+              "page": 2,
+              "quote": "08/2015",
+              "charStart": 459,
+              "charEnd": 466
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2017-03",
+            "evidence": {
+              "page": 2,
+              "quote": "03/2017",
+              "charStart": 469,
+              "charEnd": 476
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Karya Lestari Logistik",
+            "evidence": {
+              "page": 2,
+              "quote": "PT Karya Lestari Logistik",
+              "charStart": 488,
+              "charEnd": 513
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Juru Masak",
+            "evidence": {
+              "page": 2,
+              "quote": "Juru Masak",
+              "charStart": 477,
+              "charEnd": 487
+            },
+            "confidence": "medium"
+          },
+          "startDate": {
+            "value": "2013-09",
+            "evidence": {
+              "page": 2,
+              "quote": "09/2013",
+              "charStart": 516,
+              "charEnd": 523
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2015-05",
+            "evidence": {
+              "page": 2,
+              "quote": "05/2015",
+              "charStart": 526,
+              "charEnd": 533
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [
+        {
+          "value": "SIO Forklift Kelas II",
+          "evidence": {
+            "page": 2,
+            "quote": "SIO Forklift Kelas II",
+            "charStart": 117,
+            "charEnd": 138
+          },
+          "confidence": "medium"
+        }
+      ],
+      "warnings": [
+        {
+          "code": "MISSING_REQUIRED",
+          "message": "Missing required: education"
+        }
+      ]
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "Bandung, 2 November 2026\nPerihal: Lamaran Pekerjaan\nKepada Yth.\nBapak/Ibu HRD PT Kencana Lestari Logistik\ndi Jakarta Selatan\nDengan hormat,\nBerdasarkan informasi lowongan yang saya dapatkan, saya bermaksud mengajukan lamaran untuk\nposisi Operator Forklift di PT Kencana Lestari Logistik. Saya terbiasa bekerja dengan sistem shift dan\nsiap ditempatkan di area Jakarta Selatan dan sekitarnya.\nSebagai bahan pertimbangan, bersama surat ini saya lampirkan daftar riwayat hidup. Besar harapan\nsaya untuk dapat mengikuti proses seleksi selanjutnya.\nHormat saya,\nWulan Cahyani Triyono"
+      },
+      {
+        "page": 2,
+        "text": "KONTAK\n081026604461\nwulan.triyono29@example.com\nBandung, Indonesia\nTANGGAL LAHIR\n26-10-1995\nSERTIFIKAT DAN PELATIHAN\nSIO Forklift Kelas II\nPelatihan Pertolongan Pertama\nKEAHLIAN\nDisiplin dan tepat waktu\nMampu bekerja dalam tim\nBersedia kerja shift\nWulan Cahyani Triyono\nOperator Forklift\nPROFIL\nPekerja yang jujur dengan pengalaman di bidang operasional. Siap bekerja dengan\ntarget dan sistem shift.\nPENGALAMAN KERJA\nOperator Forklift\nPT Sinar Abadi Pangan | 08/2015 - 03/2017\nJuru Masak\nPT Karya Lestari Logistik | 09/2013 - 05/2015"
+      }
+    ],
+    "meta": {
+      "file": "cv-23-cover-letter.pdf",
+      "origin": "pdf-text",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 7,
+        "extract": 0,
+        "total": 8
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-23",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.employer": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.role": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.startDate": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.endDate": {
+        "correct": 2,
+        "total": 2
+      }
+    },
+    "workEntries": {
+      "correct": 2,
+      "total": 2
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 2,
+      "predicted": 1,
+      "matched": 1
+    },
+    "evidence": {
+      "nonNull": 14,
+      "withEvidence": 14,
+      "quoteFound": 14,
+      "quoteSupportsValue": 14
+    },
+    "warnings": {
+      "expected": [
+        "MISSING_REQUIRED"
+      ],
+      "got": [
+        "MISSING_REQUIRED"
+      ],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

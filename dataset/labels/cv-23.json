@@ -1,0 +1,40 @@
+{
+  "id": "cv-23",
+  "file": "cv-23-cover-letter.pdf",
+  "kind": "cover-letter",
+  "scanned": false,
+  "template": "sidebar+cover-id",
+  "planted": [
+    "missing-education"
+  ],
+  "expectedWarnings": [
+    "MISSING_REQUIRED"
+  ],
+  "truth": {
+    "fullName": "Wulan Cahyani Triyono",
+    "dateOfBirth": "1995-10-26",
+    "phone": "+6281026604461",
+    "email": "wulan.triyono29@example.com",
+    "city": "Bandung",
+    "languageOfDocument": "id",
+    "education": [],
+    "workHistory": [
+      {
+        "employer": "PT Karya Lestari Logistik",
+        "role": "Juru Masak",
+        "startDate": "2013-09",
+        "endDate": "2015-05"
+      },
+      {
+        "employer": "PT Sinar Abadi Pangan",
+        "role": "Operator Forklift",
+        "startDate": "2015-08",
+        "endDate": "2017-03"
+      }
+    ],
+    "certifications": [
+      "SIO Forklift Kelas II",
+      "Pelatihan Pertolongan Pertama"
+    ]
+  }
+}

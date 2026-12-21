@@ -1,0 +1,52 @@
+{
+  "id": "cv-06",
+  "file": "cv-06-clean-id.pdf",
+  "kind": "clean-id",
+  "scanned": false,
+  "template": "narrative",
+  "planted": [
+    "implausible-education"
+  ],
+  "expectedWarnings": [
+    "IMPLAUSIBLE_DATE"
+  ],
+  "truth": {
+    "fullName": "Dewi Gunawan",
+    "dateOfBirth": "1992-06-14",
+    "phone": "+6281029781476",
+    "email": "dewi.gunawan97@example.org",
+    "city": "Bogor",
+    "languageOfDocument": "id",
+    "education": [
+      {
+        "institution": "SMA Duta Sejahtera",
+        "level": "SMA/SMK",
+        "startYear": 2001,
+        "endYear": 2004
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Pelita Perkasa Retail",
+        "role": "Admin Gudang",
+        "startDate": "2010-10",
+        "endDate": "2011-10"
+      },
+      {
+        "employer": "PT Sinar Gemilang Ekspres",
+        "role": "Barista",
+        "startDate": "2012-02",
+        "endDate": "2013-10"
+      },
+      {
+        "employer": "PT Mitra Lestari Keamanan",
+        "role": "Staf Gudang",
+        "startDate": "2014-01",
+        "endDate": "2016-03"
+      }
+    ],
+    "certifications": [
+      "Pelatihan Higiene Sanitasi Pangan"
+    ]
+  }
+}

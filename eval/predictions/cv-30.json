@@ -1,0 +1,340 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Ayu Utami",
+        "evidence": {
+          "page": 1,
+          "quote": "Ayu Utami",
+          "charStart": 45,
+          "charEnd": 54
+        },
+        "confidence": "high"
+      },
+      "dateOfBirth": {
+        "value": null,
+        "evidence": null,
+        "confidence": "low"
+      },
+      "phone": {
+        "value": "+6281079354747",
+        "evidence": {
+          "page": 1,
+          "quote": "081079354747",
+          "charStart": 172,
+          "charEnd": 184
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "ayu.utami20@example.net",
+        "evidence": {
+          "page": 1,
+          "quote": "ayu.utami20@example.net",
+          "charStart": 194,
+          "charEnd": 217
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Sidoarjo",
+        "evidence": {
+          "page": 1,
+          "quote": "Jl. Dahlia No. 57. RT 0S/RW 07, Sidoarjo",
+          "charStart": 117,
+          "charEnd": 157
+        },
+        "confidence": "high"
+      },
+      "languageOfDocument": "id",
+      "education": [
+        {
+          "institution": {
+            "value": "SMA Kencana Dirgantara",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Kencana Dirgantara",
+              "charStart": 244,
+              "charEnd": 266
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Kencana Dirgantara",
+              "charStart": 244,
+              "charEnd": 266
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2015,
+            "evidence": {
+              "page": 1,
+              "quote": "2015 - 2018",
+              "charStart": 230,
+              "charEnd": 241
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2018,
+            "evidence": {
+              "page": 1,
+              "quote": "2015 - 2018",
+              "charStart": 230,
+              "charEnd": 241
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMP Karya Perkasa",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Karya Perkasa",
+              "charStart": 296,
+              "charEnd": 313
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMP",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Karya Perkasa",
+              "charStart": 296,
+              "charEnd": 313
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2012,
+            "evidence": {
+              "page": 1,
+              "quote": "2012 - 2015",
+              "charStart": 282,
+              "charEnd": 293
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2015,
+            "evidence": {
+              "page": 1,
+              "quote": "2012 - 2015",
+              "charStart": 282,
+              "charEnd": 293
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SD Mitra Prakarsa",
+            "evidence": {
+              "page": 1,
+              "quote": "SD Mitra Prakarsa",
+              "charStart": 329,
+              "charEnd": 346
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SD",
+            "evidence": {
+              "page": 1,
+              "quote": "SD Mitra Prakarsa",
+              "charStart": 329,
+              "charEnd": 346
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2006,
+            "evidence": {
+              "page": 1,
+              "quote": "2006 - 2012",
+              "charStart": 315,
+              "charEnd": 326
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2012,
+            "evidence": {
+              "page": 1,
+              "quote": "2006 - 2012",
+              "charStart": 315,
+              "charEnd": 326
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Kencana Persada Pangan",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Kencana Persada Pangan",
+              "charStart": 390,
+              "charEnd": 415
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Satpam",
+            "evidence": {
+              "page": 1,
+              "quote": "Satpam",
+              "charStart": 424,
+              "charEnd": 430
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2018-06",
+            "evidence": {
+              "page": 1,
+              "quote": "Juni 2018",
+              "charStart": 366,
+              "charEnd": 375
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2020-03",
+            "evidence": {
+              "page": 1,
+              "quote": "Maret 2020",
+              "charStart": 378,
+              "charEnd": 388
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [
+        {
+          "value": ". Sertifikat Pelayanan Pelanggan",
+          "evidence": {
+            "page": 1,
+            "quote": ". Sertifikat Pelayanan Pelanggan",
+            "charStart": 458,
+            "charEnd": 490
+          },
+          "confidence": "medium"
+        }
+      ],
+      "warnings": []
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "CURRICULUM VITAE\nDATA PRIBADI\nNama Lengkap : Ayu Utami\nTempat, Tanggal Lahir — : Cikarang. 20 November 2000\nAlamat : Jl. Dahlia No. 57. RT 0S/RW 07, Sidoarjo\nNo. HP / WA : 081079354747\n\nEmail : ayu.utami20@example.net\nPENDIDIKAN\n\n2015 - 2018 : SMA Kencana Dirgantara\n\nJurusan: IPA\n\n2012 - 2015 : SMP Karya Perkasa\n\n2006 - 2012 : SD Mitra Prakarsa\n\nPENGALAMAN KERJA\n\nJuni 2018 - Maret 2020\n\nPT Kencana Persada Pangan\nPosisi: Satpam\n\nSERTIFIKAT DAN PELATIHAN\n\n. Sertifikat Pelayanan Pelanggan\n\nKEAHLIAN\n\nDisiplin dan tepat waktu, Mampu bekerja dalam tim, Bersedia kerja shift"
+      }
+    ],
+    "meta": {
+      "file": "cv-30-degraded.pdf",
+      "origin": "ocr",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 2176,
+        "extract": 1,
+        "total": 2179
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-30",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 0,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.level": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.startYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.endYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.employer": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.role": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.startDate": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.endDate": {
+        "correct": 1,
+        "total": 1
+      }
+    },
+    "workEntries": {
+      "correct": 1,
+      "total": 1
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 1,
+      "predicted": 1,
+      "matched": 1
+    },
+    "evidence": {
+      "nonNull": 21,
+      "withEvidence": 21,
+      "quoteFound": 21,
+      "quoteSupportsValue": 21
+    },
+    "warnings": {
+      "expected": [],
+      "got": [],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

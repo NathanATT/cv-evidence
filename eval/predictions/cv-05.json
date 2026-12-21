@@ -1,0 +1,355 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Rizky Yulianto",
+        "evidence": {
+          "page": 1,
+          "quote": "Rizky Yulianto",
+          "charStart": 20,
+          "charEnd": 34
+        },
+        "confidence": "high"
+      },
+      "dateOfBirth": {
+        "value": "1990-04-09",
+        "evidence": {
+          "page": 1,
+          "quote": "9 April 1990",
+          "charStart": 50,
+          "charEnd": 62
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281095683061",
+        "evidence": {
+          "page": 1,
+          "quote": "081095683061",
+          "charStart": 116,
+          "charEnd": 128
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "rizky.yulianto68@example.net",
+        "evidence": {
+          "page": 1,
+          "quote": "rizky.yulianto68@example.net",
+          "charStart": 136,
+          "charEnd": 164
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Cikarang",
+        "evidence": {
+          "page": 1,
+          "quote": "Jl. Mawar No. 115, RT 06/RW 08, Cikarang",
+          "charStart": 71,
+          "charEnd": 111
+        },
+        "confidence": "high"
+      },
+      "languageOfDocument": "id",
+      "education": [
+        {
+          "institution": {
+            "value": "Politeknik Kencana Sejahtera",
+            "evidence": {
+              "page": 1,
+              "quote": "Politeknik Kencana Sejahtera",
+              "charStart": 265,
+              "charEnd": 293
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "D3",
+            "evidence": {
+              "page": 1,
+              "quote": "Politeknik Kencana Sejahtera",
+              "charStart": 265,
+              "charEnd": 293
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2009,
+            "evidence": {
+              "page": 1,
+              "quote": "2009 - 2012",
+              "charStart": 252,
+              "charEnd": 263
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2012,
+            "evidence": {
+              "page": 1,
+              "quote": "2009 - 2012",
+              "charStart": 252,
+              "charEnd": 263
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMK Puncak Utama",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Puncak Utama",
+              "charStart": 327,
+              "charEnd": 343
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Puncak Utama",
+              "charStart": 327,
+              "charEnd": 343
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2006,
+            "evidence": {
+              "page": 1,
+              "quote": "2006 - 2009",
+              "charStart": 314,
+              "charEnd": 325
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2009,
+            "evidence": {
+              "page": 1,
+              "quote": "2006 - 2009",
+              "charStart": 314,
+              "charEnd": 325
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMP Cahaya Mandala",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Cahaya Mandala",
+              "charStart": 368,
+              "charEnd": 386
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMP",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Cahaya Mandala",
+              "charStart": 368,
+              "charEnd": 386
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2003,
+            "evidence": {
+              "page": 1,
+              "quote": "2003 - 2006",
+              "charStart": 355,
+              "charEnd": 366
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2006,
+            "evidence": {
+              "page": 1,
+              "quote": "2003 - 2006",
+              "charStart": 355,
+              "charEnd": 366
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Rimba Abadi Keamanan",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Rimba Abadi Keamanan",
+              "charStart": 217,
+              "charEnd": 240
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Admin Gudang",
+            "evidence": {
+              "page": 1,
+              "quote": "Admin Gudang",
+              "charStart": 203,
+              "charEnd": 215
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2012-12",
+            "evidence": {
+              "page": 1,
+              "quote": "Des 2012",
+              "charStart": 182,
+              "charEnd": 190
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2015-12",
+            "evidence": {
+              "page": 1,
+              "quote": "Des 2015",
+              "charStart": 193,
+              "charEnd": 201
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [
+        {
+          "value": "SIO Forklift Kelas II",
+          "evidence": {
+            "page": 1,
+            "quote": "SIO Forklift Kelas II",
+            "charStart": 400,
+            "charEnd": 421
+          },
+          "confidence": "medium"
+        },
+        {
+          "value": "Pelatihan Pertolongan Pertama",
+          "evidence": {
+            "page": 1,
+            "quote": "Pelatihan Pertolongan Pertama",
+            "charStart": 424,
+            "charEnd": 453
+          },
+          "confidence": "medium"
+        }
+      ],
+      "warnings": []
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "RIWAYAT HIDUP\nNama: Rizky Yulianto\nTanggal Lahir: 9 April 1990\nAlamat: Jl. Mawar No. 115, RT 06/RW 08, Cikarang\nHP: 081095683061\nEmail: rizky.yulianto68@example.net\nPengalaman Kerja\nDes 2012 - Des 2015: Admin Gudang, PT Rimba Abadi Keamanan\nPendidikan\n2009 - 2012: Politeknik Kencana Sejahtera, Manajemen Logistik\n2006 - 2009: SMK Puncak Utama, Akuntansi\n2003 - 2006: SMP Cahaya Mandala\nSertifikat\n- SIO Forklift Kelas II\n- Pelatihan Pertolongan Pertama"
+      }
+    ],
+    "meta": {
+      "file": "cv-05-clean-id.pdf",
+      "origin": "pdf-text",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 11,
+        "extract": 1,
+        "total": 13
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-05",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.level": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.startYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.endYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.employer": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.role": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.startDate": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.endDate": {
+        "correct": 1,
+        "total": 1
+      }
+    },
+    "workEntries": {
+      "correct": 1,
+      "total": 1
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 2,
+      "predicted": 2,
+      "matched": 2
+    },
+    "evidence": {
+      "nonNull": 23,
+      "withEvidence": 23,
+      "quoteFound": 23,
+      "quoteSupportsValue": 23
+    },
+    "warnings": {
+      "expected": [],
+      "got": [],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

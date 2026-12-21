@@ -1,0 +1,397 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Hendra Rahayu",
+        "evidence": {
+          "page": 1,
+          "quote": "Hendra Rahayu",
+          "charStart": 28,
+          "charEnd": 41
+        },
+        "confidence": "high"
+      },
+      "dateOfBirth": {
+        "value": "1998-12-17",
+        "evidence": {
+          "page": 1,
+          "quote": "17/12/1998",
+          "charStart": 64,
+          "charEnd": 74
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281008536171",
+        "evidence": {
+          "page": 1,
+          "quote": "081008536171",
+          "charStart": 160,
+          "charEnd": 172
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "hendra.rahayu98@example.net",
+        "evidence": {
+          "page": 1,
+          "quote": "hendra.rahayu98@example.net",
+          "charStart": 188,
+          "charEnd": 215
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Karawang",
+        "evidence": {
+          "page": 1,
+          "quote": "Karawang",
+          "charStart": 130,
+          "charEnd": 138
+        },
+        "confidence": "medium"
+      },
+      "languageOfDocument": "en",
+      "education": [
+        {
+          "institution": {
+            "value": "SMK Duta Utama",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Duta Utama",
+              "charStart": 230,
+              "charEnd": 244
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Duta Utama",
+              "charStart": 230,
+              "charEnd": 244
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2014,
+            "evidence": {
+              "page": 1,
+              "quote": "2014 - 2017",
+              "charStart": 246,
+              "charEnd": 257
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2017,
+            "evidence": {
+              "page": 1,
+              "quote": "2014 - 2017",
+              "charStart": 246,
+              "charEnd": 257
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMP Cahaya Persada",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Cahaya Persada",
+              "charStart": 262,
+              "charEnd": 280
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMP",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Cahaya Persada",
+              "charStart": 262,
+              "charEnd": 280
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2011,
+            "evidence": {
+              "page": 1,
+              "quote": "2011 - 2014",
+              "charStart": 282,
+              "charEnd": 293
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2014,
+            "evidence": {
+              "page": 1,
+              "quote": "2011 - 2014",
+              "charStart": 282,
+              "charEnd": 293
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SD Sinar Makmur",
+            "evidence": {
+              "page": 1,
+              "quote": "SD Sinar Makmur",
+              "charStart": 298,
+              "charEnd": 313
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SD",
+            "evidence": {
+              "page": 1,
+              "quote": "SD Sinar Makmur",
+              "charStart": 298,
+              "charEnd": 313
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2005,
+            "evidence": {
+              "page": 1,
+              "quote": "2005 - 2011",
+              "charStart": 315,
+              "charEnd": 326
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2011,
+            "evidence": {
+              "page": 1,
+              "quote": "2005 - 2011",
+              "charStart": 315,
+              "charEnd": 326
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Rimba Jayaraya Retail",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Rimba Jayaraya Retail",
+              "charStart": 354,
+              "charEnd": 378
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Driver",
+            "evidence": {
+              "page": 1,
+              "quote": "Driver",
+              "charStart": 344,
+              "charEnd": 350
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2017-10",
+            "evidence": {
+              "page": 1,
+              "quote": "October 2017",
+              "charStart": 380,
+              "charEnd": 392
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2018-09",
+            "evidence": {
+              "page": 1,
+              "quote": "September 2018",
+              "charStart": 395,
+              "charEnd": 409
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Sinar Semesta Gudang",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Sinar Semesta Gudang",
+              "charStart": 424,
+              "charEnd": 447
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Driver",
+            "evidence": {
+              "page": 1,
+              "quote": "Driver",
+              "charStart": 344,
+              "charEnd": 350
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2018-11",
+            "evidence": {
+              "page": 1,
+              "quote": "November 2018",
+              "charStart": 449,
+              "charEnd": 462
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2020-07",
+            "evidence": {
+              "page": 1,
+              "quote": "July 2020",
+              "charStart": 465,
+              "charEnd": 474
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [
+        {
+          "value": "Forklift Operator Licence Class II",
+          "evidence": {
+            "page": 1,
+            "quote": "Forklift Operator Licence Class II",
+            "charStart": 491,
+            "charEnd": 525
+          },
+          "confidence": "medium"
+        },
+        {
+          "value": "Food Hygiene and Sanitation Training",
+          "evidence": {
+            "page": 1,
+            "quote": "Food Hygiene and Sanitation Training",
+            "charStart": 528,
+            "charEnd": 564
+          },
+          "confidence": "medium"
+        }
+      ],
+      "warnings": []
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "CURRICULUM VITAE\nMy name is Hendra Rahayu, born in Tangerang on 17/12/1998. I currently live at Jl. Cempaka No. 117, RT\n01/RW 01, Karawang. You can reach me on 081008536171 or by email at hendra.rahayu98@example.net.\nEducation\n1. SMK Duta Utama (2014 - 2017)\n2. SMP Cahaya Persada (2011 - 2014)\n3. SD Sinar Makmur (2005 - 2011)\nWork History\n1. Driver at PT Rimba Jayaraya Retail (October 2017 - September 2018)\n2. Driver at PT Sinar Semesta Gudang (November 2018 - July 2020)\nCertificates\n- Forklift Operator Licence Class II\n- Food Hygiene and Sanitation Training\nI declare that the information above is true and correct.\nKarawang, 2 November 2026\nHendra Rahayu"
+      }
+    ],
+    "meta": {
+      "file": "cv-14-en.pdf",
+      "origin": "pdf-text",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 6,
+        "extract": 0,
+        "total": 9
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-14",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.level": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.startYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.endYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.employer": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.role": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.startDate": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.endDate": {
+        "correct": 2,
+        "total": 2
+      }
+    },
+    "workEntries": {
+      "correct": 2,
+      "total": 2
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 2,
+      "predicted": 2,
+      "matched": 2
+    },
+    "evidence": {
+      "nonNull": 27,
+      "withEvidence": 27,
+      "quoteFound": 27,
+      "quoteSupportsValue": 27
+    },
+    "warnings": {
+      "expected": [],
+      "got": [],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

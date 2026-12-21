@@ -1,0 +1,49 @@
+{
+  "id": "cv-11",
+  "file": "cv-11-en.pdf",
+  "kind": "en",
+  "scanned": false,
+  "template": "sidebar",
+  "planted": [],
+  "expectedWarnings": [],
+  "truth": {
+    "fullName": "Fajar Suryani",
+    "dateOfBirth": "1998-05-10",
+    "phone": "+6281040080706",
+    "email": "fajar.suryani76@example.com",
+    "city": "Bekasi",
+    "languageOfDocument": "en",
+    "education": [
+      {
+        "institution": "SMK Bumi Dirgantara",
+        "level": "SMA/SMK",
+        "startYear": 2013,
+        "endYear": 2016
+      },
+      {
+        "institution": "SMP Kencana Bestari",
+        "level": "SMP",
+        "startYear": 2010,
+        "endYear": 2013
+      },
+      {
+        "institution": "SD Nusa Sejahtera",
+        "level": "SD",
+        "startYear": 2004,
+        "endYear": 2010
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Cahaya Persada Retail",
+        "role": "Cleaning Staff",
+        "startDate": "2016-06",
+        "endDate": "2017-07"
+      }
+    ],
+    "certifications": [
+      "Basic Barista Certificate",
+      "First Aid Training"
+    ]
+  }
+}

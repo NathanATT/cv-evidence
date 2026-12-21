@@ -1,0 +1,407 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Customer Service Certificate",
+        "evidence": {
+          "page": 1,
+          "quote": "Customer Service Certificate",
+          "charStart": 145,
+          "charEnd": 173
+        },
+        "confidence": "medium"
+      },
+      "dateOfBirth": {
+        "value": "1999-01-20",
+        "evidence": {
+          "page": 1,
+          "quote": "20/01/1999",
+          "charStart": 84,
+          "charEnd": 94
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281023333865",
+        "evidence": {
+          "page": 1,
+          "quote": "0810-2333-3865",
+          "charStart": 8,
+          "charEnd": 22
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "dani.hidayat48@example.com",
+        "evidence": {
+          "page": 1,
+          "quote": "dani.hidayat48@example.com",
+          "charStart": 23,
+          "charEnd": 49
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Sidoarjo",
+        "evidence": {
+          "page": 1,
+          "quote": "Sidoarjo, Indonesia",
+          "charStart": 50,
+          "charEnd": 69
+        },
+        "confidence": "medium"
+      },
+      "languageOfDocument": "en",
+      "education": [
+        {
+          "institution": {
+            "value": "SMA Lembayung Dirgantara",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Lembayung Dirgantara",
+              "charStart": 551,
+              "charEnd": 575
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Lembayung Dirgantara",
+              "charStart": 551,
+              "charEnd": 575
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2014,
+            "evidence": {
+              "page": 1,
+              "quote": "2014 - 2017",
+              "charStart": 596,
+              "charEnd": 607
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2017,
+            "evidence": {
+              "page": 1,
+              "quote": "2014 - 2017",
+              "charStart": 596,
+              "charEnd": 607
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMP Duta Jayaraya",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Duta Jayaraya",
+              "charStart": 608,
+              "charEnd": 625
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMP",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Duta Jayaraya",
+              "charStart": 608,
+              "charEnd": 625
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2011,
+            "evidence": {
+              "page": 1,
+              "quote": "2011 - 2014",
+              "charStart": 646,
+              "charEnd": 657
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2014,
+            "evidence": {
+              "page": 1,
+              "quote": "2011 - 2014",
+              "charStart": 646,
+              "charEnd": 657
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SD Bumi Gemilang",
+            "evidence": {
+              "page": 1,
+              "quote": "SD Bumi Gemilang",
+              "charStart": 658,
+              "charEnd": 674
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SD",
+            "evidence": {
+              "page": 1,
+              "quote": "SD Bumi Gemilang",
+              "charStart": 658,
+              "charEnd": 674
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2005,
+            "evidence": {
+              "page": 1,
+              "quote": "2005 - 2011",
+              "charStart": 694,
+              "charEnd": 705
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2011,
+            "evidence": {
+              "page": 1,
+              "quote": "2005 - 2011",
+              "charStart": 694,
+              "charEnd": 705
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Rimba Persada Gudang",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Rimba Persada Gudang",
+              "charStart": 443,
+              "charEnd": 466
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Warehouse Staff",
+            "evidence": {
+              "page": 1,
+              "quote": "Warehouse Staff",
+              "charStart": 289,
+              "charEnd": 304
+            },
+            "confidence": "medium"
+          },
+          "startDate": {
+            "value": "2020-04",
+            "evidence": {
+              "page": 1,
+              "quote": "04/2020",
+              "charStart": 469,
+              "charEnd": 476
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2022-05",
+            "evidence": {
+              "page": 1,
+              "quote": "05/2022",
+              "charStart": 479,
+              "charEnd": 486
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Tirta Gemilang Kuliner",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Tirta Gemilang Kuliner",
+              "charStart": 495,
+              "charEnd": 520
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Barista",
+            "evidence": {
+              "page": 1,
+              "quote": "Barista",
+              "charStart": 180,
+              "charEnd": 187
+            },
+            "confidence": "medium"
+          },
+          "startDate": {
+            "value": "2017-10",
+            "evidence": {
+              "page": 1,
+              "quote": "10/2017",
+              "charStart": 523,
+              "charEnd": 530
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2020-03",
+            "evidence": {
+              "page": 1,
+              "quote": "03/2020",
+              "charStart": 533,
+              "charEnd": 540
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [
+        {
+          "value": "Forklift Operator Licence Class II",
+          "evidence": {
+            "page": 1,
+            "quote": "Forklift Operator Licence Class II",
+            "charStart": 110,
+            "charEnd": 144
+          },
+          "confidence": "medium"
+        },
+        {
+          "value": "Customer Service Certificate",
+          "evidence": {
+            "page": 1,
+            "quote": "Customer Service Certificate",
+            "charStart": 145,
+            "charEnd": 173
+          },
+          "confidence": "medium"
+        },
+        {
+          "value": "Basic Barista Certificate",
+          "evidence": {
+            "page": 1,
+            "quote": "Basic Barista Certificate",
+            "charStart": 174,
+            "charEnd": 199
+          },
+          "confidence": "medium"
+        }
+      ],
+      "warnings": []
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "CONTACT\n0810-2333-3865\ndani.hidayat48@example.com\nSidoarjo, Indonesia\nDATE OF BIRTH\n20/01/1999\nCERTIFICATIONS\nForklift Operator Licence Class II\nCustomer Service Certificate\nBasic Barista Certificate\nSKILLS\nDisciplined and punctual\nWorks well in a team\nWilling to work shifts\nDani Hidayat\nWarehouse Staff\nPROFILE\nHard-working worker with hands-on operations experience. Comfortable with targets\nand shift work.\nWORK EXPERIENCE\nWarehouse Staff\nPT Rimba Persada Gudang | 04/2020 - 05/2022\nBarista\nPT Tirta Gemilang Kuliner | 10/2017 - 03/2020\nEDUCATION\nSMA Lembayung Dirgantara\nSenior High School, 2014 - 2017\nSMP Duta Jayaraya\nJunior High School, 2011 - 2014\nSD Bumi Gemilang\nElementary School, 2005 - 2011"
+      }
+    ],
+    "meta": {
+      "file": "cv-15-en.pdf",
+      "origin": "pdf-text",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 8,
+        "extract": 0,
+        "total": 10
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-15",
+    "fields": {
+      "fullName": {
+        "correct": 0,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.level": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.startYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.endYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.employer": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.role": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.startDate": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.endDate": {
+        "correct": 2,
+        "total": 2
+      }
+    },
+    "workEntries": {
+      "correct": 2,
+      "total": 2
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 3,
+      "predicted": 3,
+      "matched": 3
+    },
+    "evidence": {
+      "nonNull": 28,
+      "withEvidence": 28,
+      "quoteFound": 28,
+      "quoteSupportsValue": 28
+    },
+    "warnings": {
+      "expected": [],
+      "got": [],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

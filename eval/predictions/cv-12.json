@@ -1,0 +1,376 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Gilang Ramadhani",
+        "evidence": {
+          "page": 1,
+          "quote": "Gilang Ramadhani",
+          "charStart": 13,
+          "charEnd": 29
+        },
+        "confidence": "high"
+      },
+      "dateOfBirth": {
+        "value": "2001-08-19",
+        "evidence": {
+          "page": 1,
+          "quote": "19 August 2001",
+          "charStart": 45,
+          "charEnd": 59
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281077709235",
+        "evidence": {
+          "page": 1,
+          "quote": "(+62) 810 7770 9235",
+          "charStart": 123,
+          "charEnd": 142
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "gilang.ramadhani28@example.com",
+        "evidence": {
+          "page": 1,
+          "quote": "gilang.ramadhani28@example.com",
+          "charStart": 150,
+          "charEnd": 180
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Jakarta Utara",
+        "evidence": {
+          "page": 1,
+          "quote": "Jl. Dahlia No. 71, RT 05/RW 04, Jakarta Utara",
+          "charStart": 69,
+          "charEnd": 114
+        },
+        "confidence": "high"
+      },
+      "languageOfDocument": "en",
+      "education": [
+        {
+          "institution": {
+            "value": "Politeknik Cahaya Prakarsa",
+            "evidence": {
+              "page": 1,
+              "quote": "Politeknik Cahaya Prakarsa",
+              "charStart": 274,
+              "charEnd": 300
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "D3",
+            "evidence": {
+              "page": 1,
+              "quote": "Politeknik Cahaya Prakarsa",
+              "charStart": 274,
+              "charEnd": 300
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2020,
+            "evidence": {
+              "page": 1,
+              "quote": "2020 to 2023",
+              "charStart": 260,
+              "charEnd": 272
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2023,
+            "evidence": {
+              "page": 1,
+              "quote": "2020 to 2023",
+              "charStart": 260,
+              "charEnd": 272
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMK Duta Perkasa",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Duta Perkasa",
+              "charStart": 335,
+              "charEnd": 351
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Duta Perkasa",
+              "charStart": 335,
+              "charEnd": 351
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2017,
+            "evidence": {
+              "page": 1,
+              "quote": "2017 to 2020",
+              "charStart": 321,
+              "charEnd": 333
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2020,
+            "evidence": {
+              "page": 1,
+              "quote": "2017 to 2020",
+              "charStart": 321,
+              "charEnd": 333
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMP Cahaya Utama",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Cahaya Utama",
+              "charStart": 380,
+              "charEnd": 396
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMP",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Cahaya Utama",
+              "charStart": 380,
+              "charEnd": 396
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2014,
+            "evidence": {
+              "page": 1,
+              "quote": "2014 to 2017",
+              "charStart": 366,
+              "charEnd": 378
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2017,
+            "evidence": {
+              "page": 1,
+              "quote": "2014 to 2017",
+              "charStart": 366,
+              "charEnd": 378
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SD Samudra Mandala",
+            "evidence": {
+              "page": 1,
+              "quote": "SD Samudra Mandala",
+              "charStart": 411,
+              "charEnd": 429
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SD",
+            "evidence": {
+              "page": 1,
+              "quote": "SD Samudra Mandala",
+              "charStart": 411,
+              "charEnd": 429
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2008,
+            "evidence": {
+              "page": 1,
+              "quote": "2008 to 2014",
+              "charStart": 397,
+              "charEnd": 409
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2014,
+            "evidence": {
+              "page": 1,
+              "quote": "2008 to 2014",
+              "charStart": 397,
+              "charEnd": 409
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Nusa Semesta Logistik",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Nusa Semesta Logistik",
+              "charStart": 225,
+              "charEnd": 249
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Waiter",
+            "evidence": {
+              "page": 1,
+              "quote": "Waiter",
+              "charStart": 217,
+              "charEnd": 223
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2023-08",
+            "evidence": {
+              "page": 1,
+              "quote": "08/2023",
+              "charStart": 197,
+              "charEnd": 204
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2024-04",
+            "evidence": {
+              "page": 1,
+              "quote": "04/2024",
+              "charStart": 208,
+              "charEnd": 215
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [],
+      "warnings": []
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "RESUME\nName: Gilang Ramadhani\nDate of Birth: 19 August 2001\nAddress: Jl. Dahlia No. 71, RT 05/RW 04, Jakarta Utara\nMobile: (+62) 810 7770 9235\nEmail: gilang.ramadhani28@example.com\nWork Experience\n08/2023 to 04/2024: Waiter, PT Nusa Semesta Logistik\nEducation\n2020 to 2023: Politeknik Cahaya Prakarsa, Manajemen Logistik\n2017 to 2020: SMK Duta Perkasa, Teknik Mesin\n2014 to 2017: SMP Cahaya Utama\n2008 to 2014: SD Samudra Mandala"
+      }
+    ],
+    "meta": {
+      "file": "cv-12-en.pdf",
+      "origin": "pdf-text",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 7,
+        "extract": 0,
+        "total": 9
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-12",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 4,
+        "total": 4
+      },
+      "education.level": {
+        "correct": 4,
+        "total": 4
+      },
+      "education.startYear": {
+        "correct": 4,
+        "total": 4
+      },
+      "education.endYear": {
+        "correct": 4,
+        "total": 4
+      },
+      "workHistory.employer": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.role": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.startDate": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.endDate": {
+        "correct": 1,
+        "total": 1
+      }
+    },
+    "workEntries": {
+      "correct": 1,
+      "total": 1
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 0,
+      "predicted": 0,
+      "matched": 0
+    },
+    "evidence": {
+      "nonNull": 25,
+      "withEvidence": 25,
+      "quoteFound": 25,
+      "quoteSupportsValue": 25
+    },
+    "warnings": {
+      "expected": [],
+      "got": [],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

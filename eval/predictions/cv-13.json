@@ -1,0 +1,354 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Wulan Nugraha Yulianto",
+        "evidence": {
+          "page": 1,
+          "quote": "Wulan Nugraha Yulianto",
+          "charStart": 46,
+          "charEnd": 68
+        },
+        "confidence": "high"
+      },
+      "dateOfBirth": {
+        "value": "1993-11-24",
+        "evidence": {
+          "page": 1,
+          "quote": "24 November 1993",
+          "charStart": 100,
+          "charEnd": 116
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281069029769",
+        "evidence": {
+          "page": 1,
+          "quote": "0810 6902 9769",
+          "charStart": 176,
+          "charEnd": 190
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "wulan.yulianto83@example.net",
+        "evidence": {
+          "page": 1,
+          "quote": "wulan.yulianto83@example.net",
+          "charStart": 199,
+          "charEnd": 227
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Depok",
+        "evidence": {
+          "page": 1,
+          "quote": "Jl. Flamboyan No. 55, RT 04/RW 03, Depok",
+          "charStart": 127,
+          "charEnd": 167
+        },
+        "confidence": "high"
+      },
+      "languageOfDocument": "en",
+      "education": [
+        {
+          "institution": {
+            "value": "SMK Graha Lumintu",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Graha Lumintu",
+              "charStart": 252,
+              "charEnd": 269
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Graha Lumintu",
+              "charStart": 252,
+              "charEnd": 269
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2009,
+            "evidence": {
+              "page": 1,
+              "quote": "2009 - 2012",
+              "charStart": 238,
+              "charEnd": 249
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2012,
+            "evidence": {
+              "page": 1,
+              "quote": "2009 - 2012",
+              "charStart": 238,
+              "charEnd": 249
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMP Cahaya Jayaraya",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Cahaya Jayaraya",
+              "charStart": 315,
+              "charEnd": 334
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMP",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Cahaya Jayaraya",
+              "charStart": 315,
+              "charEnd": 334
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2006,
+            "evidence": {
+              "page": 1,
+              "quote": "2006 - 2009",
+              "charStart": 301,
+              "charEnd": 312
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2009,
+            "evidence": {
+              "page": 1,
+              "quote": "2006 - 2009",
+              "charStart": 301,
+              "charEnd": 312
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Pelita Makmur Kuliner",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Pelita Makmur Kuliner",
+              "charStart": 382,
+              "charEnd": 406
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Security Guard",
+            "evidence": {
+              "page": 1,
+              "quote": "Security Guard",
+              "charStart": 417,
+              "charEnd": 431
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2012-11",
+            "evidence": {
+              "page": 1,
+              "quote": "November 2012",
+              "charStart": 351,
+              "charEnd": 364
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2015-09",
+            "evidence": {
+              "page": 1,
+              "quote": "September 2015",
+              "charStart": 367,
+              "charEnd": 381
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Puncak Wiguna Kuliner",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Puncak Wiguna Kuliner",
+              "charStart": 456,
+              "charEnd": 480
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Barista",
+            "evidence": {
+              "page": 1,
+              "quote": "Barista",
+              "charStart": 491,
+              "charEnd": 498
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2015-02",
+            "evidence": {
+              "page": 1,
+              "quote": "February 2015",
+              "charStart": 432,
+              "charEnd": 445
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "present",
+            "evidence": {
+              "page": 1,
+              "quote": "Present",
+              "charStart": 448,
+              "charEnd": 455
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [
+        {
+          "value": "General Occupational Safety (K3) Certificate",
+          "evidence": {
+            "page": 1,
+            "quote": "General Occupational Safety (K3) Certificate",
+            "charStart": 516,
+            "charEnd": 560
+          },
+          "confidence": "medium"
+        }
+      ],
+      "warnings": [
+        {
+          "code": "TIMELINE_OVERLAP",
+          "message": "PT Puncak Wiguna Kuliner overlaps PT Pelita Makmur Kuliner by 8 months"
+        }
+      ]
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "CURRICULUM VITAE\nPERSONAL DETAILS\nFull Name : Wulan Nugraha Yulianto\nPlace, Date of Birth : Bekasi, 24 November 1993\nAddress : Jl. Flamboyan No. 55, RT 04/RW 03, Depok\nPhone : 0810 6902 9769\nEmail : wulan.yulianto83@example.net\nEDUCATION\n2009 - 2012 : SMK Graha Lumintu\nMajor: Teknik Kendaraan Ringan\n2006 - 2009 : SMP Cahaya Jayaraya\nWORK EXPERIENCE\nNovember 2012 - September 2015\nPT Pelita Makmur Kuliner\nPosition: Security Guard\nFebruary 2015 - Present\nPT Puncak Wiguna Kuliner\nPosition: Barista\nCERTIFICATIONS\n- General Occupational Safety (K3) Certificate\nSKILLS\nDisciplined and punctual, Works well in a team, Willing to work shifts"
+      }
+    ],
+    "meta": {
+      "file": "cv-13-en.pdf",
+      "origin": "pdf-text",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 7,
+        "extract": 0,
+        "total": 10
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-13",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 2,
+        "total": 2
+      },
+      "education.level": {
+        "correct": 2,
+        "total": 2
+      },
+      "education.startYear": {
+        "correct": 2,
+        "total": 2
+      },
+      "education.endYear": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.employer": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.role": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.startDate": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.endDate": {
+        "correct": 2,
+        "total": 2
+      }
+    },
+    "workEntries": {
+      "correct": 2,
+      "total": 2
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 1,
+      "predicted": 1,
+      "matched": 1
+    },
+    "evidence": {
+      "nonNull": 22,
+      "withEvidence": 22,
+      "quoteFound": 22,
+      "quoteSupportsValue": 22
+    },
+    "warnings": {
+      "expected": [
+        "TIMELINE_OVERLAP"
+      ],
+      "got": [
+        "TIMELINE_OVERLAP"
+      ],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

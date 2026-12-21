@@ -1,0 +1,37 @@
+{
+  "id": "cv-18",
+  "file": "cv-18-en.pdf",
+  "kind": "en",
+  "scanned": false,
+  "template": "sidebar",
+  "planted": [],
+  "expectedWarnings": [],
+  "truth": {
+    "fullName": "Oki Wijayanti",
+    "dateOfBirth": "1992-02-09",
+    "phone": "+6281074968529",
+    "email": "oki.wijayanti25@example.com",
+    "city": "Bandung",
+    "languageOfDocument": "en",
+    "education": [
+      {
+        "institution": "SMA Sentosa Perkasa",
+        "level": "SMA/SMK",
+        "startYear": 2007,
+        "endYear": 2010
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Bumi Sejahtera Ekspres",
+        "role": "Waiter",
+        "startDate": "2010-11",
+        "endDate": "2012-11"
+      }
+    ],
+    "certifications": [
+      "Customer Service Certificate",
+      "First Aid Training"
+    ]
+  }
+}

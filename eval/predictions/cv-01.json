@@ -1,0 +1,387 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Lestari Triyono",
+        "evidence": {
+          "page": 1,
+          "quote": "Lestari Triyono",
+          "charStart": 45,
+          "charEnd": 60
+        },
+        "confidence": "high"
+      },
+      "dateOfBirth": {
+        "value": "1990-03-05",
+        "evidence": {
+          "page": 1,
+          "quote": "05/03/1990",
+          "charStart": 92,
+          "charEnd": 102
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281063430777",
+        "evidence": {
+          "page": 1,
+          "quote": "081063430777",
+          "charStart": 168,
+          "charEnd": 180
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "lestari.triyono53@example.org",
+        "evidence": {
+          "page": 1,
+          "quote": "lestari.triyono53@example.org",
+          "charStart": 189,
+          "charEnd": 218
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Semarang",
+        "evidence": {
+          "page": 1,
+          "quote": "Jl. Anggrek No. 48, RT 02/RW 04, Semarang",
+          "charStart": 112,
+          "charEnd": 153
+        },
+        "confidence": "high"
+      },
+      "languageOfDocument": "id",
+      "education": [
+        {
+          "institution": {
+            "value": "SMA Bumi Makmur",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Bumi Makmur",
+              "charStart": 244,
+              "charEnd": 259
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Bumi Makmur",
+              "charStart": 244,
+              "charEnd": 259
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2006,
+            "evidence": {
+              "page": 1,
+              "quote": "2006 - 2009",
+              "charStart": 230,
+              "charEnd": 241
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2009,
+            "evidence": {
+              "page": 1,
+              "quote": "2006 - 2009",
+              "charStart": 230,
+              "charEnd": 241
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Kencana Jayaraya Gudang",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Kencana Jayaraya Gudang",
+              "charStart": 308,
+              "charEnd": 334
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Juru Masak",
+            "evidence": {
+              "page": 1,
+              "quote": "Juru Masak",
+              "charStart": 343,
+              "charEnd": 353
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2009-07",
+            "evidence": {
+              "page": 1,
+              "quote": "07/2009",
+              "charStart": 290,
+              "charEnd": 297
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2011-04",
+            "evidence": {
+              "page": 1,
+              "quote": "04/2011",
+              "charStart": 300,
+              "charEnd": 307
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Graha Wiguna Keamanan",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Graha Wiguna Keamanan",
+              "charStart": 372,
+              "charEnd": 396
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Admin Gudang",
+            "evidence": {
+              "page": 1,
+              "quote": "Admin Gudang",
+              "charStart": 405,
+              "charEnd": 417
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2011-06",
+            "evidence": {
+              "page": 1,
+              "quote": "06/2011",
+              "charStart": 354,
+              "charEnd": 361
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2013-06",
+            "evidence": {
+              "page": 1,
+              "quote": "06/2013",
+              "charStart": 364,
+              "charEnd": 371
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Sentosa Makmur Gudang",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Sentosa Makmur Gudang",
+              "charStart": 436,
+              "charEnd": 460
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Pramusaji",
+            "evidence": {
+              "page": 1,
+              "quote": "Pramusaji",
+              "charStart": 469,
+              "charEnd": 478
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2013-09",
+            "evidence": {
+              "page": 1,
+              "quote": "09/2013",
+              "charStart": 418,
+              "charEnd": 425
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2015-10",
+            "evidence": {
+              "page": 1,
+              "quote": "10/2015",
+              "charStart": 428,
+              "charEnd": 435
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Pelita Mandala Kebersihan",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Pelita Mandala Kebersihan",
+              "charStart": 497,
+              "charEnd": 525
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Admin Gudang",
+            "evidence": {
+              "page": 1,
+              "quote": "Admin Gudang",
+              "charStart": 405,
+              "charEnd": 417
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2016-01",
+            "evidence": {
+              "page": 1,
+              "quote": "01/2016",
+              "charStart": 479,
+              "charEnd": 486
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2017-08",
+            "evidence": {
+              "page": 1,
+              "quote": "08/2017",
+              "charStart": 489,
+              "charEnd": 496
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [
+        {
+          "value": "Sertifikat K3 Umum",
+          "evidence": {
+            "page": 1,
+            "quote": "Sertifikat K3 Umum",
+            "charStart": 574,
+            "charEnd": 592
+          },
+          "confidence": "medium"
+        }
+      ],
+      "warnings": []
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "CURRICULUM VITAE\nDATA PRIBADI\nNama Lengkap : Lestari Triyono\nTempat, Tanggal Lahir : Depok, 05/03/1990\nAlamat : Jl. Anggrek No. 48, RT 02/RW 04, Semarang\nNo. HP / WA : 081063430777\nEmail : lestari.triyono53@example.org\nPENDIDIKAN\n2006 - 2009 : SMA Bumi Makmur\nJurusan: IPA\nPENGALAMAN KERJA\n07/2009 - 04/2011\nPT Kencana Jayaraya Gudang\nPosisi: Juru Masak\n06/2011 - 06/2013\nPT Graha Wiguna Keamanan\nPosisi: Admin Gudang\n09/2013 - 10/2015\nPT Sentosa Makmur Gudang\nPosisi: Pramusaji\n01/2016 - 08/2017\nPT Pelita Mandala Kebersihan\nPosisi: Admin Gudang\nSERTIFIKAT DAN PELATIHAN\n- Sertifikat K3 Umum\nKEAHLIAN\nDisiplin dan tepat waktu, Mampu bekerja dalam tim, Bersedia kerja shift"
+      }
+    ],
+    "meta": {
+      "file": "cv-01-clean-id.pdf",
+      "origin": "pdf-text",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 613,
+        "extract": 4,
+        "total": 624
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-01",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.level": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.startYear": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.endYear": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.employer": {
+        "correct": 4,
+        "total": 4
+      },
+      "workHistory.role": {
+        "correct": 4,
+        "total": 4
+      },
+      "workHistory.startDate": {
+        "correct": 4,
+        "total": 4
+      },
+      "workHistory.endDate": {
+        "correct": 4,
+        "total": 4
+      }
+    },
+    "workEntries": {
+      "correct": 4,
+      "total": 4
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 1,
+      "predicted": 1,
+      "matched": 1
+    },
+    "evidence": {
+      "nonNull": 26,
+      "withEvidence": 26,
+      "quoteFound": 26,
+      "quoteSupportsValue": 26
+    },
+    "warnings": {
+      "expected": [],
+      "got": [],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

@@ -1,0 +1,448 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Customer Service Certificate",
+        "evidence": {
+          "page": 1,
+          "quote": "Customer Service Certificate",
+          "charStart": 121,
+          "charEnd": 149
+        },
+        "confidence": "medium"
+      },
+      "dateOfBirth": {
+        "value": "2002-07-04",
+        "evidence": {
+          "page": 1,
+          "quote": "04/07/2002",
+          "charStart": 85,
+          "charEnd": 95
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281012689848",
+        "evidence": {
+          "page": 1,
+          "quote": "0810 1268 9848",
+          "charStart": 7,
+          "charEnd": 21
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "dani.darmawan61@example.org",
+        "evidence": {
+          "page": 1,
+          "quote": "dani.darmawan61@example.org",
+          "charStart": 22,
+          "charEnd": 49
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Tangerang",
+        "evidence": {
+          "page": 1,
+          "quote": "Tangerang, Indonesia",
+          "charStart": 50,
+          "charEnd": 70
+        },
+        "confidence": "medium"
+      },
+      "languageOfDocument": "mixed",
+      "education": [
+        {
+          "institution": {
+            "value": "SMA Mitra Perkasa",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Mitra Perkasa",
+              "charStart": 704,
+              "charEnd": 721
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Mitra Perkasa",
+              "charStart": 704,
+              "charEnd": 721
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2018,
+            "evidence": {
+              "page": 1,
+              "quote": "2018 - 2021",
+              "charStart": 742,
+              "charEnd": 753
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2021,
+            "evidence": {
+              "page": 1,
+              "quote": "2018 - 2021",
+              "charStart": 742,
+              "charEnd": 753
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMP Karya Lumintu",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Karya Lumintu",
+              "charStart": 754,
+              "charEnd": 771
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMP",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Karya Lumintu",
+              "charStart": 754,
+              "charEnd": 771
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2015,
+            "evidence": {
+              "page": 1,
+              "quote": "2015 - 2018",
+              "charStart": 792,
+              "charEnd": 803
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2018,
+            "evidence": {
+              "page": 1,
+              "quote": "2015 - 2018",
+              "charStart": 792,
+              "charEnd": 803
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Cahaya Bestari Ekspres",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Cahaya Bestari Ekspres",
+              "charStart": 445,
+              "charEnd": 470
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Production Helper",
+            "evidence": {
+              "page": 1,
+              "quote": "Production Helper",
+              "charStart": 287,
+              "charEnd": 304
+            },
+            "confidence": "medium"
+          },
+          "startDate": {
+            "value": "2024-10",
+            "evidence": {
+              "page": 1,
+              "quote": "October 2024",
+              "charStart": 473,
+              "charEnd": 485
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2025-08",
+            "evidence": {
+              "page": 1,
+              "quote": "August 2025",
+              "charStart": 488,
+              "charEnd": 499
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Sentosa Lumintu Retail",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Sentosa Lumintu Retail",
+              "charStart": 505,
+              "charEnd": 530
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Cook",
+            "evidence": {
+              "page": 1,
+              "quote": "Cook",
+              "charStart": 500,
+              "charEnd": 504
+            },
+            "confidence": "medium"
+          },
+          "startDate": {
+            "value": "2023-08",
+            "evidence": {
+              "page": 1,
+              "quote": "August 2023",
+              "charStart": 533,
+              "charEnd": 544
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2024-06",
+            "evidence": {
+              "page": 1,
+              "quote": "June 2024",
+              "charStart": 547,
+              "charEnd": 556
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Nusa Gemilang Gudang",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Nusa Gemilang Gudang",
+              "charStart": 575,
+              "charEnd": 598
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Production Helper",
+            "evidence": {
+              "page": 1,
+              "quote": "Production Helper",
+              "charStart": 287,
+              "charEnd": 304
+            },
+            "confidence": "medium"
+          },
+          "startDate": {
+            "value": "2022-09",
+            "evidence": {
+              "page": 1,
+              "quote": "September 2022",
+              "charStart": 601,
+              "charEnd": 615
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2023-06",
+            "evidence": {
+              "page": 1,
+              "quote": "June 2023",
+              "charStart": 618,
+              "charEnd": 627
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Lembayung Gemilang Keamanan",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Lembayung Gemilang Keamanan",
+              "charStart": 633,
+              "charEnd": 663
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Cook",
+            "evidence": {
+              "page": 1,
+              "quote": "Cook",
+              "charStart": 500,
+              "charEnd": 504
+            },
+            "confidence": "medium"
+          },
+          "startDate": {
+            "value": "2021-11",
+            "evidence": {
+              "page": 1,
+              "quote": "November 2021",
+              "charStart": 666,
+              "charEnd": 679
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2023-04",
+            "evidence": {
+              "page": 1,
+              "quote": "April 2023",
+              "charStart": 682,
+              "charEnd": 692
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [
+        {
+          "value": "Customer Service Certificate",
+          "evidence": {
+            "page": 1,
+            "quote": "Customer Service Certificate",
+            "charStart": 121,
+            "charEnd": 149
+          },
+          "confidence": "medium"
+        },
+        {
+          "value": "General Occupational Safety (K3)",
+          "evidence": {
+            "page": 1,
+            "quote": "General Occupational Safety (K3)",
+            "charStart": 150,
+            "charEnd": 182
+          },
+          "confidence": "medium"
+        }
+      ],
+      "warnings": [
+        {
+          "code": "TIMELINE_OVERLAP",
+          "message": "PT Nusa Gemilang Gudang overlaps PT Lembayung Gemilang Keamanan by 8 months"
+        }
+      ]
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "KONTAK\n0810 1268 9848\ndani.darmawan61@example.org\nTangerang, Indonesia\nTANGGAL LAHIR\n04/07/2002\nSERTIFIKAT DAN PELATIHAN\nCustomer Service Certificate\nGeneral Occupational Safety (K3)\nCertificate\nKEAHLIAN\nDisciplined and punctual\nWorks well in a team\nWilling to work shifts\nDani Darmawan\nProduction Helper\nPROFIL\nHard-working worker with hands-on operations experience. Comfortable with targets\nand shift work.\nPENGALAMAN KERJA\nProduction Helper\nPT Cahaya Bestari Ekspres | October 2024 - August 2025\nCook\nPT Sentosa Lumintu Retail | August 2023 - June 2024\nProduction Helper\nPT Nusa Gemilang Gudang | September 2022 - June 2023\nCook\nPT Lembayung Gemilang Keamanan | November 2021 - April 2023\nPENDIDIKAN\nSMA Mitra Perkasa\nSenior High School, 2018 - 2021\nSMP Karya Lumintu\nJunior High School, 2015 - 2018"
+      }
+    ],
+    "meta": {
+      "file": "cv-20-mixed.pdf",
+      "origin": "pdf-text",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 9,
+        "extract": 0,
+        "total": 13
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-20",
+    "fields": {
+      "fullName": {
+        "correct": 0,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 2,
+        "total": 2
+      },
+      "education.level": {
+        "correct": 2,
+        "total": 2
+      },
+      "education.startYear": {
+        "correct": 2,
+        "total": 2
+      },
+      "education.endYear": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.employer": {
+        "correct": 4,
+        "total": 4
+      },
+      "workHistory.role": {
+        "correct": 4,
+        "total": 4
+      },
+      "workHistory.startDate": {
+        "correct": 4,
+        "total": 4
+      },
+      "workHistory.endDate": {
+        "correct": 4,
+        "total": 4
+      }
+    },
+    "workEntries": {
+      "correct": 4,
+      "total": 4
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 2,
+      "predicted": 2,
+      "matched": 1
+    },
+    "evidence": {
+      "nonNull": 31,
+      "withEvidence": 31,
+      "quoteFound": 31,
+      "quoteSupportsValue": 31
+    },
+    "warnings": {
+      "expected": [
+        "TIMELINE_OVERLAP"
+      ],
+      "got": [
+        "TIMELINE_OVERLAP"
+      ],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

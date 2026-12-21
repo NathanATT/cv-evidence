@@ -1,0 +1,397 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Ayu Cahyani",
+        "evidence": {
+          "page": 1,
+          "quote": "Ayu Cahyani",
+          "charStart": 45,
+          "charEnd": 56
+        },
+        "confidence": "high"
+      },
+      "dateOfBirth": {
+        "value": "1990-11-24",
+        "evidence": {
+          "page": 1,
+          "quote": "24/11/1990",
+          "charStart": 90,
+          "charEnd": 100
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281021180356",
+        "evidence": {
+          "page": 1,
+          "quote": "+62 810-2118-0356",
+          "charStart": 166,
+          "charEnd": 183
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "ayu.cahyani36@exampie.net",
+        "evidence": {
+          "page": 1,
+          "quote": "ayu.cahyani36@exampie.net",
+          "charStart": 192,
+          "charEnd": 217
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Cikarang",
+        "evidence": {
+          "page": 1,
+          "quote": "Jl. Anggrek No. 49, RT 07/RW 07, Cikarang",
+          "charStart": 110,
+          "charEnd": 151
+        },
+        "confidence": "high"
+      },
+      "languageOfDocument": "id",
+      "education": [
+        {
+          "institution": {
+            "value": "SMK Karya Jayaraya",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Karya Jayaraya",
+              "charStart": 243,
+              "charEnd": 261
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Karya Jayaraya",
+              "charStart": 243,
+              "charEnd": 261
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2005,
+            "evidence": {
+              "page": 1,
+              "quote": "2005 - 2008",
+              "charStart": 229,
+              "charEnd": 240
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2008,
+            "evidence": {
+              "page": 1,
+              "quote": "2005 - 2008",
+              "charStart": 229,
+              "charEnd": 240
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMP Graha Lumintu",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Graha Lumintu",
+              "charStart": 295,
+              "charEnd": 312
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMP",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Graha Lumintu",
+              "charStart": 295,
+              "charEnd": 312
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2002,
+            "evidence": {
+              "page": 1,
+              "quote": "2002 - 2005",
+              "charStart": 281,
+              "charEnd": 292
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2005,
+            "evidence": {
+              "page": 1,
+              "quote": "2002 - 2005",
+              "charStart": 281,
+              "charEnd": 292
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Pelita Persada Kebersihan",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Pelita Persada Kebersihan",
+              "charStart": 348,
+              "charEnd": 376
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Petugas Kebersihan",
+            "evidence": {
+              "page": 1,
+              "quote": "Petugas Kebersihan",
+              "charStart": 385,
+              "charEnd": 403
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2008-07",
+            "evidence": {
+              "page": 1,
+              "quote": "07/2008",
+              "charStart": 330,
+              "charEnd": 337
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2011-05",
+            "evidence": {
+              "page": 1,
+              "quote": "05/2011",
+              "charStart": 340,
+              "charEnd": 347
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Duta Persada Kuliner",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Duta Persada Kuliner",
+              "charStart": 422,
+              "charEnd": 445
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Helper Produksi",
+            "evidence": {
+              "page": 1,
+              "quote": "Helper Produksi",
+              "charStart": 454,
+              "charEnd": 469
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2011-06",
+            "evidence": {
+              "page": 1,
+              "quote": "06/2011",
+              "charStart": 404,
+              "charEnd": 411
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2012-09",
+            "evidence": {
+              "page": 1,
+              "quote": "09/2012",
+              "charStart": 414,
+              "charEnd": 421
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Cahaya Utama Pangan",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Cahaya Utama Pangan",
+              "charStart": 489,
+              "charEnd": 511
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Staf Gudang",
+            "evidence": {
+              "page": 1,
+              "quote": "Staf Gudang",
+              "charStart": 520,
+              "charEnd": 531
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2012-12",
+            "evidence": {
+              "page": 1,
+              "quote": "12/2012",
+              "charStart": 470,
+              "charEnd": 477
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "present",
+            "evidence": {
+              "page": 1,
+              "quote": "Sekarang",
+              "charStart": 480,
+              "charEnd": 488
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [
+        {
+          "value": "Sertifikat K3 Umum",
+          "evidence": {
+            "page": 1,
+            "quote": "Sertifikat K3 Umum",
+            "charStart": 559,
+            "charEnd": 577
+          },
+          "confidence": "medium"
+        },
+        {
+          "value": "Pelatihan Pertolongan Pertama",
+          "evidence": {
+            "page": 1,
+            "quote": "Pelatihan Pertolongan Pertama",
+            "charStart": 580,
+            "charEnd": 609
+          },
+          "confidence": "medium"
+        }
+      ],
+      "warnings": []
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "CURRICULUM VITAE\nDATA PRIBADI\nNama Lengkap : Ayu Cahyani\nTempat, Tanggal Lahir : Bandung, 24/11/1990\nAlamat : Jl. Anggrek No. 49, RT 07/RW 07, Cikarang\nNo. HP / WA : +62 810-2118-0356\nEmail z ayu.cahyani36@exampie.net\nPENDIDIKAN\n2005 - 2008 : SMK Karya Jayaraya\nJurusan: Akuntansi\n2002 - 2005 : SMP Graha Lumintu\nPENGALAMAN KERJA\n07/2008 - 05/2011\nPT Pelita Persada Kebersihan\nPosisi: Petugas Kebersihan\n06/2011 - 09/2012\nPT Duta Persada Kuliner\nPosisi: Helper Produksi\n12/2012 - Sekarang\nPT Cahaya Utama Pangan\nPosisi: Staf Gudang\nSERTIFIKAT DAN PELATIHAN\n- Sertifikat K3 Umum\n- Pelatihan Pertolongan Pertama\nKEAHLIAN\nDisiplin dan tepat waktu, Mampu bekerja dalam tim, Bersedia kerja shift"
+      }
+    ],
+    "meta": {
+      "file": "cv-28-degraded.pdf",
+      "origin": "ocr",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 2338,
+        "extract": 0,
+        "total": 2344
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-28",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 0,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 2,
+        "total": 2
+      },
+      "education.level": {
+        "correct": 2,
+        "total": 2
+      },
+      "education.startYear": {
+        "correct": 2,
+        "total": 2
+      },
+      "education.endYear": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.employer": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.role": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.startDate": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.endDate": {
+        "correct": 3,
+        "total": 3
+      }
+    },
+    "workEntries": {
+      "correct": 3,
+      "total": 3
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 2,
+      "predicted": 2,
+      "matched": 2
+    },
+    "evidence": {
+      "nonNull": 27,
+      "withEvidence": 27,
+      "quoteFound": 27,
+      "quoteSupportsValue": 27
+    },
+    "warnings": {
+      "expected": [],
+      "got": [],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

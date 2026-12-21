@@ -1,0 +1,58 @@
+{
+  "id": "cv-08",
+  "file": "cv-08-clean-id.pdf",
+  "kind": "clean-id",
+  "scanned": false,
+  "template": "sidebar",
+  "planted": [],
+  "expectedWarnings": [],
+  "truth": {
+    "fullName": "Rahmat Setiadi",
+    "dateOfBirth": "1992-12-16",
+    "phone": "+6281027636763",
+    "email": "rahmat.setiadi88@example.org",
+    "city": "Sidoarjo",
+    "languageOfDocument": "id",
+    "education": [
+      {
+        "institution": "SMA Graha Abadi",
+        "level": "SMA/SMK",
+        "startYear": 2007,
+        "endYear": 2010
+      },
+      {
+        "institution": "SMP Puncak Dirgantara",
+        "level": "SMP",
+        "startYear": 2004,
+        "endYear": 2007
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Sentosa Perkasa Gudang",
+        "role": "Admin Gudang",
+        "startDate": "2010-12",
+        "endDate": "2013-09"
+      },
+      {
+        "employer": "PT Rimba Wiguna Logistik",
+        "role": "Admin Gudang",
+        "startDate": "2013-10",
+        "endDate": "2016-06"
+      },
+      {
+        "employer": "PT Rimba Abadi Logistik",
+        "role": "Kurir",
+        "startDate": "2016-08",
+        "endDate": "2017-11"
+      },
+      {
+        "employer": "PT Cahaya Mandala Retail",
+        "role": "Juru Masak",
+        "startDate": "2018-01",
+        "endDate": "2019-10"
+      }
+    ],
+    "certifications": []
+  }
+}

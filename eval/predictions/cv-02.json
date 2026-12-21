@@ -1,0 +1,407 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Wahyu Setiadi",
+        "evidence": {
+          "page": 1,
+          "quote": "Wahyu Setiadi",
+          "charStart": 31,
+          "charEnd": 44
+        },
+        "confidence": "high"
+      },
+      "dateOfBirth": {
+        "value": "1992-10-08",
+        "evidence": {
+          "page": 1,
+          "quote": "08/10/1992",
+          "charStart": 76,
+          "charEnd": 86
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281070666731",
+        "evidence": {
+          "page": 1,
+          "quote": "(+62) 810 7066 6731",
+          "charStart": 194,
+          "charEnd": 213
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "wahyu.setiadi92@example.org",
+        "evidence": {
+          "page": 1,
+          "quote": "wahyu.setiadi92@example.org",
+          "charStart": 225,
+          "charEnd": 252
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Bandung",
+        "evidence": {
+          "page": 1,
+          "quote": "Bandung",
+          "charStart": 55,
+          "charEnd": 62
+        },
+        "confidence": "medium"
+      },
+      "languageOfDocument": "id",
+      "education": [
+        {
+          "institution": {
+            "value": "SMA Duta Abadi",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Duta Abadi",
+              "charStart": 276,
+              "charEnd": 290
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMA Duta Abadi",
+              "charStart": 276,
+              "charEnd": 290
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2007,
+            "evidence": {
+              "page": 1,
+              "quote": "2007 s/d 2010",
+              "charStart": 292,
+              "charEnd": 305
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2010,
+            "evidence": {
+              "page": 1,
+              "quote": "2007 s/d 2010",
+              "charStart": 292,
+              "charEnd": 305
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMP Mitra Abadi",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Mitra Abadi",
+              "charStart": 310,
+              "charEnd": 325
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMP",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Mitra Abadi",
+              "charStart": 310,
+              "charEnd": 325
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2004,
+            "evidence": {
+              "page": 1,
+              "quote": "2004 s/d 2007",
+              "charStart": 327,
+              "charEnd": 340
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2007,
+            "evidence": {
+              "page": 1,
+              "quote": "2004 s/d 2007",
+              "charStart": 327,
+              "charEnd": 340
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SD Karya Perkasa",
+            "evidence": {
+              "page": 1,
+              "quote": "SD Karya Perkasa",
+              "charStart": 345,
+              "charEnd": 361
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SD",
+            "evidence": {
+              "page": 1,
+              "quote": "SD Karya Perkasa",
+              "charStart": 345,
+              "charEnd": 361
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 1998,
+            "evidence": {
+              "page": 1,
+              "quote": "1998 s/d 2004",
+              "charStart": 363,
+              "charEnd": 376
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2004,
+            "evidence": {
+              "page": 1,
+              "quote": "1998 s/d 2004",
+              "charStart": 363,
+              "charEnd": 376
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Rimba Persada Servis",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Rimba Persada Servis",
+              "charStart": 408,
+              "charEnd": 431
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Kurir",
+            "evidence": {
+              "page": 1,
+              "quote": "Kurir",
+              "charStart": 399,
+              "charEnd": 404
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2010-08",
+            "evidence": {
+              "page": 1,
+              "quote": "Agustus 2010",
+              "charStart": 433,
+              "charEnd": 445
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2011-04",
+            "evidence": {
+              "page": 1,
+              "quote": "April 2011",
+              "charStart": 450,
+              "charEnd": 460
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Duta Bestari Niaga",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Duta Bestari Niaga",
+              "charStart": 487,
+              "charEnd": 508
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Petugas Kebersihan",
+            "evidence": {
+              "page": 1,
+              "quote": "Petugas Kebersihan",
+              "charStart": 465,
+              "charEnd": 483
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2011-08",
+            "evidence": {
+              "page": 1,
+              "quote": "Agustus 2011",
+              "charStart": 510,
+              "charEnd": 522
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2013-03",
+            "evidence": {
+              "page": 1,
+              "quote": "Maret 2013",
+              "charStart": 527,
+              "charEnd": 537
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [
+        {
+          "value": "Sertifikat Barista Dasar",
+          "evidence": {
+            "page": 1,
+            "quote": "Sertifikat Barista Dasar",
+            "charStart": 552,
+            "charEnd": 576
+          },
+          "confidence": "medium"
+        },
+        {
+          "value": "Pelatihan Higiene Sanitasi Pangan",
+          "evidence": {
+            "page": 1,
+            "quote": "Pelatihan Higiene Sanitasi Pangan",
+            "charStart": 579,
+            "charEnd": 612
+          },
+          "confidence": "medium"
+        },
+        {
+          "value": "Pelatihan Pertolongan Pertama",
+          "evidence": {
+            "page": 1,
+            "quote": "Pelatihan Pertolongan Pertama",
+            "charStart": 615,
+            "charEnd": 644
+          },
+          "confidence": "medium"
+        }
+      ],
+      "warnings": []
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "DAFTAR RIWAYAT HIDUP\nNama saya Wahyu Setiadi, lahir di Bandung pada tanggal 08/10/1992. Saat ini saya berdomisili di Jl.\nKenanga No. 42, RT 01/RW 05, Bandung. Saya dapat dihubungi melalui nomor (+62) 810 7066 6731 atau\nemail wahyu.setiadi92@example.org.\nRiwayat Pendidikan\n1. SMA Duta Abadi (2007 s/d 2010)\n2. SMP Mitra Abadi (2004 s/d 2007)\n3. SD Karya Perkasa (1998 s/d 2004)\nRiwayat Pekerjaan\n1. Kurir di PT Rimba Persada Servis (Agustus 2010 s/d April 2011)\n2. Petugas Kebersihan di PT Duta Bestari Niaga (Agustus 2011 s/d Maret 2013)\nSertifikat\n- Sertifikat Barista Dasar\n- Pelatihan Higiene Sanitasi Pangan\n- Pelatihan Pertolongan Pertama\nDemikian daftar riwayat hidup ini saya buat dengan sebenar-benarnya.\nBandung, 2 November 2026\nWahyu Setiadi"
+      }
+    ],
+    "meta": {
+      "file": "cv-02-clean-id.pdf",
+      "origin": "pdf-text",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 18,
+        "extract": 1,
+        "total": 23
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-02",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.level": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.startYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.endYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.employer": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.role": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.startDate": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.endDate": {
+        "correct": 2,
+        "total": 2
+      }
+    },
+    "workEntries": {
+      "correct": 2,
+      "total": 2
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 3,
+      "predicted": 3,
+      "matched": 3
+    },
+    "evidence": {
+      "nonNull": 28,
+      "withEvidence": 28,
+      "quoteFound": 28,
+      "quoteSupportsValue": 28
+    },
+    "warnings": {
+      "expected": [],
+      "got": [],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

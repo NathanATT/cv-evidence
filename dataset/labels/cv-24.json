@@ -1,0 +1,46 @@
+{
+  "id": "cv-24",
+  "file": "cv-24-cover-letter.pdf",
+  "kind": "cover-letter",
+  "scanned": false,
+  "template": "simple+cover-en",
+  "planted": [],
+  "expectedWarnings": [],
+  "truth": {
+    "fullName": "Dimas Wijayanti",
+    "dateOfBirth": "1997-11-25",
+    "phone": "+6281097403328",
+    "email": "dimas.wijayanti63@example.com",
+    "city": "Karawang",
+    "languageOfDocument": "mixed",
+    "education": [
+      {
+        "institution": "SMK Sinar Makmur",
+        "level": "SMA/SMK",
+        "startYear": 2012,
+        "endYear": 2015
+      },
+      {
+        "institution": "SMP Rimba Dirgantara",
+        "level": "SMP",
+        "startYear": 2009,
+        "endYear": 2012
+      },
+      {
+        "institution": "SD Pelita Bestari",
+        "level": "SD",
+        "startYear": 2003,
+        "endYear": 2009
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Sinar Lestari Pangan",
+        "role": "Staf Gudang",
+        "startDate": "2015-07",
+        "endDate": "present"
+      }
+    ],
+    "certifications": []
+  }
+}

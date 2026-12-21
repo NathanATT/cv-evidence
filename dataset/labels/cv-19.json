@@ -1,0 +1,54 @@
+{
+  "id": "cv-19",
+  "file": "cv-19-mixed.pdf",
+  "kind": "mixed",
+  "scanned": false,
+  "template": "classic",
+  "planted": [],
+  "expectedWarnings": [],
+  "truth": {
+    "fullName": "Yoga Sembiring",
+    "dateOfBirth": "1998-10-21",
+    "phone": "+6281039534121",
+    "email": "yoga.sembiring45@example.com",
+    "city": "Makassar",
+    "languageOfDocument": "mixed",
+    "education": [
+      {
+        "institution": "SMA Sinar Makmur",
+        "level": "SMA/SMK",
+        "startYear": 2013,
+        "endYear": 2016
+      },
+      {
+        "institution": "SMP Tirta Prakarsa",
+        "level": "SMP",
+        "startYear": 2010,
+        "endYear": 2013
+      },
+      {
+        "institution": "SD Kencana Wiguna",
+        "level": "SD",
+        "startYear": 2004,
+        "endYear": 2010
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Bumi Perkasa Retail",
+        "role": "Helper Produksi",
+        "startDate": "2016-12",
+        "endDate": "2019-10"
+      },
+      {
+        "employer": "PT Nusa Dirgantara Retail",
+        "role": "Admin Gudang",
+        "startDate": "2020-01",
+        "endDate": "present"
+      }
+    ],
+    "certifications": [
+      "Sertifikat Pelayanan Pelanggan"
+    ]
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Dimas Wijayanti",
+        "evidence": {
+          "page": 2,
+          "quote": "Dimas Wijayanti",
+          "charStart": 20,
+          "charEnd": 35
+        },
+        "confidence": "high"
+      },
+      "dateOfBirth": {
+        "value": "1997-11-25",
+        "evidence": {
+          "page": 2,
+          "quote": "25 November 1997",
+          "charStart": 51,
+          "charEnd": 67
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281097403328",
+        "evidence": {
+          "page": 2,
+          "quote": "081097403328",
+          "charStart": 121,
+          "charEnd": 133
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "dimas.wijayanti63@example.com",
+        "evidence": {
+          "page": 2,
+          "quote": "dimas.wijayanti63@example.com",
+          "charStart": 141,
+          "charEnd": 170
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Karawang",
+        "evidence": {
+          "page": 2,
+          "quote": "Jl. Dahlia No. 21, RT 04/RW 03, Karawang",
+          "charStart": 76,
+          "charEnd": 116
+        },
+        "confidence": "high"
+      },
+      "languageOfDocument": "mixed",
+      "education": [
+        {
+          "institution": {
+            "value": "SMK Sinar Makmur",
+            "evidence": {
+              "page": 2,
+              "quote": "SMK Sinar Makmur",
+              "charStart": 270,
+              "charEnd": 286
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 2,
+              "quote": "SMK Sinar Makmur",
+              "charStart": 270,
+              "charEnd": 286
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2012,
+            "evidence": {
+              "page": 2,
+              "quote": "2012 - 2015",
+              "charStart": 257,
+              "charEnd": 268
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2015,
+            "evidence": {
+              "page": 2,
+              "quote": "2012 - 2015",
+              "charStart": 257,
+              "charEnd": 268
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMP Rimba Dirgantara",
+            "evidence": {
+              "page": 2,
+              "quote": "SMP Rimba Dirgantara",
+              "charStart": 314,
+              "charEnd": 334
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMP",
+            "evidence": {
+              "page": 2,
+              "quote": "SMP Rimba Dirgantara",
+              "charStart": 314,
+              "charEnd": 334
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2009,
+            "evidence": {
+              "page": 2,
+              "quote": "2009 - 2012",
+              "charStart": 301,
+              "charEnd": 312
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2012,
+            "evidence": {
+              "page": 2,
+              "quote": "2009 - 2012",
+              "charStart": 301,
+              "charEnd": 312
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SD Pelita Bestari",
+            "evidence": {
+              "page": 2,
+              "quote": "SD Pelita Bestari",
+              "charStart": 348,
+              "charEnd": 365
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SD",
+            "evidence": {
+              "page": 2,
+              "quote": "SD Pelita Bestari",
+              "charStart": 348,
+              "charEnd": 365
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2003,
+            "evidence": {
+              "page": 2,
+              "quote": "2003 - 2009",
+              "charStart": 335,
+              "charEnd": 346
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2009,
+            "evidence": {
+              "page": 2,
+              "quote": "2003 - 2009",
+              "charStart": 335,
+              "charEnd": 346
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Sinar Lestari Pangan",
+            "evidence": {
+              "page": 2,
+              "quote": "PT Sinar Lestari Pangan",
+              "charStart": 222,
+              "charEnd": 245
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Staf Gudang",
+            "evidence": {
+              "page": 2,
+              "quote": "Staf Gudang",
+              "charStart": 209,
+              "charEnd": 220
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2015-07",
+            "evidence": {
+              "page": 2,
+              "quote": "Jul 2015",
+              "charStart": 188,
+              "charEnd": 196
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "present",
+            "evidence": {
+              "page": 2,
+              "quote": "Sekarang",
+              "charStart": 199,
+              "charEnd": 207
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [],
+      "warnings": []
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "Karawang, 2 November 2026\nTo the HR Manager, PT Puncak Persada Niaga\nTangerang Selatan\nDear Sir or Madam,\nI am writing to apply for the Warehouse Staff position at PT Puncak Persada Niaga. I am used to shift\nwork and happy to be placed anywhere in the Tangerang Selatan area.\nPlease find my CV attached for your consideration. I would welcome the chance to join the next stage\nof your selection process.\nYours faithfully,\nDimas Wijayanti"
+      },
+      {
+        "page": 2,
+        "text": "RIWAYAT HIDUP\nNama: Dimas Wijayanti\nTanggal Lahir: 25 November 1997\nAlamat: Jl. Dahlia No. 21, RT 04/RW 03, Karawang\nHP: 081097403328\nEmail: dimas.wijayanti63@example.com\nPengalaman Kerja\nJul 2015 - Sekarang: Staf Gudang, PT Sinar Lestari Pangan\nPendidikan\n2012 - 2015: SMK Sinar Makmur, Teknik Mesin\n2009 - 2012: SMP Rimba Dirgantara\n2003 - 2009: SD Pelita Bestari"
+      }
+    ],
+    "meta": {
+      "file": "cv-24-cover-letter.pdf",
+      "origin": "pdf-text",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 8,
+        "extract": 0,
+        "total": 10
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-24",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.level": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.startYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.endYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.employer": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.role": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.startDate": {
+        "correct": 1,
+        "total": 1
+      },
+      "workHistory.endDate": {
+        "correct": 1,
+        "total": 1
+      }
+    },
+    "workEntries": {
+      "correct": 1,
+      "total": 1
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 0,
+      "predicted": 0,
+      "matched": 0
+    },
+    "evidence": {
+      "nonNull": 21,
+      "withEvidence": 21,
+      "quoteFound": 21,
+      "quoteSupportsValue": 21
+    },
+    "warnings": {
+      "expected": [],
+      "got": [],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

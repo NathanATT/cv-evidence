@@ -1,0 +1,376 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Maya Irawati",
+        "evidence": {
+          "page": 1,
+          "quote": "Maya Irawati",
+          "charStart": 280,
+          "charEnd": 292
+        },
+        "confidence": "medium"
+      },
+      "dateOfBirth": {
+        "value": "2001-07-13",
+        "evidence": {
+          "page": 1,
+          "quote": "13-07-2001",
+          "charStart": 86,
+          "charEnd": 96
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281057073806",
+        "evidence": {
+          "page": 1,
+          "quote": "081057073806",
+          "charStart": 7,
+          "charEnd": 19
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "maya.irawati28@example.com",
+        "evidence": {
+          "page": 1,
+          "quote": "maya.irawati28@example.com",
+          "charStart": 20,
+          "charEnd": 46
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Jakarta Utara",
+        "evidence": {
+          "page": 1,
+          "quote": "Jakarta Utara, Indonesia",
+          "charStart": 47,
+          "charEnd": 71
+        },
+        "confidence": "medium"
+      },
+      "languageOfDocument": "id",
+      "education": [
+        {
+          "institution": {
+            "value": "SMK Cahaya Semesta",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Cahaya Semesta",
+              "charStart": 571,
+              "charEnd": 589
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 1,
+              "quote": "SMK Cahaya Semesta",
+              "charStart": 571,
+              "charEnd": 589
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2016,
+            "evidence": {
+              "page": 1,
+              "quote": "2016 - 2019",
+              "charStart": 617,
+              "charEnd": 628
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2019,
+            "evidence": {
+              "page": 1,
+              "quote": "2016 - 2019",
+              "charStart": 617,
+              "charEnd": 628
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMP Bumi Lestari",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Bumi Lestari",
+              "charStart": 629,
+              "charEnd": 645
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMP",
+            "evidence": {
+              "page": 1,
+              "quote": "SMP Bumi Lestari",
+              "charStart": 629,
+              "charEnd": 645
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2013,
+            "evidence": {
+              "page": 1,
+              "quote": "2013 - 2016",
+              "charStart": 672,
+              "charEnd": 683
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2016,
+            "evidence": {
+              "page": 1,
+              "quote": "2013 - 2016",
+              "charStart": 672,
+              "charEnd": 683
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SD Pelita Abadi",
+            "evidence": {
+              "page": 1,
+              "quote": "SD Pelita Abadi",
+              "charStart": 684,
+              "charEnd": 699
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SD",
+            "evidence": {
+              "page": 1,
+              "quote": "SD Pelita Abadi",
+              "charStart": 684,
+              "charEnd": 699
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2007,
+            "evidence": {
+              "page": 1,
+              "quote": "2007 - 2013",
+              "charStart": 715,
+              "charEnd": 726
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2013,
+            "evidence": {
+              "page": 1,
+              "quote": "2007 - 2013",
+              "charStart": 715,
+              "charEnd": 726
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Pelita Utama Gudang",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Pelita Utama Gudang",
+              "charStart": 458,
+              "charEnd": 480
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Operator Forklift",
+            "evidence": {
+              "page": 1,
+              "quote": "Operator Forklift",
+              "charStart": 293,
+              "charEnd": 310
+            },
+            "confidence": "medium"
+          },
+          "startDate": {
+            "value": "2021-10",
+            "evidence": {
+              "page": 1,
+              "quote": "10/2021",
+              "charStart": 483,
+              "charEnd": 490
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "present",
+            "evidence": {
+              "page": 1,
+              "quote": "Sekarang",
+              "charStart": 493,
+              "charEnd": 501
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Rimba Lumintu Kebersihan",
+            "evidence": {
+              "page": 1,
+              "quote": "PT Rimba Lumintu Kebersihan",
+              "charStart": 512,
+              "charEnd": 539
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Pengemudi",
+            "evidence": {
+              "page": 1,
+              "quote": "Pengemudi",
+              "charStart": 502,
+              "charEnd": 511
+            },
+            "confidence": "medium"
+          },
+          "startDate": {
+            "value": "2019-10",
+            "evidence": {
+              "page": 1,
+              "quote": "10/2019",
+              "charStart": 542,
+              "charEnd": 549
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2021-09",
+            "evidence": {
+              "page": 1,
+              "quote": "09/2021",
+              "charStart": 552,
+              "charEnd": 559
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [],
+      "warnings": []
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "KONTAK\n081057073806\nmaya.irawati28@example.com\nJakarta Utara, Indonesia\nTANGGAL LAHIR\n13-07-2001\nSERTIFIKAT DAN PELATIHAN\nSertifikat Gada Pratama\nPelatihan Pertolongan Pertama\nSertifikat Barista Dasar\nKEAHLIAN\nDisiplin dan tepat waktu\nMampu bekerja dalam tim\nBersedia kerja shift\nMaya Irawati\nOperator Forklift\nPROFIL\nPekerja yang jujur dengan pengalaman di bidang operasional. Siap bekerja dengan\ntarget dan sistem shift.\nPENGALAMAN KERJA\nOperator Forklift\nPT Pelita Utama Gudang | 10/2021 - Sekarang\nPengemudi\nPT Rimba Lumintu Kebersihan | 10/2019 - 09/2021\nPENDIDIKAN\nSMK Cahaya Semesta\nSekolah Menengah Kejuruan, 2016 - 2019\nSMP Bumi Lestari\nSekolah Menengah Pertama, 2013 - 2016\nSD Pelita Abadi\nSekolah Dasar, 2007 - 2013"
+      }
+    ],
+    "meta": {
+      "file": "cv-04-clean-id.pdf",
+      "origin": "pdf-text",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 17,
+        "extract": 1,
+        "total": 20
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-04",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.level": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.startYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.endYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.employer": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.role": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.startDate": {
+        "correct": 2,
+        "total": 2
+      },
+      "workHistory.endDate": {
+        "correct": 2,
+        "total": 2
+      }
+    },
+    "workEntries": {
+      "correct": 2,
+      "total": 2
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 3,
+      "predicted": 0,
+      "matched": 0
+    },
+    "evidence": {
+      "nonNull": 25,
+      "withEvidence": 25,
+      "quoteFound": 25,
+      "quoteSupportsValue": 25
+    },
+    "warnings": {
+      "expected": [],
+      "got": [],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

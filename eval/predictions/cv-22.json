@@ -1,0 +1,495 @@
+{
+  "result": {
+    "cv": {
+      "fullName": {
+        "value": "Yusuf Saputra",
+        "evidence": {
+          "page": 2,
+          "quote": "Yusuf Saputra",
+          "charStart": 45,
+          "charEnd": 58
+        },
+        "confidence": "high"
+      },
+      "dateOfBirth": {
+        "value": "1994-05-23",
+        "evidence": {
+          "page": 2,
+          "quote": "23/05/1994",
+          "charStart": 91,
+          "charEnd": 101
+        },
+        "confidence": "high"
+      },
+      "phone": {
+        "value": "+6281005917882",
+        "evidence": {
+          "page": 2,
+          "quote": "+62 810-0591-7882",
+          "charStart": 168,
+          "charEnd": 185
+        },
+        "confidence": "high"
+      },
+      "email": {
+        "value": "yusuf.saputra37@example.com",
+        "evidence": {
+          "page": 2,
+          "quote": "yusuf.saputra37@example.com",
+          "charStart": 194,
+          "charEnd": 221
+        },
+        "confidence": "high"
+      },
+      "city": {
+        "value": "Cirebon",
+        "evidence": {
+          "page": 2,
+          "quote": "Jl. Flamboyan No. 85, RT 03/RW 06, Cirebon",
+          "charStart": 111,
+          "charEnd": 153
+        },
+        "confidence": "high"
+      },
+      "languageOfDocument": "id",
+      "education": [
+        {
+          "institution": {
+            "value": "SMA Kencana Lestari",
+            "evidence": {
+              "page": 2,
+              "quote": "SMA Kencana Lestari",
+              "charStart": 247,
+              "charEnd": 266
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMA/SMK",
+            "evidence": {
+              "page": 2,
+              "quote": "SMA Kencana Lestari",
+              "charStart": 247,
+              "charEnd": 266
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2010,
+            "evidence": {
+              "page": 2,
+              "quote": "2010 - 2013",
+              "charStart": 233,
+              "charEnd": 244
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2013,
+            "evidence": {
+              "page": 2,
+              "quote": "2010 - 2013",
+              "charStart": 233,
+              "charEnd": 244
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SMP Bumi Semesta",
+            "evidence": {
+              "page": 2,
+              "quote": "SMP Bumi Semesta",
+              "charStart": 294,
+              "charEnd": 310
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SMP",
+            "evidence": {
+              "page": 2,
+              "quote": "SMP Bumi Semesta",
+              "charStart": 294,
+              "charEnd": 310
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2007,
+            "evidence": {
+              "page": 2,
+              "quote": "2007 - 2010",
+              "charStart": 280,
+              "charEnd": 291
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2010,
+            "evidence": {
+              "page": 2,
+              "quote": "2007 - 2010",
+              "charStart": 280,
+              "charEnd": 291
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "institution": {
+            "value": "SD Sentosa Abadi",
+            "evidence": {
+              "page": 2,
+              "quote": "SD Sentosa Abadi",
+              "charStart": 325,
+              "charEnd": 341
+            },
+            "confidence": "high"
+          },
+          "level": {
+            "value": "SD",
+            "evidence": {
+              "page": 2,
+              "quote": "SD Sentosa Abadi",
+              "charStart": 325,
+              "charEnd": 341
+            },
+            "confidence": "medium"
+          },
+          "startYear": {
+            "value": 2001,
+            "evidence": {
+              "page": 2,
+              "quote": "2001 - 2007",
+              "charStart": 311,
+              "charEnd": 322
+            },
+            "confidence": "high"
+          },
+          "endYear": {
+            "value": 2007,
+            "evidence": {
+              "page": 2,
+              "quote": "2001 - 2007",
+              "charStart": 311,
+              "charEnd": 322
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "workHistory": [
+        {
+          "employer": {
+            "value": "PT Tirta Persada Gudang",
+            "evidence": {
+              "page": 2,
+              "quote": "PT Tirta Persada Gudang",
+              "charStart": 377,
+              "charEnd": 400
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Barista",
+            "evidence": {
+              "page": 2,
+              "quote": "Barista",
+              "charStart": 409,
+              "charEnd": 416
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2013-08",
+            "evidence": {
+              "page": 2,
+              "quote": "08/2013",
+              "charStart": 359,
+              "charEnd": 366
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2014-04",
+            "evidence": {
+              "page": 2,
+              "quote": "04/2014",
+              "charStart": 369,
+              "charEnd": 376
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Duta Sejahtera Gudang",
+            "evidence": {
+              "page": 2,
+              "quote": "PT Duta Sejahtera Gudang",
+              "charStart": 435,
+              "charEnd": 459
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Helper Produksi",
+            "evidence": {
+              "page": 2,
+              "quote": "Helper Produksi",
+              "charStart": 468,
+              "charEnd": 483
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2014-05",
+            "evidence": {
+              "page": 2,
+              "quote": "05/2014",
+              "charStart": 417,
+              "charEnd": 424
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2016-09",
+            "evidence": {
+              "page": 2,
+              "quote": "09/2016",
+              "charStart": 427,
+              "charEnd": 434
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Bumi Sejahtera Ekspres",
+            "evidence": {
+              "page": 2,
+              "quote": "PT Bumi Sejahtera Ekspres",
+              "charStart": 502,
+              "charEnd": 527
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Kasir",
+            "evidence": {
+              "page": 2,
+              "quote": "Kasir",
+              "charStart": 536,
+              "charEnd": 541
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2017-01",
+            "evidence": {
+              "page": 2,
+              "quote": "01/2017",
+              "charStart": 484,
+              "charEnd": 491
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "2019-07",
+            "evidence": {
+              "page": 2,
+              "quote": "07/2019",
+              "charStart": 494,
+              "charEnd": 501
+            },
+            "confidence": "high"
+          }
+        },
+        {
+          "employer": {
+            "value": "PT Pelita Semesta Servis",
+            "evidence": {
+              "page": 2,
+              "quote": "PT Pelita Semesta Servis",
+              "charStart": 561,
+              "charEnd": 585
+            },
+            "confidence": "high"
+          },
+          "role": {
+            "value": "Kasir",
+            "evidence": {
+              "page": 2,
+              "quote": "Kasir",
+              "charStart": 536,
+              "charEnd": 541
+            },
+            "confidence": "high"
+          },
+          "startDate": {
+            "value": "2019-10",
+            "evidence": {
+              "page": 2,
+              "quote": "10/2019",
+              "charStart": 542,
+              "charEnd": 549
+            },
+            "confidence": "high"
+          },
+          "endDate": {
+            "value": "present",
+            "evidence": {
+              "page": 2,
+              "quote": "Sekarang",
+              "charStart": 552,
+              "charEnd": 560
+            },
+            "confidence": "high"
+          }
+        }
+      ],
+      "certifications": [
+        {
+          "value": "Sertifikat Pelayanan Pelanggan",
+          "evidence": {
+            "page": 2,
+            "quote": "Sertifikat Pelayanan Pelanggan",
+            "charStart": 627,
+            "charEnd": 657
+          },
+          "confidence": "medium"
+        },
+        {
+          "value": "Sertifikat K3 Umum",
+          "evidence": {
+            "page": 2,
+            "quote": "Sertifikat K3 Umum",
+            "charStart": 660,
+            "charEnd": 678
+          },
+          "confidence": "medium"
+        },
+        {
+          "value": "Sertifikat Gada Pratama",
+          "evidence": {
+            "page": 2,
+            "quote": "Sertifikat Gada Pratama",
+            "charStart": 681,
+            "charEnd": 704
+          },
+          "confidence": "medium"
+        }
+      ],
+      "warnings": []
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "Cirebon, 2 November 2026\nPerihal: Lamaran Pekerjaan\nKepada Yth.\nBapak/Ibu HRD PT Samudra Dirgantara Kuliner\ndi Jakarta Selatan\nDengan hormat,\nBerdasarkan informasi lowongan yang saya dapatkan, saya bermaksud mengajukan lamaran untuk\nposisi Kasir di PT Samudra Dirgantara Kuliner. Saya terbiasa bekerja dengan sistem shift dan siap\nditempatkan di area Jakarta Selatan dan sekitarnya.\nSebagai bahan pertimbangan, bersama surat ini saya lampirkan daftar riwayat hidup. Besar harapan\nsaya untuk dapat mengikuti proses seleksi selanjutnya.\nHormat saya,\nYusuf Saputra"
+      },
+      {
+        "page": 2,
+        "text": "CURRICULUM VITAE\nDATA PRIBADI\nNama Lengkap : Yusuf Saputra\nTempat, Tanggal Lahir : Serang, 23/05/1994\nAlamat : Jl. Flamboyan No. 85, RT 03/RW 06, Cirebon\nNo. HP / WA : +62 810-0591-7882\nEmail : yusuf.saputra37@example.com\nPENDIDIKAN\n2010 - 2013 : SMA Kencana Lestari\nJurusan: IPA\n2007 - 2010 : SMP Bumi Semesta\n2001 - 2007 : SD Sentosa Abadi\nPENGALAMAN KERJA\n08/2013 - 04/2014\nPT Tirta Persada Gudang\nPosisi: Barista\n05/2014 - 09/2016\nPT Duta Sejahtera Gudang\nPosisi: Helper Produksi\n01/2017 - 07/2019\nPT Bumi Sejahtera Ekspres\nPosisi: Kasir\n10/2019 - Sekarang\nPT Pelita Semesta Servis\nPosisi: Kasir\nSERTIFIKAT DAN PELATIHAN\n- Sertifikat Pelayanan Pelanggan\n- Sertifikat K3 Umum\n- Sertifikat Gada Pratama\nKEAHLIAN\nDisiplin dan tepat waktu, Mampu bekerja dalam tim, Bersedia kerja shift"
+      }
+    ],
+    "meta": {
+      "file": "cv-22-cover-letter.pdf",
+      "origin": "pdf-text",
+      "extractor": "heuristic",
+      "model": "rules",
+      "attempts": 1,
+      "latencyMs": {
+        "load": 9,
+        "extract": 1,
+        "total": 13
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "costUsd": 0
+      }
+    }
+  },
+  "score": {
+    "id": "cv-22",
+    "fields": {
+      "fullName": {
+        "correct": 1,
+        "total": 1
+      },
+      "dateOfBirth": {
+        "correct": 1,
+        "total": 1
+      },
+      "phone": {
+        "correct": 1,
+        "total": 1
+      },
+      "email": {
+        "correct": 1,
+        "total": 1
+      },
+      "city": {
+        "correct": 1,
+        "total": 1
+      },
+      "education.institution": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.level": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.startYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "education.endYear": {
+        "correct": 3,
+        "total": 3
+      },
+      "workHistory.employer": {
+        "correct": 4,
+        "total": 4
+      },
+      "workHistory.role": {
+        "correct": 4,
+        "total": 4
+      },
+      "workHistory.startDate": {
+        "correct": 4,
+        "total": 4
+      },
+      "workHistory.endDate": {
+        "correct": 4,
+        "total": 4
+      }
+    },
+    "workEntries": {
+      "correct": 4,
+      "total": 4
+    },
+    "extraWorkEntries": 0,
+    "extraEducationEntries": 0,
+    "certs": {
+      "truth": 3,
+      "predicted": 3,
+      "matched": 3
+    },
+    "evidence": {
+      "nonNull": 36,
+      "withEvidence": 36,
+      "quoteFound": 36,
+      "quoteSupportsValue": 36
+    },
+    "warnings": {
+      "expected": [],
+      "got": [],
+      "unverified": 0
+    },
+    "languageCorrect": true
+  }
+}

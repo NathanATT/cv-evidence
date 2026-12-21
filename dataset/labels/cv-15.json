@@ -1,0 +1,56 @@
+{
+  "id": "cv-15",
+  "file": "cv-15-en.pdf",
+  "kind": "en",
+  "scanned": false,
+  "template": "sidebar",
+  "planted": [],
+  "expectedWarnings": [],
+  "truth": {
+    "fullName": "Dani Hidayat",
+    "dateOfBirth": "1999-01-20",
+    "phone": "+6281023333865",
+    "email": "dani.hidayat48@example.com",
+    "city": "Sidoarjo",
+    "languageOfDocument": "en",
+    "education": [
+      {
+        "institution": "SMA Lembayung Dirgantara",
+        "level": "SMA/SMK",
+        "startYear": 2014,
+        "endYear": 2017
+      },
+      {
+        "institution": "SMP Duta Jayaraya",
+        "level": "SMP",
+        "startYear": 2011,
+        "endYear": 2014
+      },
+      {
+        "institution": "SD Bumi Gemilang",
+        "level": "SD",
+        "startYear": 2005,
+        "endYear": 2011
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Tirta Gemilang Kuliner",
+        "role": "Barista",
+        "startDate": "2017-10",
+        "endDate": "2020-03"
+      },
+      {
+        "employer": "PT Rimba Persada Gudang",
+        "role": "Warehouse Staff",
+        "startDate": "2020-04",
+        "endDate": "2022-05"
+      }
+    ],
+    "certifications": [
+      "Forklift Operator Licence Class II",
+      "Customer Service Certificate",
+      "Basic Barista Certificate"
+    ]
+  }
+}

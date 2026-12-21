@@ -1,0 +1,64 @@
+{
+  "id": "cv-27",
+  "file": "cv-27-degraded.jpg",
+  "kind": "degraded",
+  "scanned": true,
+  "template": "simple",
+  "planted": [
+    "gap"
+  ],
+  "expectedWarnings": [
+    "TIMELINE_GAP"
+  ],
+  "truth": {
+    "fullName": "Yoga Gunawan",
+    "dateOfBirth": "1998-10-26",
+    "phone": "+6281041095630",
+    "email": "yoga.gunawan26@example.org",
+    "city": "Cikarang",
+    "languageOfDocument": "en",
+    "education": [
+      {
+        "institution": "SMK Karya Bestari",
+        "level": "SMA/SMK",
+        "startYear": 2014,
+        "endYear": 2017
+      },
+      {
+        "institution": "SMP Nusa Abadi",
+        "level": "SMP",
+        "startYear": 2011,
+        "endYear": 2014
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Nusa Sejahtera Kuliner",
+        "role": "Waiter",
+        "startDate": "2017-11",
+        "endDate": "2019-04"
+      },
+      {
+        "employer": "PT Sinar Mandala Pangan",
+        "role": "Driver",
+        "startDate": "2021-01",
+        "endDate": "2023-02"
+      },
+      {
+        "employer": "PT Kencana Utama Ekspres",
+        "role": "Forklift Operator",
+        "startDate": "2023-04",
+        "endDate": "2026-04"
+      },
+      {
+        "employer": "PT Sentosa Persada Retail",
+        "role": "Warehouse Admin",
+        "startDate": "2026-05",
+        "endDate": "present"
+      }
+    ],
+    "certifications": [
+      "First Aid Training"
+    ]
+  }
+}

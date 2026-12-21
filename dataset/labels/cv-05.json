@@ -1,0 +1,49 @@
+{
+  "id": "cv-05",
+  "file": "cv-05-clean-id.pdf",
+  "kind": "clean-id",
+  "scanned": false,
+  "template": "simple",
+  "planted": [],
+  "expectedWarnings": [],
+  "truth": {
+    "fullName": "Rizky Yulianto",
+    "dateOfBirth": "1990-04-09",
+    "phone": "+6281095683061",
+    "email": "rizky.yulianto68@example.net",
+    "city": "Cikarang",
+    "languageOfDocument": "id",
+    "education": [
+      {
+        "institution": "Politeknik Kencana Sejahtera",
+        "level": "D3",
+        "startYear": 2009,
+        "endYear": 2012
+      },
+      {
+        "institution": "SMK Puncak Utama",
+        "level": "SMA/SMK",
+        "startYear": 2006,
+        "endYear": 2009
+      },
+      {
+        "institution": "SMP Cahaya Mandala",
+        "level": "SMP",
+        "startYear": 2003,
+        "endYear": 2006
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Rimba Abadi Keamanan",
+        "role": "Admin Gudang",
+        "startDate": "2012-12",
+        "endDate": "2015-12"
+      }
+    ],
+    "certifications": [
+      "SIO Forklift Kelas II",
+      "Pelatihan Pertolongan Pertama"
+    ]
+  }
+}

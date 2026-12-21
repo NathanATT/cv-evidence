@@ -1,0 +1,60 @@
+{
+  "id": "cv-25",
+  "file": "cv-25-degraded.jpg",
+  "kind": "degraded",
+  "scanned": true,
+  "template": "classic",
+  "planted": [],
+  "expectedWarnings": [],
+  "truth": {
+    "fullName": "Dimas Lukmana",
+    "dateOfBirth": "1996-09-21",
+    "phone": "+6281030722933",
+    "email": "dimas.lukmana83@example.net",
+    "city": "Bandung",
+    "languageOfDocument": "id",
+    "education": [
+      {
+        "institution": "SMK Tirta Mandala",
+        "level": "SMA/SMK",
+        "startYear": 2012,
+        "endYear": 2015
+      },
+      {
+        "institution": "SMP Pelita Perkasa",
+        "level": "SMP",
+        "startYear": 2009,
+        "endYear": 2012
+      },
+      {
+        "institution": "SD Cahaya Semesta",
+        "level": "SD",
+        "startYear": 2003,
+        "endYear": 2009
+      }
+    ],
+    "workHistory": [
+      {
+        "employer": "PT Cahaya Wiguna Kuliner",
+        "role": "Kasir",
+        "startDate": "2015-12",
+        "endDate": "2018-02"
+      },
+      {
+        "employer": "PT Sinar Bestari Ekspres",
+        "role": "Admin Gudang",
+        "startDate": "2018-06",
+        "endDate": "2020-08"
+      },
+      {
+        "employer": "PT Cahaya Makmur Kebersihan",
+        "role": "Pramusaji",
+        "startDate": "2020-09",
+        "endDate": "2023-09"
+      }
+    ],
+    "certifications": [
+      "Sertifikat Pelayanan Pelanggan"
+    ]
+  }
+}
